@@ -8,6 +8,7 @@ import {
   getSettings, saveSettings, BASELINE_KEY, BASELINE_MIN, REPORT_PREFIX,
 } from '../shared/settings.js';
 import { layers } from '../ml/layers.js';
+import { loadTimings } from '../ml/runtime.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, props = {}, ...children) {
@@ -181,7 +182,9 @@ async function scanAndRender(tab, { showCached = false } = {}) {
   const scan = await collectFromTab(tab.id);
   wireSettingsShortcut(scan.origin);
   const progress = (text) => setStatus(text);
-  const report = await analyse(scan, settings.config, layers, { progress });
+  setStatus('Loading the on-device models…');
+  const report = await analyse(scan, settings.config, layers, { progress, tabId: tab.id });
+  if (report.info?.anomaly?.message) $('baseline-status').textContent = report.info.anomaly.message;
   if (!scan.trackerListAvailable) report.notes.push('Tracker list missing from this build');
   renderAll(scan, report);
   setStatus('');
@@ -199,10 +202,10 @@ async function runEval(tab) {
   const results = {};
   for (const name of Object.keys(CONFIGS)) {
     const t1 = performance.now();
-    results[name] = await analyse(scan, name, layers, {});
+    results[name] = await analyse(scan, name, layers, { tabId: tab.id });
     results[name].totalMs = Math.round(performance.now() - t1);
   }
-  window.__PS_EVAL__ = { scan, results, collectMs, chrome: navigator.userAgent };
+  window.__PS_EVAL__ = { scan, results, collectMs, modelLoadMs: { ...loadTimings }, chrome: navigator.userAgent };
   document.body.dataset.evalDone = '1';
   setStatus(`Evaluation done for ${scan.origin}`);
 }

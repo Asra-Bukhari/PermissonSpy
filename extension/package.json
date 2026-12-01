@@ -13,6 +13,7 @@
   },
   "license": "MIT",
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "tldts": "^7.6.4"
   },
   "devDependencies": {

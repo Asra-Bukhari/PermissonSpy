@@ -44,7 +44,7 @@ const ortDist = path.join(root, 'node_modules/onnxruntime-web/dist');
 if (await exists(ortDist)) {
   await mkdir(path.join(dist, 'wasm'), { recursive: true });
   for (const f of await readdir(ortDist))
-    if (/^ort-wasm-simd-threaded\.(jsep\.)?(wasm|mjs)$/.test(f))
+    if (/^ort-wasm-simd-threaded(\.[a-z]+)?\.(wasm|mjs)$/.test(f))
       await cp(path.join(ortDist, f), path.join(dist, 'wasm', f));
 }
 
