@@ -47,7 +47,11 @@ export async function evaluateTab(h, page, { timeout = 180_000 } = {}) {
     const t0 = Date.now();
     await evalPage.goto(`chrome-extension://${h.extensionId}/src/popup/popup.html?tab=${tabId}&eval=1`);
     await evalPage.waitForSelector('body[data-eval-done="1"]', { timeout });
-    const out = await evalPage.evaluate(() => window.__PS_EVAL__);
+    const out = await evalPage.evaluate(() => ({
+      ...window.__PS_EVAL__,
+      // Chrome-only, approximate (excludes most WASM memory); Task Manager gives the full figure.
+      jsHeapMB: performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1e5) / 10 : null,
+    }));
     if (out?.error) throw new Error(out.error);
     out.wallMs = Date.now() - t0;
     return out;
