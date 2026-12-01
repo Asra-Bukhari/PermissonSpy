@@ -16,3 +16,4 @@ eval/.profile/
 test-results/
 # derived from OPP-115 (research/teaching licence; not redistributed)
 ml/data/opp115_segments.csv
+checkpoints/

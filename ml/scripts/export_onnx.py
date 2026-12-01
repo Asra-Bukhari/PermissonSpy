@@ -76,7 +76,7 @@ def write_hashes():
     for f in sorted(EXT.rglob("*")):
         if f.is_file() and f.name != "SHA256SUMS":
             lines.append(f"{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.relative_to(EXT).as_posix()}")
-    (EXT / "SHA256SUMS").write_text("\n".join(lines) + "\n")
+    (EXT / "SHA256SUMS").write_text("\n".join(lines) + "\n", newline="\n")  # LF so `sha256sum -c` works everywhere
     print(f"wrote {len(lines)} hashes to {EXT / 'SHA256SUMS'}")
 
 
