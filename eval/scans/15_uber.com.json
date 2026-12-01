@@ -1,0 +1,667 @@
+{
+ "id": "15",
+ "domain": "uber.com",
+ "url": "https://www.uber.com/",
+ "proposedCategory": "Maps, travel, ride and delivery",
+ "scannedAt": "2026-12-01T21:08:46.996Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.uber.com/pk/en/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.uber.com/pk/en/",
+  "origin": "https://www.uber.com",
+  "site": "uber.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "tiqcdn.com",
+    "count": 5,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com",
+    "count": 5,
+    "types": [
+     "script",
+     "fetch",
+     "link",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "bing.com",
+    "count": 4,
+    "types": [
+     "script",
+     "beacon",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "clarity.ms",
+    "count": 4,
+    "types": [
+     "script",
+     "img",
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "facebook.net",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "doubleclick.net",
+    "count": 1,
+    "types": [
+     "beacon"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com.pk",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": false
+   }
+  ],
+  "title": "Earn Money by Driving or Get a Ride Now | Uber Pakistan",
+  "description": "Get a ride in minutes. Or become a driver and earn money on your schedule. Uber is finding you better ways to move, work, and succeed in Pakistan.",
+  "text": "Skip to main content Uber Ride Drive Travel Business Uber Eats About EN Help Log in Sign up Uber is currently not available in your location, but you can download the app for your next trip abroad Go anywhere Pickup now Pickup location Dropoff location See prices Log in to check your activity Ready to travel? Schedule ahead Explore what you can do with Uber Ride Go anywhere with Uber. Request a ride, hop in, and go. Details Reserve Reserve your ride in advance so you can relax on the day of your trip. Details Airport Request a ride to or from the airport with room for your luggage. Details How to request a ride Get started Enter your destination on Uber.com or in the Uber app. Choose a ride and confirm. Get matched with a driver A nearby driver accepts your request. You'll be notified when they're close. Meet your driver Verify your driver's name, vehicle details and your destination, then enter the vehicle. Enjoy the ride Your driver has turn-by-turn directions for the fastest route. Rate and tip Please leave feedback about your trip, and you’ll also be able to tip your driver. 1/2 Planning your next getaway? From weekend road trip to international destination, we've got you covered. Explore transport options, points of interest, and more with our new City Hub. It’s easier in the apps Download the Uber app Scan to download Download the Driver app Scan to download Uber Visit Help Center Company About us Our offerings Newsroom Investors Blog Careers Products Ride Drive Eat Uber for Business Uber Freight Gift cards Uber Health Global citizenship Safety Sustainability Travel Reserve Hotels Cities English San Francisco Bay Area © 2026 Uber Technologies Inc. Privacy Accessibility Terms",
+  "lang": "en",
+  "policyUrl": "https://www.uber.com/legal/document/?name=privacy-notice",
+  "collectedAt": "2026-12-01T21:08:58.008Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 14,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 8,
+     "text": "Contacts 8 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 6,
+     "text": "2 of them are on the EasyPrivacy tracker list (clarity.ms, googletagmanager.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 14,
+     "capped": 14
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 14,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 8,
+     "text": "Contacts 8 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 6,
+     "text": "2 of them are on the EasyPrivacy tracker list (clarity.ms, googletagmanager.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 14,
+     "capped": 14
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.9998302383949262
+      },
+      {
+       "category": "Shopping",
+       "p": 0.00010146416703378829
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0000631256405045609
+      },
+      {
+       "category": "Weather",
+       "p": 0.000002307635866481763
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.0000012308013512041829
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 7.305072971936667e-7
+      },
+      {
+       "category": "Education and reference",
+       "p": 4.014377674269672e-7
+      },
+      {
+       "category": "News and media",
+       "p": 2.8166589436827964e-7
+      },
+      {
+       "category": "Social media",
+       "p": 2.0619091424663307e-7
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 1.3558444758806342e-8
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.9998302383949262
+     },
+     "uncertain": false,
+     "textLength": 705,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0,
+       "expected": 2
+      },
+      "camera": {
+       "gap": 1,
+       "expected": 0
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 910
+   },
+   "totalMs": 910
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 14,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 8,
+     "text": "Contacts 8 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 6,
+     "text": "2 of them are on the EasyPrivacy tracker list (clarity.ms, googletagmanager.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 14,
+     "capped": 14
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.5462417374867118
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.170378518876169
+      },
+      {
+       "category": "News and media",
+       "p": 0.048594283413511206
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.036403334492816165
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.036364420726988894
+      },
+      {
+       "category": "Social media",
+       "p": 0.03539500698746526
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0348789851951037
+      },
+      {
+       "category": "Weather",
+       "p": 0.0345316599756949
+      },
+      {
+       "category": "Shopping",
+       "p": 0.031006208337827922
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.02620584450771109
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.5462417374867118
+     },
+     "uncertain": false,
+     "textLength": 705,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.28,
+       "expected": 1.45
+      },
+      "camera": {
+       "gap": 0.83,
+       "expected": 0.34
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.17
+      },
+      "notifications": {
+       "gap": 0.44,
+       "expected": 1.13
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 271
+   },
+   "totalMs": 271
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 14,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 8,
+     "text": "Contacts 8 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 6,
+     "text": "2 of them are on the EasyPrivacy tracker list (clarity.ms, googletagmanager.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 14,
+     "capped": 14
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.5462417374867118
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.170378518876169
+      },
+      {
+       "category": "News and media",
+       "p": 0.048594283413511206
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.036403334492816165
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.036364420726988894
+      },
+      {
+       "category": "Social media",
+       "p": 0.03539500698746526
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0348789851951037
+      },
+      {
+       "category": "Weather",
+       "p": 0.0345316599756949
+      },
+      {
+       "category": "Shopping",
+       "p": 0.031006208337827922
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.02620584450771109
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.5462417374867118
+     },
+     "uncertain": false,
+     "textLength": 705,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.28,
+       "expected": 1.45
+      },
+      "camera": {
+       "gap": 0.83,
+       "expected": 0.34
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.17
+      },
+      "notifications": {
+       "gap": 0.44,
+       "expected": 1.13
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://www.uber.com/legal/document/?name=privacy-notice",
+     "message": "Privacy policy found but not checked: it could not be read."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 77,
+    "policy": 611
+   },
+   "totalMs": 688
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 14,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 8,
+     "text": "Contacts 8 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 6,
+     "text": "2 of them are on the EasyPrivacy tracker list (clarity.ms, googletagmanager.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 14,
+     "capped": 14
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.5462417374867118
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.170378518876169
+      },
+      {
+       "category": "News and media",
+       "p": 0.048594283413511206
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.036403334492816165
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.036364420726988894
+      },
+      {
+       "category": "Social media",
+       "p": 0.03539500698746526
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0348789851951037
+      },
+      {
+       "category": "Weather",
+       "p": 0.0345316599756949
+      },
+      {
+       "category": "Shopping",
+       "p": 0.031006208337827922
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.02620584450771109
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.5462417374867118
+     },
+     "uncertain": false,
+     "textLength": 705,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.28,
+       "expected": 1.45
+      },
+      "camera": {
+       "gap": 0.83,
+       "expected": 0.34
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.17
+      },
+      "notifications": {
+       "gap": 0.44,
+       "expected": 1.13
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://www.uber.com/legal/document/?name=privacy-notice",
+     "message": "Privacy policy found but not checked: it could not be read."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 82,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 83
+  }
+ },
+ "perf": {
+  "wallMs": 2576,
+  "collectMs": 37,
+  "modelLoadMs": {
+   "minilm": 657,
+   "category": 192
+  },
+  "jsHeapMB": 65.6
+ }
+}

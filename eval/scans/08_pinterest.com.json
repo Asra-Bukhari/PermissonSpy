@@ -1,0 +1,598 @@
+{
+ "id": "8",
+ "domain": "pinterest.com",
+ "url": "https://www.pinterest.com/",
+ "proposedCategory": "Social media",
+ "scannedAt": "2026-12-01T21:07:21.122Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.pinterest.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.pinterest.com/",
+  "origin": "https://www.pinterest.com",
+  "site": "pinterest.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "pinimg.com",
+    "count": 44,
+    "types": [
+     "script",
+     "img",
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com",
+    "count": 3,
+    "types": [
+     "link",
+     "xmlhttprequest",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "recaptcha.net",
+    "count": 2,
+    "types": [
+     "script",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "gstatic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   }
+  ],
+  "title": "Pinterest",
+  "description": "Discover recipes, home ideas, style inspiration and other ideas to try.",
+  "text": "Skip to content Explore About ; Opens a new tab Businesses ; Opens a new tab Create ; Opens a new tab News ; Opens a new tab Log in Sign up Create the life you love on Pinterest Join Pinterest for free I already have an account Make holiday magic happen Discover handpicked inspiration for an extra special season Holiday party looks 17 Pins More festive finds See more Holiday mocktails everyone will love Food , 65 Pins · , 2mo Cookies to bake this holiday season Food , 59 Pins · , 2mo Easy appetizers and snacks for holiday hosting Food , 65 Pins · , 2mo Sleek holiday hair and makeup inspo Beauty , 66 Pins · , 2mo Bring your favorite ideas to life With Pinterest, you can unlock tools that spark your creativity and help you find more inspiration Search by skin tone Search with skin tone ranges for beauty ideas that represent you Join Pinterest Collaborate with group boards Visualize your ideas with others, using a Pinterest account Join Pinterest Search visually with images Search objects within an image to find more styles you’ll love Join Pinterest Sign up to get your ideas Welcome to Pinterest Join Pinterest for free to discover more ideas Email Password Use 8 or more letters, numbers and symbols Birthday To help keep Pinterest safe, we now require your birthdate. Your birthdate also helps us provide more personalized recommendations and relevant ads. We won't share this information without your permission and it won't be visible on your profile. Enter your birthday (mm/dd/yyyy) Continue OR Continue with Google Already have an account? Log in Are you a business? Get started here By continuing, you agree to Pinterest's Terms of Service and acknowledge you've read our Privacy Policy. Notice at collection. Get the app iOS Android Quick links Explore Shop Help Center Policies Terms of service Privacy policy Non-user notice © 2026 Pinterest See what’s new",
+  "lang": "en",
+  "policyUrl": "https://www.pinterest.com/_/_/policy/privacy-policy/",
+  "collectedAt": "2026-12-01T21:07:28.861Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 4,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 4,
+     "text": "Contacts 4 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 4,
+     "capped": 4
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 4,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 4,
+     "text": "Contacts 4 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 4,
+     "capped": 4
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.9999584393719154
+      },
+      {
+       "category": "Shopping",
+       "p": 0.000021436179865024922
+      },
+      {
+       "category": "Social media",
+       "p": 0.000011553855614830947
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.0000051349572009282165
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.0000021117577902782645
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.0000012277261420736197
+      },
+      {
+       "category": "Weather",
+       "p": 5.657993274977446e-8
+      },
+      {
+       "category": "News and media",
+       "p": 2.8493567773737798e-8
+      },
+      {
+       "category": "Banking and finance",
+       "p": 9.849195503421415e-9
+      },
+      {
+       "category": "Education and reference",
+       "p": 1.2287752543605985e-9
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.9999584393719154
+     },
+     "uncertain": false,
+     "textLength": 584,
+     "perPermission": {
+      "geolocation": {
+       "gap": 1,
+       "expected": 0
+      },
+      "camera": {
+       "gap": 1,
+       "expected": 0
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1332
+   },
+   "totalMs": 1333
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 4,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 4,
+     "text": "Contacts 4 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 4,
+     "capped": 4
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Social media",
+       "p": 0.37777839610195635
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.27284136622284183
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0732542569900824
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.06952535875073909
+      },
+      {
+       "category": "News and media",
+       "p": 0.04250627612071178
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.037305869622205
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03680360195980677
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03216000900382951
+      },
+      {
+       "category": "Weather",
+       "p": 0.029685865720543582
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.028138999507283727
+      }
+     ],
+     "top": {
+      "category": "Social media",
+      "p": 0.37777839610195635
+     },
+     "uncertain": true,
+     "textLength": 584,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.68,
+       "expected": 0.65
+      },
+      "camera": {
+       "gap": 0.55,
+       "expected": 0.89
+      },
+      "microphone": {
+       "gap": 0.57,
+       "expected": 0.87
+      },
+      "notifications": {
+       "gap": 0.28,
+       "expected": 1.45
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 333
+   },
+   "totalMs": 333
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 4,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 4,
+     "text": "Contacts 4 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 4,
+     "capped": 4
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Social media",
+       "p": 0.37777839610195635
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.27284136622284183
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0732542569900824
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.06952535875073909
+      },
+      {
+       "category": "News and media",
+       "p": 0.04250627612071178
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.037305869622205
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03680360195980677
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03216000900382951
+      },
+      {
+       "category": "Weather",
+       "p": 0.029685865720543582
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.028138999507283727
+      }
+     ],
+     "top": {
+      "category": "Social media",
+      "p": 0.37777839610195635
+     },
+     "uncertain": true,
+     "textLength": 584,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.68,
+       "expected": 0.65
+      },
+      "camera": {
+       "gap": 0.55,
+       "expected": 0.89
+      },
+      "microphone": {
+       "gap": 0.57,
+       "expected": 0.87
+      },
+      "notifications": {
+       "gap": 0.28,
+       "expected": 1.45
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://www.pinterest.com/_/_/policy/privacy-policy/",
+     "message": "Privacy policy found but not checked: it could not be downloaded."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 98,
+    "policy": 440
+   },
+   "totalMs": 538
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 4,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 4,
+     "text": "Contacts 4 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 4,
+     "capped": 4
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Social media",
+       "p": 0.37777839610195635
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.27284136622284183
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0732542569900824
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.06952535875073909
+      },
+      {
+       "category": "News and media",
+       "p": 0.04250627612071178
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.037305869622205
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03680360195980677
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03216000900382951
+      },
+      {
+       "category": "Weather",
+       "p": 0.029685865720543582
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.028138999507283727
+      }
+     ],
+     "top": {
+      "category": "Social media",
+      "p": 0.37777839610195635
+     },
+     "uncertain": true,
+     "textLength": 584,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.68,
+       "expected": 0.65
+      },
+      "camera": {
+       "gap": 0.55,
+       "expected": 0.89
+      },
+      "microphone": {
+       "gap": 0.57,
+       "expected": 0.87
+      },
+      "notifications": {
+       "gap": 0.28,
+       "expected": 1.45
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://www.pinterest.com/_/_/policy/privacy-policy/",
+     "message": "Privacy policy found but not checked: it could not be downloaded."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 105,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 105
+  }
+ },
+ "perf": {
+  "wallMs": 2533,
+  "collectMs": 77,
+  "modelLoadMs": {
+   "minilm": 925,
+   "category": 231
+  },
+  "jsHeapMB": 64.7
+ }
+}

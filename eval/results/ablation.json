@@ -1,0 +1,2017 @@
+{
+ "n_scan_files": 32,
+ "controlled": {
+  "A": {
+   "C0": {
+    "score": 0,
+    "level": "Low",
+    "correct": true,
+    "reasons": []
+   },
+   "C1": {
+    "score": 0,
+    "level": "Low",
+    "correct": true,
+    "reasons": []
+   },
+   "C2": {
+    "score": 0,
+    "level": "Low",
+    "correct": true,
+    "reasons": []
+   },
+   "C3": {
+    "score": 0,
+    "level": "Low",
+    "correct": true,
+    "reasons": []
+   },
+   "C4": {
+    "score": 0,
+    "level": "Low",
+    "correct": true,
+    "reasons": []
+   }
+  },
+  "B": {
+   "C0": {
+    "score": 50,
+    "level": "Medium",
+    "correct": false,
+    "reasons": [
+     "R1-microphone",
+     "R2-microphone",
+     "R2-geolocation",
+     "R2-notifications",
+     "R1-geolocation",
+     "R1-notifications"
+    ]
+   },
+   "C1": {
+    "score": 75,
+    "level": "High",
+    "correct": true,
+    "reasons": [
+     "N-microphone",
+     "N-geolocation",
+     "R1-microphone",
+     "R2-microphone",
+     "R2-geolocation",
+     "R2-notifications",
+     "R1-geolocation",
+     "N-notifications",
+     "R1-notifications"
+    ]
+   },
+   "C2": {
+    "score": 75,
+    "level": "High",
+    "correct": true,
+    "reasons": [
+     "N-microphone",
+     "N-geolocation",
+     "R1-microphone",
+     "R2-microphone",
+     "R2-geolocation",
+     "R2-notifications",
+     "R1-geolocation",
+     "N-notifications",
+     "R1-notifications"
+    ]
+   },
+   "C3": {
+    "score": 85,
+    "level": "High",
+    "correct": true,
+    "reasons": [
+     "N-microphone",
+     "N-geolocation",
+     "R1-microphone",
+     "R2-microphone",
+     "R2-geolocation",
+     "R2-notifications",
+     "R1-geolocation",
+     "N-notifications",
+     "M2-geolocation",
+     "M2-microphone",
+     "R1-notifications"
+    ]
+   },
+   "C4": {
+    "score": 85,
+    "level": "High",
+    "correct": true,
+    "reasons": [
+     "N-microphone",
+     "N-geolocation",
+     "R1-microphone",
+     "R2-microphone",
+     "R2-geolocation",
+     "R2-notifications",
+     "R1-geolocation",
+     "N-notifications",
+     "M2-geolocation",
+     "M2-microphone",
+     "R1-notifications"
+    ]
+   }
+  },
+  "C": {
+   "C0": {
+    "score": 21,
+    "level": "Low",
+    "correct": false,
+    "reasons": [
+     "R4b",
+     "R4a"
+    ]
+   },
+   "C1": {
+    "score": 21,
+    "level": "Low",
+    "correct": false,
+    "reasons": [
+     "R4b",
+     "R4a"
+    ]
+   },
+   "C2": {
+    "score": 21,
+    "level": "Low",
+    "correct": false,
+    "reasons": [
+     "R4b",
+     "R4a"
+    ]
+   },
+   "C3": {
+    "score": 31,
+    "level": "Medium",
+    "correct": true,
+    "reasons": [
+     "R4b",
+     "M1",
+     "R4a"
+    ]
+   },
+   "C4": {
+    "score": 31,
+    "level": "Medium",
+    "correct": true,
+    "reasons": [
+     "R4b",
+     "M1",
+     "R4a"
+    ]
+   }
+  }
+ },
+ "controlled_correct": {
+  "C0": 1,
+  "C1": 2,
+  "C2": 2,
+  "C3": 3,
+  "C4": 3
+ },
+ "live": {
+  "scanned_ok": 28,
+  "errors": {
+   "9": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tumblr.com/"
+  }
+ },
+ "per_site": [
+  {
+   "id": "1",
+   "domain": "bbc.com",
+   "rater": "Low",
+   "proposed_category": "News and media",
+   "text_chars": 2241,
+   "third_parties": 24,
+   "trackers": 8,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "BBC Home | Breaking News, World News, US News, Sports, Busin",
+   "C0": {
+    "score": 25,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 25,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.968
+   },
+   "C2": {
+    "score": 25,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.462
+   },
+   "C3": {
+    "score": 25,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.462,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 25,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.462,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "3",
+   "domain": "apnews.com",
+   "rater": "Medium",
+   "proposed_category": "News and media",
+   "text_chars": 272,
+   "third_parties": 1,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": "title: Just a moment...",
+   "title": "Just a moment...",
+   "C0": {
+    "score": 1,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.735
+   },
+   "C2": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.364
+   },
+   "C3": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.364,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   },
+   "C4": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.364,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   }
+  },
+  {
+   "id": "4",
+   "domain": "amazon.com",
+   "rater": "Low",
+   "proposed_category": "Shopping",
+   "text_chars": 2401,
+   "third_parties": 3,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Amazon.com. Spend less. Smile more.",
+   "C0": {
+    "score": 3,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 3,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.999
+   },
+   "C2": {
+    "score": 3,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.559
+   },
+   "C3": {
+    "score": 3,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.559,
+    "policy_checked": true,
+    "policy_msg": "The policy says it does not share data with third parties; few or no known trackers were seen."
+   },
+   "C4": {
+    "score": 3,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.559,
+    "policy_checked": true,
+    "policy_msg": "The policy says it does not share data with third parties; few or no known trackers were seen."
+   }
+  },
+  {
+   "id": "5",
+   "domain": "ebay.com",
+   "rater": "Low",
+   "proposed_category": "Shopping",
+   "text_chars": 168,
+   "third_parties": 1,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": "title: Error Page | eBay",
+   "title": "Error Page | eBay",
+   "C0": {
+    "score": 1,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 1,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.999
+   },
+   "C2": {
+    "score": 1,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.266
+   },
+   "C3": {
+    "score": 4,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.266,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 4,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.266,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "6",
+   "domain": "ikea.com",
+   "rater": "Low",
+   "proposed_category": "Shopping",
+   "text_chars": 2157,
+   "third_parties": 2,
+   "trackers": 1,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Hej! Welcome to IKEA Global",
+   "C0": {
+    "score": 5,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 5,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.94
+   },
+   "C2": {
+    "score": 5,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.396
+   },
+   "C3": {
+    "score": 5,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.396,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 5,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.396,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "7",
+   "domain": "reddit.com",
+   "rater": "Medium",
+   "proposed_category": "Social media",
+   "text_chars": 266,
+   "third_parties": 3,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": "title: Reddit - Prove your humanity",
+   "title": "Reddit - Prove your humanity",
+   "C0": {
+    "score": 3,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 3,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.973
+   },
+   "C2": {
+    "score": 3,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.273
+   },
+   "C3": {
+    "score": 3,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.273,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   },
+   "C4": {
+    "score": 3,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.273,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   }
+  },
+  {
+   "id": "8",
+   "domain": "pinterest.com",
+   "rater": "Low",
+   "proposed_category": "Social media",
+   "text_chars": 1962,
+   "third_parties": 4,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Pinterest",
+   "C0": {
+    "score": 4,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 4,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 4,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.378
+   },
+   "C3": {
+    "score": 4,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.378,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   },
+   "C4": {
+    "score": 4,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.378,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   }
+  },
+  {
+   "id": "10",
+   "domain": "zoom.us",
+   "rater": "Low",
+   "proposed_category": "Video calls and messaging",
+   "text_chars": 2188,
+   "third_parties": 6,
+   "trackers": 2,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "One platform to connect | Zoom",
+   "C0": {
+    "score": 12,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 12,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 12,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.618
+   },
+   "C3": {
+    "score": 12,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.618,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   },
+   "C4": {
+    "score": 12,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.618,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   }
+  },
+  {
+   "id": "11",
+   "domain": "discord.com",
+   "rater": "Low",
+   "proposed_category": "Video calls and messaging",
+   "text_chars": 2198,
+   "third_parties": 11,
+   "trackers": 3,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Discord - Group Chat That\u2019s All Fun & Games",
+   "C0": {
+    "score": 19,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 19,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.943
+   },
+   "C2": {
+    "score": 19,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.339
+   },
+   "C3": {
+    "score": 19,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.339,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 19,
+    "level": "Low",
+    "category": "Social media",
+    "category_p": 0.339,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "12",
+   "domain": "whereby.com",
+   "rater": "Medium",
+   "proposed_category": "Video calls and messaging",
+   "text_chars": 2173,
+   "third_parties": 11,
+   "trackers": 3,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Secure, customizable & reliable WebRTC Video Calls| Whereby",
+   "C0": {
+    "score": 19,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 19,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 19,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.71
+   },
+   "C3": {
+    "score": 19,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.71,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 19,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.71,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "13",
+   "domain": "openstreetmap.org",
+   "rater": "Medium",
+   "proposed_category": "Maps, travel, ride and delivery",
+   "text_chars": 676,
+   "third_parties": 0,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": null,
+   "title": "OpenStreetMap",
+   "C0": {
+    "score": 0,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 0,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.923
+   },
+   "C2": {
+    "score": 0,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.375
+   },
+   "C3": {
+    "score": 3,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.375,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 3,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.375,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "14",
+   "domain": "booking.com",
+   "rater": "Medium",
+   "proposed_category": "Maps, travel, ride and delivery",
+   "text_chars": 2235,
+   "third_parties": 16,
+   "trackers": 3,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Booking.com | Official site | The best hotels, flights, car ",
+   "C0": {
+    "score": 19,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 19,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.995
+   },
+   "C2": {
+    "score": 19,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.573
+   },
+   "C3": {
+    "score": 19,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.573,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 19,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.573,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "15",
+   "domain": "uber.com",
+   "rater": "Low",
+   "proposed_category": "Maps, travel, ride and delivery",
+   "text_chars": 1910,
+   "third_parties": 8,
+   "trackers": 2,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Earn Money by Driving or Get a Ride Now | Uber Pakistan",
+   "C0": {
+    "score": 14,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 14,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 14,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.546
+   },
+   "C3": {
+    "score": 14,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.546,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be read."
+   },
+   "C4": {
+    "score": 14,
+    "level": "Low",
+    "category": "Maps, travel, ride and delivery",
+    "category_p": 0.546,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be read."
+   }
+  },
+  {
+   "id": "16",
+   "domain": "twitch.tv",
+   "rater": "Low",
+   "proposed_category": "Streaming and entertainment",
+   "text_chars": 1920,
+   "third_parties": 6,
+   "trackers": 1,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": null,
+   "title": "Twitch",
+   "C0": {
+    "score": 9,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 9,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 9,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.26
+   },
+   "C3": {
+    "score": 12,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.26,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 12,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.26,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "17",
+   "domain": "soundcloud.com",
+   "rater": "Low",
+   "proposed_category": "Streaming and entertainment",
+   "text_chars": 2192,
+   "third_parties": 37,
+   "trackers": 12,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Stream and listen to music online for free with SoundCloud",
+   "C0": {
+    "score": 25,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 25,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.929
+   },
+   "C2": {
+    "score": 25,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.48
+   },
+   "C3": {
+    "score": 25,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.48,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 25,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.48,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "18",
+   "domain": "netflix.com",
+   "rater": "Low",
+   "proposed_category": "Streaming and entertainment",
+   "text_chars": 1735,
+   "third_parties": 7,
+   "trackers": 1,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Netflix - Watch TV Shows Online, Watch Movies Online",
+   "C0": {
+    "score": 10,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 10,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 10,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.562
+   },
+   "C3": {
+    "score": 10,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.562,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   },
+   "C4": {
+    "score": 10,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.562,
+    "policy_checked": true,
+    "policy_msg": "No mismatch found between the policy and what the page did."
+   }
+  },
+  {
+   "id": "19",
+   "domain": "wikipedia.org",
+   "rater": "Low",
+   "proposed_category": "Education and reference",
+   "text_chars": 2125,
+   "third_parties": 0,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Wikipedia",
+   "C0": {
+    "score": 0,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 0,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.912
+   },
+   "C2": {
+    "score": 0,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.389
+   },
+   "C3": {
+    "score": 0,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.389,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   },
+   "C4": {
+    "score": 0,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.389,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   }
+  },
+  {
+   "id": "20",
+   "domain": "britannica.com",
+   "rater": "Medium",
+   "proposed_category": "Education and reference",
+   "text_chars": 280,
+   "third_parties": 1,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": "title: Just a moment...",
+   "title": "Just a moment...",
+   "C0": {
+    "score": 1,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 1,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.437
+   },
+   "C2": {
+    "score": 1,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.266
+   },
+   "C3": {
+    "score": 1,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.266,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   },
+   "C4": {
+    "score": 1,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.266,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   }
+  },
+  {
+   "id": "21",
+   "domain": "khanacademy.org",
+   "rater": "Medium",
+   "proposed_category": "Education and reference",
+   "text_chars": 2295,
+   "third_parties": 4,
+   "trackers": 1,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Khan Academy | Free Online Courses, Lessons & Practice",
+   "C0": {
+    "score": 7,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 7,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.993
+   },
+   "C2": {
+    "score": 7,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.574
+   },
+   "C3": {
+    "score": 7,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.574,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: no readable text was found."
+   },
+   "C4": {
+    "score": 7,
+    "level": "Low",
+    "category": "Education and reference",
+    "category_p": 0.574,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: no readable text was found."
+   }
+  },
+  {
+   "id": "22",
+   "domain": "paypal.com",
+   "rater": "Medium",
+   "proposed_category": "Banking and finance",
+   "text_chars": 10,
+   "third_parties": 0,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": "no visible text captured",
+   "title": "paypal.com",
+   "C0": {
+    "score": 0,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 0,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.723
+   },
+   "C2": {
+    "score": 0,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.293
+   },
+   "C3": {
+    "score": 3,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.293,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 3,
+    "level": "Low",
+    "category": "Shopping",
+    "category_p": 0.293,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "23",
+   "domain": "wise.com",
+   "rater": "Low",
+   "proposed_category": "Banking and finance",
+   "text_chars": 2199,
+   "third_parties": 16,
+   "trackers": 6,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Wise: The international account | Money without borders | Wi",
+   "C0": {
+    "score": 25,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 25,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 25,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.697
+   },
+   "C3": {
+    "score": 25,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.697,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: no readable text was found."
+   },
+   "C4": {
+    "score": 25,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.697,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: no readable text was found."
+   }
+  },
+  {
+   "id": "24",
+   "domain": "bankofamerica.com",
+   "rater": "Low",
+   "proposed_category": "Banking and finance",
+   "text_chars": 214,
+   "third_parties": 0,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": "title: Access Denied",
+   "title": "Access Denied",
+   "C0": {
+    "score": 0,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 0,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 0,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.45
+   },
+   "C3": {
+    "score": 3,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.45,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 3,
+    "level": "Low",
+    "category": "Banking and finance",
+    "category_p": 0.45,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "25",
+   "domain": "allrecipes.com",
+   "rater": "High",
+   "proposed_category": "Blogs, recipes and general information",
+   "text_chars": 16,
+   "third_parties": 1,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": "title: Just a moment...",
+   "title": "Just a moment...",
+   "C0": {
+    "score": 1,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 1,
+    "level": "Low",
+    "category": "Video calls and messaging",
+    "category_p": 0.534
+   },
+   "C2": {
+    "score": 1,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.168
+   },
+   "C3": {
+    "score": 4,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.168,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 4,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.168,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "26",
+   "domain": "medium.com",
+   "rater": "Low",
+   "proposed_category": "Blogs, recipes and general information",
+   "text_chars": 272,
+   "third_parties": 1,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": "title: Just a moment...",
+   "title": "Just a moment...",
+   "C0": {
+    "score": 1,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 1,
+    "level": "Low",
+    "category": "Streaming and entertainment",
+    "category_p": 0.516
+   },
+   "C2": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.261
+   },
+   "C3": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.261,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   },
+   "C4": {
+    "score": 1,
+    "level": "Low",
+    "category": "News and media",
+    "category_p": 0.261,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   }
+  },
+  {
+   "id": "27",
+   "domain": "bbcgoodfood.com",
+   "rater": "Low",
+   "proposed_category": "Blogs, recipes and general information",
+   "text_chars": 2133,
+   "third_parties": 10,
+   "trackers": 5,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Good Food | Recipes and cooking tips | Good Food",
+   "C0": {
+    "score": 25,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 25,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 25,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.319
+   },
+   "C3": {
+    "score": 25,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.319,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   },
+   "C4": {
+    "score": 25,
+    "level": "Low",
+    "category": "Blogs, recipes and general information",
+    "category_p": 0.319,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   }
+  },
+  {
+   "id": "28",
+   "domain": "weather.com",
+   "rater": "Low",
+   "proposed_category": "Weather",
+   "text_chars": 2002,
+   "third_parties": 42,
+   "trackers": 12,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Weather forecast and conditions for Lahore, Punjab - The Wea",
+   "C0": {
+    "score": 25,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.733
+   },
+   "C3": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.733,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   },
+   "C4": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.733,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it could not be downloaded."
+   }
+  },
+  {
+   "id": "29",
+   "domain": "accuweather.com",
+   "rater": "Medium",
+   "proposed_category": "Weather",
+   "text_chars": 212,
+   "third_parties": 0,
+   "trackers": 0,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": false,
+   "blocked": "title: Access Denied",
+   "title": "Access Denied",
+   "C0": {
+    "score": 0,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 0,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.981
+   },
+   "C2": {
+    "score": 0,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.186
+   },
+   "C3": {
+    "score": 3,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.186,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   },
+   "C4": {
+    "score": 3,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.186,
+    "policy_checked": false,
+    "policy_msg": "No privacy policy link was found on this page."
+   }
+  },
+  {
+   "id": "30",
+   "domain": "wunderground.com",
+   "rater": "Medium",
+   "proposed_category": "Weather",
+   "text_chars": 1945,
+   "third_parties": 38,
+   "trackers": 10,
+   "requested": [],
+   "requested_without_click": [],
+   "granted": [],
+   "policy_url_found": true,
+   "blocked": null,
+   "title": "Local Weather Forecast, News and Conditions | Weather Underg",
+   "C0": {
+    "score": 25,
+    "level": "Low"
+   },
+   "C1": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 1.0
+   },
+   "C2": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.735
+   },
+   "C3": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.735,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   },
+   "C4": {
+    "score": 25,
+    "level": "Low",
+    "category": "Weather",
+    "category_p": 0.735,
+    "policy_checked": false,
+    "policy_msg": "Privacy policy found but not checked: it is hosted on another site."
+   }
+  }
+ ],
+ "medium_or_high": {
+  "C0": 0,
+  "C1": 0,
+  "C2": 0,
+  "C3": 0,
+  "C4": 0
+ },
+ "blocked": {
+  "3": "apnews.com: title: Just a moment...",
+  "5": "ebay.com: title: Error Page | eBay",
+  "7": "reddit.com: title: Reddit - Prove your humanity",
+  "20": "britannica.com: title: Just a moment...",
+  "22": "paypal.com: no visible text captured",
+  "24": "bankofamerica.com: title: Access Denied",
+  "25": "allrecipes.com: title: Just a moment...",
+  "26": "medium.com: title: Just a moment...",
+  "29": "accuweather.com: title: Access Denied"
+ },
+ "rater_agreement": {
+  "C0": {
+   "exact": 17,
+   "n": 28,
+   "exact_ci95": [
+    0.429,
+    0.786
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 11,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     17,
+     10,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C1": {
+   "exact": 17,
+   "n": 28,
+   "exact_ci95": [
+    0.429,
+    0.786
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 11,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     17,
+     10,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C2": {
+   "exact": 17,
+   "n": 28,
+   "exact_ci95": [
+    0.429,
+    0.786
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 11,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     17,
+     10,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C3": {
+   "exact": 17,
+   "n": 28,
+   "exact_ci95": [
+    0.429,
+    0.786
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 11,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     17,
+     10,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C4": {
+   "exact": 17,
+   "n": 28,
+   "exact_ci95": [
+    0.429,
+    0.786
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 11,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     17,
+     10,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "rater_n": 28,
+ "rater_agreement_valid": {
+  "C0": {
+   "exact": 14,
+   "n": 19,
+   "exact_ci95": [
+    0.526,
+    0.895
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     14,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C1": {
+   "exact": 14,
+   "n": 19,
+   "exact_ci95": [
+    0.526,
+    0.895
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     14,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C2": {
+   "exact": 14,
+   "n": 19,
+   "exact_ci95": [
+    0.526,
+    0.895
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     14,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C3": {
+   "exact": 14,
+   "n": 19,
+   "exact_ci95": [
+    0.526,
+    0.895
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     14,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "C4": {
+   "exact": 14,
+   "n": 19,
+   "exact_ci95": [
+    0.526,
+    0.895
+   ],
+   "weighted_kappa": 0.0,
+   "flagged": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "flagged_f1_ci95": [
+    0.0,
+    0.0
+   ],
+   "confusion_tool_rows_rater_cols": [
+    [
+     14,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "rater_n_valid": 19,
+ "rater_distribution": {
+  "Low": 17,
+  "Medium": 10,
+  "High": 1
+ },
+ "rater_distribution_valid": {
+  "Low": 14,
+  "Medium": 5
+ },
+ "policy_outcomes_C3": {
+  "checked": 8,
+  "Privacy policy found but not checked: it is hosted on another site.": 5,
+  "No privacy policy link was found on this page.": 7,
+  "Privacy policy found but not checked: it could not be downloaded.": 5,
+  "Privacy policy found but not checked: it could not be read.": 1,
+  "Privacy policy found but not checked: no readable text was found.": 2
+ },
+ "category_vs_proposed": {
+  "zero-shot (all)": {
+   "agree": 21,
+   "n": 28,
+   "uncertain_low_conf": 0
+  },
+  "zero-shot (valid)": {
+   "agree": 16,
+   "n": 19,
+   "uncertain_low_conf": 0
+  },
+  "SetFit (all)": {
+   "agree": 22,
+   "n": 28,
+   "uncertain_low_conf": 15
+  },
+  "SetFit (valid)": {
+   "agree": 17,
+   "n": 19,
+   "uncertain_low_conf": 7
+  }
+ },
+ "observed": {
+  "sites_with_any_request": 0,
+  "requests_without_click": {},
+  "requests_any": {},
+  "third_parties_median": 4.0,
+  "trackers_median": 1.0,
+  "policy_link_found": 21,
+  "policy_checked_C3": 8,
+  "max_live_score": {
+   "C0": 25,
+   "C1": 25,
+   "C2": 25,
+   "C3": 25,
+   "C4": 25
+  }
+ },
+ "performance": {
+  "collect_ms": {
+   "median": 39,
+   "p90": 73,
+   "max": 149,
+   "n": 31
+  },
+  "C0_ms": {
+   "median": 0,
+   "p90": 0,
+   "max": 1,
+   "n": 31
+  },
+  "C1_ms": {
+   "median": 1029,
+   "p90": 1475,
+   "max": 1773,
+   "n": 31
+  },
+  "C2_ms": {
+   "median": 339,
+   "p90": 527,
+   "max": 739,
+   "n": 31
+  },
+  "C3_ms": {
+   "median": 319,
+   "p90": 8096,
+   "max": 11260,
+   "n": 31
+  },
+  "C4_ms": {
+   "median": 98,
+   "p90": 156,
+   "max": 251,
+   "n": 31
+  },
+  "model_load_ms": {
+   "minilm": {
+    "median": 696,
+    "p90": 1043,
+    "max": 1182,
+    "n": 31
+   },
+   "category": {
+    "median": 231,
+    "p90": 375,
+    "max": 482,
+    "n": 31
+   }
+  },
+  "js_heap_mb": {
+   "median": 62,
+   "p90": 65.2,
+   "max": 65.6,
+   "n": 31
+  }
+ }
+}

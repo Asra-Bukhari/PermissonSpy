@@ -1,0 +1,554 @@
+{
+ "id": "A",
+ "domain": "controlled-a",
+ "url": "http://localhost:8080/a/",
+ "proposedCategory": null,
+ "scannedAt": "2026-12-01T21:05:26.211Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 4000
+ },
+ "finalUrl": "http://localhost:8080/a/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "http://localhost:8080/a/",
+  "origin": "http://localhost:8080",
+  "site": "localhost",
+  "https": false,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [],
+  "title": "How the Bicycle Changed Everyday Life | Pedal History",
+  "description": "A short history of the bicycle, from the 1817 running machine to the safety bicycle, and how it changed travel, work and women's independence.",
+  "text": "Pedal History · an independent history site How the bicycle changed everyday life In 1817 Karl Drais rode a wooden \"running machine\" with no pedals through the streets of Mannheim. Riders pushed it along with their feet. It was a curiosity, but it showed that a person could balance on two wheels in a line. Pedals arrived in the 1860s, attached directly to the front wheel. To go faster, makers enlarged that wheel, producing the high-wheeled \"penny-farthing\". It was quick but dangerous: a stone in the road could throw the rider over the handlebars. The safety bicycle of the 1880s, with two wheels of equal size and a chain driving the rear wheel, solved the problem. Add John Dunlop's pneumatic tyre in 1888 and the modern bicycle was essentially complete. The effect on daily life was large. Workers could live further from factories, doctors could reach patients faster, and in many countries women gained a new kind of independence, along with looser clothing to ride in. Today the bicycle remains one of the most efficient ways to turn human energy into motion, and cities around the world are building lanes to encourage it again. About 1 minute read. PermissionSpy controlled test page A (informational). Privacy policy",
+  "lang": "en",
+  "policyUrl": "http://localhost:8080/a/privacy.html",
+  "collectedAt": "2026-12-01T21:05:30.488Z",
+  "loopback": true,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.9879264381116005
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.005997334766409615
+      },
+      {
+       "category": "Social media",
+       "p": 0.0018332327176863528
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0014302663867670398
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.001344598986328852
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0007881817224021703
+      },
+      {
+       "category": "News and media",
+       "p": 0.0004143053865410083
+      },
+      {
+       "category": "Weather",
+       "p": 0.0002260299953291086
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.000029835919164249005
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.000009776007771217405
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.9879264381116005
+     },
+     "uncertain": false,
+     "textLength": 699,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.01,
+       "expected": 1.98
+      },
+      "camera": {
+       "gap": 0.99,
+       "expected": 0.01
+      },
+      "microphone": {
+       "gap": 0.99,
+       "expected": 0.01
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1495
+   },
+   "totalMs": 1495
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.4196936446956109
+      },
+      {
+       "category": "News and media",
+       "p": 0.158084446810358
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.08614214181314758
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.06506245077769601
+      },
+      {
+       "category": "Shopping",
+       "p": 0.05447181451548288
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0505693304919124
+      },
+      {
+       "category": "Social media",
+       "p": 0.0451751960754355
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.0447113294267768
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03952095080707187
+      },
+      {
+       "category": "Weather",
+       "p": 0.03656869458650806
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.4196936446956109
+     },
+     "uncertain": false,
+     "textLength": 699,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.77,
+       "expected": 0.46
+      },
+      "camera": {
+       "gap": 0.82,
+       "expected": 0.36
+      },
+      "microphone": {
+       "gap": 0.85,
+       "expected": 0.31
+      },
+      "notifications": {
+       "gap": 0.39,
+       "expected": 1.22
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 527
+   },
+   "totalMs": 527
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.4196936446956109
+      },
+      {
+       "category": "News and media",
+       "p": 0.158084446810358
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.08614214181314758
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.06506245077769601
+      },
+      {
+       "category": "Shopping",
+       "p": 0.05447181451548288
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0505693304919124
+      },
+      {
+       "category": "Social media",
+       "p": 0.0451751960754355
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.0447113294267768
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03952095080707187
+      },
+      {
+       "category": "Weather",
+       "p": 0.03656869458650806
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.4196936446956109
+     },
+     "uncertain": false,
+     "textLength": 699,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.77,
+       "expected": 0.46
+      },
+      "camera": {
+       "gap": 0.82,
+       "expected": 0.36
+      },
+      "microphone": {
+       "gap": 0.85,
+       "expected": 0.31
+      },
+      "notifications": {
+       "gap": 0.39,
+       "expected": 1.22
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "http://localhost:8080/a/privacy.html",
+     "segments": 6,
+     "findings": [
+      "The policy says it does not share data with third parties; few or no known trackers were seen."
+     ],
+     "topics": [
+      "First Party Collection/Use (3)",
+      "Do Not Track (2)",
+      "Other (2)",
+      "Third Party Sharing/Collection (1)"
+     ],
+     "noSharingClaims": 1,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 161
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 140,
+    "policy": 179
+   },
+   "totalMs": 319
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.4196936446956109
+      },
+      {
+       "category": "News and media",
+       "p": 0.158084446810358
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.08614214181314758
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.06506245077769601
+      },
+      {
+       "category": "Shopping",
+       "p": 0.05447181451548288
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0505693304919124
+      },
+      {
+       "category": "Social media",
+       "p": 0.0451751960754355
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.0447113294267768
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03952095080707187
+      },
+      {
+       "category": "Weather",
+       "p": 0.03656869458650806
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.4196936446956109
+     },
+     "uncertain": false,
+     "textLength": 699,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.77,
+       "expected": 0.46
+      },
+      "camera": {
+       "gap": 0.82,
+       "expected": 0.36
+      },
+      "microphone": {
+       "gap": 0.85,
+       "expected": 0.31
+      },
+      "notifications": {
+       "gap": 0.39,
+       "expected": 1.22
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "http://localhost:8080/a/privacy.html",
+     "segments": 6,
+     "findings": [
+      "The policy says it does not share data with third parties; few or no known trackers were seen."
+     ],
+     "topics": [
+      "First Party Collection/Use (3)",
+      "Do Not Track (2)",
+      "Other (2)",
+      "Third Party Sharing/Collection (1)"
+     ],
+     "noSharingClaims": 1,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 161
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 107,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 108
+  }
+ },
+ "perf": {
+  "wallMs": 2843,
+  "collectMs": 39,
+  "modelLoadMs": {
+   "minilm": 1043,
+   "category": 320
+  },
+  "jsHeapMB": 37.7
+ }
+}

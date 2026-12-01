@@ -1,0 +1,534 @@
+{
+ "id": "24",
+ "domain": "bankofamerica.com",
+ "url": "https://www.bankofamerica.com/",
+ "proposedCategory": "Banking and finance",
+ "scannedAt": "2026-12-01T21:10:41.609Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.bankofamerica.com/",
+ "httpStatus": 403,
+ "scan": {
+  "url": "https://www.bankofamerica.com/",
+  "origin": "https://www.bankofamerica.com",
+  "site": "bankofamerica.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [],
+  "title": "Access Denied",
+  "description": "",
+  "text": "Access Denied You don't have permission to access \"http://www.bankofamerica.com/\" on this server. Reference #18.8bac3017.1796159444.833c8067 https://errors.edgesuite.net/18.8bac3017.1796159444.833c8067",
+  "lang": "",
+  "policyUrl": null,
+  "collectedAt": "2026-12-01T21:10:48.645Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.9999875994644507
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.000004679858216369766
+      },
+      {
+       "category": "Shopping",
+       "p": 0.000003443192118966208
+      },
+      {
+       "category": "Weather",
+       "p": 0.0000019673733538167615
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.0000014824447658591225
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 2.6690047134316206e-7
+      },
+      {
+       "category": "News and media",
+       "p": 2.442588186620486e-7
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 1.929978039237031e-7
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 8.49314689894981e-8
+      },
+      {
+       "category": "Social media",
+       "p": 3.857853136430791e-8
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.9999875994644507
+     },
+     "uncertain": false,
+     "textLength": 216,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.5,
+       "expected": 1
+      },
+      "camera": {
+       "gap": 0.5,
+       "expected": 1
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 729
+   },
+   "totalMs": 729
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.45005428790455526
+      },
+      {
+       "category": "Weather",
+       "p": 0.08644927977599907
+      },
+      {
+       "category": "News and media",
+       "p": 0.07624550828931435
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.07313188725353689
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.06677394832931675
+      },
+      {
+       "category": "Social media",
+       "p": 0.0642936124123254
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.049557396906588634
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.04918177386028911
+      },
+      {
+       "category": "Shopping",
+       "p": 0.04607284524318808
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.038239460024886374
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.45005428790455526
+     },
+     "uncertain": false,
+     "textLength": 216,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.52,
+       "expected": 0.96
+      },
+      "camera": {
+       "gap": 0.62,
+       "expected": 0.76
+      },
+      "microphone": {
+       "gap": 0.84,
+       "expected": 0.31
+      },
+      "notifications": {
+       "gap": 0.38,
+       "expected": 1.24
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 228
+   },
+   "totalMs": 228
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 3,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "M3",
+     "points": 3,
+     "text": "No privacy policy link was found on this page.",
+     "evidence": "Page links",
+     "part": "policy"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 3,
+     "capped": 3
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.45005428790455526
+      },
+      {
+       "category": "Weather",
+       "p": 0.08644927977599907
+      },
+      {
+       "category": "News and media",
+       "p": 0.07624550828931435
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.07313188725353689
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.06677394832931675
+      },
+      {
+       "category": "Social media",
+       "p": 0.0642936124123254
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.049557396906588634
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.04918177386028911
+      },
+      {
+       "category": "Shopping",
+       "p": 0.04607284524318808
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.038239460024886374
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.45005428790455526
+     },
+     "uncertain": false,
+     "textLength": 216,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.52,
+       "expected": 0.96
+      },
+      "camera": {
+       "gap": 0.62,
+       "expected": 0.76
+      },
+      "microphone": {
+       "gap": 0.84,
+       "expected": 0.31
+      },
+      "notifications": {
+       "gap": 0.38,
+       "expected": 1.24
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "message": "No privacy policy link was found on this page."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 47,
+    "policy": 5
+   },
+   "totalMs": 51
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 3,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "M3",
+     "points": 3,
+     "text": "No privacy policy link was found on this page.",
+     "evidence": "Page links",
+     "part": "policy"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 3,
+     "capped": 3
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.45005428790455526
+      },
+      {
+       "category": "Weather",
+       "p": 0.08644927977599907
+      },
+      {
+       "category": "News and media",
+       "p": 0.07624550828931435
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.07313188725353689
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.06677394832931675
+      },
+      {
+       "category": "Social media",
+       "p": 0.0642936124123254
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.049557396906588634
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.04918177386028911
+      },
+      {
+       "category": "Shopping",
+       "p": 0.04607284524318808
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.038239460024886374
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.45005428790455526
+     },
+     "uncertain": false,
+     "textLength": 216,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.52,
+       "expected": 0.96
+      },
+      "camera": {
+       "gap": 0.62,
+       "expected": 0.76
+      },
+      "microphone": {
+       "gap": 0.84,
+       "expected": 0.31
+      },
+      "notifications": {
+       "gap": 0.38,
+       "expected": 1.24
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "message": "No privacy policy link was found on this page."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 45,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 46
+  }
+ },
+ "perf": {
+  "wallMs": 1358,
+  "collectMs": 34,
+  "modelLoadMs": {
+   "minilm": 533,
+   "category": 181
+  },
+  "jsHeapMB": 61.8
+ }
+}

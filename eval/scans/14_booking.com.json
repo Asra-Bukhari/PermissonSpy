@@ -1,0 +1,771 @@
+{
+ "id": "14",
+ "domain": "booking.com",
+ "url": "https://www.booking.com/",
+ "proposedCategory": "Maps, travel, ride and delivery",
+ "scannedAt": "2026-12-01T21:08:31.804Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.booking.com/?chal_t=1796159313720&force_referer=",
+ "httpStatus": 202,
+ "scan": {
+  "url": "https://www.booking.com/?chal_t=1796159313720&force_referer=",
+  "origin": "https://www.booking.com",
+  "site": "booking.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "bstatic.com",
+    "count": 172,
+    "types": [
+     "link",
+     "img",
+     "script",
+     "other"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "cookielaw.org",
+    "count": 6,
+    "types": [
+     "script",
+     "xmlhttprequest",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "bing.com",
+    "count": 6,
+    "types": [
+     "script",
+     "beacon",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com",
+    "count": 5,
+    "types": [
+     "script",
+     "fetch",
+     "link",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "criteo.com",
+    "count": 4,
+    "types": [
+     "script",
+     "iframe"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "amazon-adsystem.com",
+    "count": 4,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "awswaf.com",
+    "count": 3,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 2,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "adsrvr.org",
+    "count": 2,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "onetrust.com",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "yimg.jp",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "redditstatic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "flvcdn.net",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleclick.net",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "reddit.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "yahoo.co.jp",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   }
+  ],
+  "title": "Booking.com | Official site | The best hotels, flights, car rentals & accommodations",
+  "description": "Explore the world with Booking.com. Big savings on homes, hotels, flights, car rentals, taxis, and attractions – build your perfect trip on any budget.",
+  "text": "Skip to main content PKR List your property Register Sign in Stays Flights Flight + Hotel Car rental Cruises Attractions Transfers Offer ends in 11:51:22 It’s Travel Tuesday! Last chance to save Your next trip for less – this Black Friday. Book before December 2, 2026. Explore Black Friday Deals Search in your own words Select dates Check-in date — Check-out date Select occupancy 2 adults · 0 children · 1 room Search I'm traveling for work Why Booking.com? Book now, pay at the property FREE cancellation on most rooms 300M+ reviews from fellow travelers Get trusted information from guests like you 2+ million properties worldwide Hotels, guest houses, apartments, and more… Trusted 24/7 customer service you can rely on We're always here to help Offers Promotions, deals, and special offers for you Our best offer ever Earn $300 in Travel Credits After qualifying purchases on the Genius Rewards Visa®. Offer valid through 12/2/26. Terms apply. Learn more Late Escape Deal 15% or more off end-of-year stays Get away for less with Late Escape Deals. Book by Jan 7, 2027 for stays between Oct 1, 2026 and Jan 7, 2027. Search deals Black Friday Deals Up to 20% off things to do Save on the experiences that make your trip. Find deals on attractions Black Friday Deals Find great flight deals worldwide Fly away with our Black Friday Deals. Discover flight deals Black Friday Deals Save 15% on airport transfers Get there and back easier. Discover Black Friday Deals Black Friday Deals Up to 25% off car rental Save on car rentals and make getting there easier. See car rental deals Black Friday Deals Up to $2,000 onboard credit Enjoy smooth sailing with Black Friday cruise deals. See cruise deals Trending destinations Most popular choices for travelers from the United States Las Vegas Orlando New York Atlanta Tokyo Looking for a ski trip? Explore resorts, flights, and more to start planning North American Mountains Colorado • California • Alberta and more European Alps Austrian Alps • Swis",
+  "lang": "en-us",
+  "policyUrl": "https://www.booking.com/content/privacy.html",
+  "collectedAt": "2026-12-01T21:08:38.808Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (criteo.com, googletagmanager.com, onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (criteo.com, googletagmanager.com, onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.9953373180996468
+      },
+      {
+       "category": "Shopping",
+       "p": 0.002033355514455223
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0014830037714032545
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.000980220539255782
+      },
+      {
+       "category": "Weather",
+       "p": 0.00011563121888857624
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.00004602358216840167
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.0000033243311765846824
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 9.136344876856296e-7
+      },
+      {
+       "category": "Social media",
+       "p": 1.1446729504816912e-7
+      },
+      {
+       "category": "News and media",
+       "p": 9.484122294614527e-8
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.9953373180996468
+     },
+     "uncertain": false,
+     "textLength": 739,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0,
+       "expected": 1.99
+      },
+      "camera": {
+       "gap": 1,
+       "expected": 0
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1442
+   },
+   "totalMs": 1442
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (criteo.com, googletagmanager.com, onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.5731589722873734
+      },
+      {
+       "category": "News and media",
+       "p": 0.07332895756588893
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.06275290034102143
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.06077948897093748
+      },
+      {
+       "category": "Shopping",
+       "p": 0.04851033033996924
+      },
+      {
+       "category": "Weather",
+       "p": 0.048440445366160545
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0371600187436946
+      },
+      {
+       "category": "Social media",
+       "p": 0.034693790431273255
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.032188386317489
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.028986709636192192
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.5731589722873734
+     },
+     "uncertain": false,
+     "textLength": 739,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.27,
+       "expected": 1.46
+      },
+      "camera": {
+       "gap": 0.89,
+       "expected": 0.22
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.16
+      },
+      "notifications": {
+       "gap": 0.42,
+       "expected": 1.16
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 404
+   },
+   "totalMs": 404
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (criteo.com, googletagmanager.com, onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.5731589722873734
+      },
+      {
+       "category": "News and media",
+       "p": 0.07332895756588893
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.06275290034102143
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.06077948897093748
+      },
+      {
+       "category": "Shopping",
+       "p": 0.04851033033996924
+      },
+      {
+       "category": "Weather",
+       "p": 0.048440445366160545
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0371600187436946
+      },
+      {
+       "category": "Social media",
+       "p": 0.034693790431273255
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.032188386317489
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.028986709636192192
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.5731589722873734
+     },
+     "uncertain": false,
+     "textLength": 739,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.27,
+       "expected": 1.46
+      },
+      "camera": {
+       "gap": 0.89,
+       "expected": 0.22
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.16
+      },
+      "notifications": {
+       "gap": 0.42,
+       "expected": 1.16
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://www.booking.com/content/privacy.html",
+     "segments": 80,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (66)",
+      "Other (13)",
+      "User Choice/Control (5)",
+      "Third Party Sharing/Collection (4)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 4828
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 123,
+    "policy": 5536
+   },
+   "totalMs": 5660
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (criteo.com, googletagmanager.com, onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.5731589722873734
+      },
+      {
+       "category": "News and media",
+       "p": 0.07332895756588893
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.06275290034102143
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.06077948897093748
+      },
+      {
+       "category": "Shopping",
+       "p": 0.04851033033996924
+      },
+      {
+       "category": "Weather",
+       "p": 0.048440445366160545
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0371600187436946
+      },
+      {
+       "category": "Social media",
+       "p": 0.034693790431273255
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.032188386317489
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.028986709636192192
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.5731589722873734
+     },
+     "uncertain": false,
+     "textLength": 739,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.27,
+       "expected": 1.46
+      },
+      "camera": {
+       "gap": 0.89,
+       "expected": 0.22
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.16
+      },
+      "notifications": {
+       "gap": 0.42,
+       "expected": 1.16
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://www.booking.com/content/privacy.html",
+     "segments": 80,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (66)",
+      "Other (13)",
+      "User Choice/Control (5)",
+      "Third Party Sharing/Collection (4)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 4828
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 97,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 98
+  }
+ },
+ "perf": {
+  "wallMs": 8209,
+  "collectMs": 72,
+  "modelLoadMs": {
+   "minilm": 1088,
+   "category": 280
+  },
+  "jsHeapMB": 50.4
+ }
+}

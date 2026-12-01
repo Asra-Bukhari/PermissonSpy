@@ -1,0 +1,648 @@
+{
+ "id": "6",
+ "domain": "ikea.com",
+ "url": "https://www.ikea.com/",
+ "proposedCategory": "Shopping",
+ "scannedAt": "2026-12-01T21:06:51.724Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.ikea.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.ikea.com/",
+  "origin": "https://www.ikea.com",
+  "site": "ikea.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "cookielaw.org",
+    "count": 6,
+    "types": [
+     "script",
+     "xmlhttprequest",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "onetrust.com",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   }
+  ],
+  "title": "Hej! Welcome to IKEA Global",
+  "description": "Furniture, home accessories, design ideas and inspiration for big dreams and small budgets. A better everyday life begins at home!",
+  "text": "Skip to main content Stories Jobs Newsroom Our business Welcome to IKEA Global! Make space for what you love Statement-making storage with BILLY Pause video of a BILLY bookcase. Go shopping at IKEA dot a e(العربية), or use the store selector to search for another store Go shopping Store: IKEA.ae (ar) Cosy textiles with a nod to nature Full-on flower power A mattress with a difference Sleep easy with VÅLFJÄLLET video of a person doing different activities in a bed. Decorate for the holidays Fill your home with festive cheer Play video of a festive table being decorated. Hej from Älmhult, Sweden! IKEA Museum turns 10 Step into autumn style Time to get cosy Cook, relax, socialise Storage is the star of this versatile kitchen By IKEA and XBOX Game on with YXSTABY! Recycled materials at IKEA Cotton, thoughtfully rewoven The ALPTALL collection Welcome to the wild side! An everyday icon 30 years of FRAKTA! Play video of FRAKTA bag. The updated FRAKTA bag Carrying the blue bag into the future The KRONÖREN storage family Effortlessly organised The KOMPISHÄNG collection For life on the move Bringing art to life at home The KONSTRUNDA collection Back at it! Take a look at some inspiring tips and ideas to make play, study and work spaces really work for everyone in the family – big or small! Skip carousel Do-it-all study and hobby ideas All set for school! College room essentials Sleep, study & hangout ready Inspiring home office ideas Let's get to work Make space for what you love A storage-packed studio ASPUDDEN kitchen series Innovation on all fronts Home furniture looks from 2016 Was it really a decade ago? Play video of a round image of a room transitioning into circles and text \"2016\". A living room to love Modern, warm and Nordic 40+ playful new products IKEA PS 2026 Play video International Sales Inter IKEA Group IKEA Museum Cookie settings Privacy & Cookie statement Contact IKEA / Submit complaint Frequently asked questions Sitemap Legal © Inter IKEA Systems B.V. 1999 ",
+  "lang": "en",
+  "policyUrl": "https://www.ikea.com/global/en/legal/privacy-cookie-statement/",
+  "collectedAt": "2026-12-01T21:06:59.448Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 5,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 3,
+     "text": "1 of them is on the EasyPrivacy tracker list (onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 2,
+     "text": "Contacts 2 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 5,
+     "capped": 5
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 5,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 3,
+     "text": "1 of them is on the EasyPrivacy tracker list (onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 2,
+     "text": "Contacts 2 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 5,
+     "capped": 5
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Shopping",
+       "p": 0.9404877430082415
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.05764081021509513
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.0015097360463770884
+      },
+      {
+       "category": "Social media",
+       "p": 0.00013183467883174518
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.00011415261147493587
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.00005551930293041011
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.00003142184410086646
+      },
+      {
+       "category": "Weather",
+       "p": 0.000010289424901439929
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.000009310683362951892
+      },
+      {
+       "category": "News and media",
+       "p": 0.00000918218468368681
+      }
+     ],
+     "top": {
+      "category": "Shopping",
+      "p": 0.9404877430082415
+     },
+     "uncertain": false,
+     "textLength": 660,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.47,
+       "expected": 1.06
+      },
+      "camera": {
+       "gap": 1,
+       "expected": 0
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1475
+   },
+   "totalMs": 1475
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 5,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 3,
+     "text": "1 of them is on the EasyPrivacy tracker list (onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 2,
+     "text": "Contacts 2 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 5,
+     "capped": 5
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.3962867188360369
+      },
+      {
+       "category": "Shopping",
+       "p": 0.29109401452403383
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.04887844140316917
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.04670850805649174
+      },
+      {
+       "category": "News and media",
+       "p": 0.044870198313047206
+      },
+      {
+       "category": "Social media",
+       "p": 0.04097270470569521
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.0406041806227302
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.031817559808887896
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.030909719025133144
+      },
+      {
+       "category": "Weather",
+       "p": 0.027857954704774663
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.3962867188360369
+     },
+     "uncertain": true,
+     "textLength": 660,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.74,
+       "expected": 0.53
+      },
+      "camera": {
+       "gap": 0.88,
+       "expected": 0.25
+      },
+      "microphone": {
+       "gap": 0.89,
+       "expected": 0.22
+      },
+      "notifications": {
+       "gap": 0.44,
+       "expected": 1.12
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 425
+   },
+   "totalMs": 425
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 5,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 3,
+     "text": "1 of them is on the EasyPrivacy tracker list (onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 2,
+     "text": "Contacts 2 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 5,
+     "capped": 5
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.3962867188360369
+      },
+      {
+       "category": "Shopping",
+       "p": 0.29109401452403383
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.04887844140316917
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.04670850805649174
+      },
+      {
+       "category": "News and media",
+       "p": 0.044870198313047206
+      },
+      {
+       "category": "Social media",
+       "p": 0.04097270470569521
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.0406041806227302
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.031817559808887896
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.030909719025133144
+      },
+      {
+       "category": "Weather",
+       "p": 0.027857954704774663
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.3962867188360369
+     },
+     "uncertain": true,
+     "textLength": 660,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.74,
+       "expected": 0.53
+      },
+      "camera": {
+       "gap": 0.88,
+       "expected": 0.25
+      },
+      "microphone": {
+       "gap": 0.89,
+       "expected": 0.22
+      },
+      "notifications": {
+       "gap": 0.44,
+       "expected": 1.12
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://www.ikea.com/global/en/legal/privacy-cookie-statement/",
+     "segments": 80,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (46)",
+      "Other (26)",
+      "User Choice/Control (11)",
+      "Data Retention (10)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": false
+     },
+     "labelMs": 7061
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 123,
+    "policy": 7239
+   },
+   "totalMs": 7362
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 5,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 3,
+     "text": "1 of them is on the EasyPrivacy tracker list (onetrust.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 2,
+     "text": "Contacts 2 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 5,
+     "capped": 5
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.3962867188360369
+      },
+      {
+       "category": "Shopping",
+       "p": 0.29109401452403383
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.04887844140316917
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.04670850805649174
+      },
+      {
+       "category": "News and media",
+       "p": 0.044870198313047206
+      },
+      {
+       "category": "Social media",
+       "p": 0.04097270470569521
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.0406041806227302
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.031817559808887896
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.030909719025133144
+      },
+      {
+       "category": "Weather",
+       "p": 0.027857954704774663
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.3962867188360369
+     },
+     "uncertain": true,
+     "textLength": 660,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.74,
+       "expected": 0.53
+      },
+      "camera": {
+       "gap": 0.88,
+       "expected": 0.25
+      },
+      "microphone": {
+       "gap": 0.89,
+       "expected": 0.22
+      },
+      "notifications": {
+       "gap": 0.44,
+       "expected": 1.12
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://www.ikea.com/global/en/legal/privacy-cookie-statement/",
+     "segments": 80,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (46)",
+      "Other (26)",
+      "User Choice/Control (11)",
+      "Data Retention (10)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": false
+     },
+     "labelMs": 7061
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 193,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 194
+  }
+ },
+ "perf": {
+  "wallMs": 9971,
+  "collectMs": 69,
+  "modelLoadMs": {
+   "minilm": 1039,
+   "category": 274
+  },
+  "jsHeapMB": 24.7
+ }
+}

@@ -1,0 +1,716 @@
+{
+ "id": "C",
+ "domain": "controlled-c",
+ "url": "http://localhost:8080/c/",
+ "proposedCategory": null,
+ "scannedAt": "2026-12-01T21:05:39.750Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 4000
+ },
+ "finalUrl": "http://localhost:8080/c/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "http://localhost:8080/c/",
+  "origin": "http://localhost:8080",
+  "site": "localhost",
+  "https": false,
+  "permissions": {
+   "geolocation": "denied",
+   "camera": "prompt",
+   "microphone": "denied",
+   "notifications": "denied"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "jsdelivr.net",
+    "count": 1,
+    "types": [
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "fonts.googleapis.com",
+    "count": 1,
+    "types": [
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "cloudflare.com",
+    "count": 1,
+    "types": [
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "jquery.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "unpkg.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google-analytics.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "scorecardresearch.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "segment.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   }
+  ],
+  "title": "Five Habits for Better Sleep | The Daily Read",
+  "description": "Simple, evidence-based habits that help adults fall asleep faster and wake up rested: a fixed schedule, morning light, less caffeine, a cool room and a wind-down routine.",
+  "text": "The Daily Read · lifestyle and wellbeing articles Five habits for better sleep Most adults need seven to nine hours of sleep, yet many struggle to fall asleep or wake up tired. These five habits are simple and well supported by sleep research. 1. Keep a fixed schedule. Going to bed and getting up at the same time every day, including weekends, keeps your body clock steady. 2. Get morning light. Ten minutes of daylight soon after waking tells your brain when the day starts. 3. Cut caffeine after lunch. Caffeine stays in the body for hours and can delay sleep even if you do not notice it. 4. Keep the bedroom cool and dark. A slightly cool room helps your body temperature drop, which signals that it is time to sleep. 5. Build a wind-down routine. Reading or stretching for twenty minutes, away from bright screens, makes it easier to switch off. PermissionSpy controlled test page C (third-party heavy). Privacy policy",
+  "lang": "en",
+  "policyUrl": "http://localhost:8080/c/privacy.html",
+  "collectedAt": "2026-12-01T21:05:45.424Z",
+  "loopback": true,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 21,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 12,
+     "text": "4 of them are on the EasyPrivacy tracker list (google-analytics.com, scorecardresearch.com, googletagmanager.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 9,
+     "text": "Contacts 9 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 21,
+     "capped": 21
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 21,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 12,
+     "text": "4 of them are on the EasyPrivacy tracker list (google-analytics.com, scorecardresearch.com, googletagmanager.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 9,
+     "text": "Contacts 9 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 21,
+     "capped": 21
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Video calls and messaging",
+       "p": 0.3029523595492918
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.2117103518456954
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.16424535619270136
+      },
+      {
+       "category": "Weather",
+       "p": 0.12464268509041088
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.08852641618042145
+      },
+      {
+       "category": "News and media",
+       "p": 0.052574110456314986
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.03266601517993019
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.01418965898928112
+      },
+      {
+       "category": "Social media",
+       "p": 0.007975202536169424
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0005178439797834654
+      }
+     ],
+     "top": {
+      "category": "Video calls and messaging",
+      "p": 0.3029523595492918
+     },
+     "uncertain": true,
+     "textLength": 718,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "camera": {
+       "gap": 0.67,
+       "expected": 0.67
+      },
+      "microphone": {
+       "gap": 0.67,
+       "expected": 0.65
+      },
+      "notifications": {
+       "gap": 0.27,
+       "expected": 1.46
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1000
+   },
+   "totalMs": 1000
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 21,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 12,
+     "text": "4 of them are on the EasyPrivacy tracker list (google-analytics.com, scorecardresearch.com, googletagmanager.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 9,
+     "text": "Contacts 9 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 21,
+     "capped": 21
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.4908236374639776
+      },
+      {
+       "category": "Weather",
+       "p": 0.13513035032408924
+      },
+      {
+       "category": "News and media",
+       "p": 0.07560912768637555
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.06315336145912534
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.05510477519199206
+      },
+      {
+       "category": "Social media",
+       "p": 0.04787393619643619
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03632205105604609
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.03418246437134182
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.032922819225294386
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.028877477025321598
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.4908236374639776
+     },
+     "uncertain": false,
+     "textLength": 718,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.72,
+       "expected": 0.56
+      },
+      "camera": {
+       "gap": 0.85,
+       "expected": 0.3
+      },
+      "microphone": {
+       "gap": 0.88,
+       "expected": 0.24
+      },
+      "notifications": {
+       "gap": 0.36,
+       "expected": 1.28
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 365
+   },
+   "totalMs": 365
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 31,
+   "level": "Medium",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 12,
+     "text": "4 of them are on the EasyPrivacy tracker list (google-analytics.com, scorecardresearch.com, googletagmanager.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "M1",
+     "points": 10,
+     "text": "Possible mismatch: the policy says it does not share data with third parties, but the page contacts 4 known tracker domains.",
+     "evidence": "Policy: \"We do not sell or share your personal information with third parties. Your data stays with us.\"",
+     "part": "policy"
+    },
+    {
+     "id": "R4a",
+     "points": 9,
+     "text": "Contacts 9 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 21,
+     "capped": 21
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 10,
+     "capped": 10
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.4908236374639776
+      },
+      {
+       "category": "Weather",
+       "p": 0.13513035032408924
+      },
+      {
+       "category": "News and media",
+       "p": 0.07560912768637555
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.06315336145912534
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.05510477519199206
+      },
+      {
+       "category": "Social media",
+       "p": 0.04787393619643619
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03632205105604609
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.03418246437134182
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.032922819225294386
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.028877477025321598
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.4908236374639776
+     },
+     "uncertain": false,
+     "textLength": 718,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.72,
+       "expected": 0.56
+      },
+      "camera": {
+       "gap": 0.85,
+       "expected": 0.3
+      },
+      "microphone": {
+       "gap": 0.88,
+       "expected": 0.24
+      },
+      "notifications": {
+       "gap": 0.36,
+       "expected": 1.28
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "http://localhost:8080/c/privacy.html",
+     "segments": 6,
+     "findings": [
+      "Possible mismatch: the policy says it does not share data with third parties, but the page contacts 4 known tracker domains."
+     ],
+     "topics": [
+      "Other (3)",
+      "First Party Collection/Use (2)",
+      "Third Party Sharing/Collection (1)",
+      "User Access, Edit and Deletion (1)"
+     ],
+     "noSharingClaims": 1,
+     "mentions": {
+      "geolocation": false,
+      "camera": false,
+      "microphone": false,
+      "notifications": false
+     },
+     "labelMs": 112
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 107,
+    "policy": 124
+   },
+   "totalMs": 230
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 31,
+   "level": "Medium",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 12,
+     "text": "4 of them are on the EasyPrivacy tracker list (google-analytics.com, scorecardresearch.com, googletagmanager.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "M1",
+     "points": 10,
+     "text": "Possible mismatch: the policy says it does not share data with third parties, but the page contacts 4 known tracker domains.",
+     "evidence": "Policy: \"We do not sell or share your personal information with third parties. Your data stays with us.\"",
+     "part": "policy"
+    },
+    {
+     "id": "R4a",
+     "points": 9,
+     "text": "Contacts 9 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 21,
+     "capped": 21
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 10,
+     "capped": 10
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.4908236374639776
+      },
+      {
+       "category": "Weather",
+       "p": 0.13513035032408924
+      },
+      {
+       "category": "News and media",
+       "p": 0.07560912768637555
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.06315336145912534
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.05510477519199206
+      },
+      {
+       "category": "Social media",
+       "p": 0.04787393619643619
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03632205105604609
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.03418246437134182
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.032922819225294386
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.028877477025321598
+      }
+     ],
+     "top": {
+      "category": "Blogs, recipes and general information",
+      "p": 0.4908236374639776
+     },
+     "uncertain": false,
+     "textLength": 718,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.72,
+       "expected": 0.56
+      },
+      "camera": {
+       "gap": 0.85,
+       "expected": 0.3
+      },
+      "microphone": {
+       "gap": 0.88,
+       "expected": 0.24
+      },
+      "notifications": {
+       "gap": 0.36,
+       "expected": 1.28
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "http://localhost:8080/c/privacy.html",
+     "segments": 6,
+     "findings": [
+      "Possible mismatch: the policy says it does not share data with third parties, but the page contacts 4 known tracker domains."
+     ],
+     "topics": [
+      "Other (3)",
+      "First Party Collection/Use (2)",
+      "Third Party Sharing/Collection (1)",
+      "User Access, Edit and Deletion (1)"
+     ],
+     "noSharingClaims": 1,
+     "mentions": {
+      "geolocation": false,
+      "camera": false,
+      "microphone": false,
+      "notifications": false
+     },
+     "labelMs": 112
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 122,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 123
+  }
+ },
+ "perf": {
+  "wallMs": 2334,
+  "collectMs": 24,
+  "modelLoadMs": {
+   "minilm": 608,
+   "category": 254
+  },
+  "jsHeapMB": 41.1
+ }
+}

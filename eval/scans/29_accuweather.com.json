@@ -1,0 +1,534 @@
+{
+ "id": "29",
+ "domain": "accuweather.com",
+ "url": "https://www.accuweather.com/",
+ "proposedCategory": "Weather",
+ "scannedAt": "2026-12-01T21:11:35.525Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.accuweather.com/",
+ "httpStatus": 403,
+ "scan": {
+  "url": "https://www.accuweather.com/",
+  "origin": "https://www.accuweather.com",
+  "site": "accuweather.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [],
+  "title": "Access Denied",
+  "description": "",
+  "text": "Access Denied You don't have permission to access \"http://www.accuweather.com/\" on this server. Reference #18.49ca3017.1796159497.5e941eb3 https://errors.edgesuite.net/18.49ca3017.1796159497.5e941eb3",
+  "lang": "",
+  "policyUrl": null,
+  "collectedAt": "2026-12-01T21:11:42.223Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.9809042952380073
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.0036097281504660537
+      },
+      {
+       "category": "News and media",
+       "p": 0.0032870943022395784
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.0027278420981415447
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.002702308010253362
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.0024448858158138183
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0020739203894948313
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.0014553730802827187
+      },
+      {
+       "category": "Social media",
+       "p": 0.0007091451074735771
+      },
+      {
+       "category": "Shopping",
+       "p": 0.00008540780782732659
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.9809042952380073
+     },
+     "uncertain": false,
+     "textLength": 214,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.01,
+       "expected": 1.97
+      },
+      "camera": {
+       "gap": 0.99,
+       "expected": 0.01
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0.01
+      },
+      "notifications": {
+       "gap": 0.01,
+       "expected": 1.98
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 756
+   },
+   "totalMs": 756
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.18626509319980955
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.17527085354595937
+      },
+      {
+       "category": "Social media",
+       "p": 0.12129372955181535
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.11738406058353547
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.09826518641161192
+      },
+      {
+       "category": "News and media",
+       "p": 0.08460315608328932
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.061027113317949425
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.05771545060618075
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.05316202081188675
+      },
+      {
+       "category": "Shopping",
+       "p": 0.045013335887962275
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.18626509319980955
+     },
+     "uncertain": true,
+     "textLength": 214,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.48,
+       "expected": 1.03
+      },
+      "camera": {
+       "gap": 0.66,
+       "expected": 0.67
+      },
+      "microphone": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "notifications": {
+       "gap": 0.28,
+       "expected": 1.43
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 247
+   },
+   "totalMs": 247
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 3,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "M3",
+     "points": 3,
+     "text": "No privacy policy link was found on this page.",
+     "evidence": "Page links",
+     "part": "policy"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 3,
+     "capped": 3
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.18626509319980955
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.17527085354595937
+      },
+      {
+       "category": "Social media",
+       "p": 0.12129372955181535
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.11738406058353547
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.09826518641161192
+      },
+      {
+       "category": "News and media",
+       "p": 0.08460315608328932
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.061027113317949425
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.05771545060618075
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.05316202081188675
+      },
+      {
+       "category": "Shopping",
+       "p": 0.045013335887962275
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.18626509319980955
+     },
+     "uncertain": true,
+     "textLength": 214,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.48,
+       "expected": 1.03
+      },
+      "camera": {
+       "gap": 0.66,
+       "expected": 0.67
+      },
+      "microphone": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "notifications": {
+       "gap": 0.28,
+       "expected": 1.43
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "message": "No privacy policy link was found on this page."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 47,
+    "policy": 5
+   },
+   "totalMs": 52
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 3,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "M3",
+     "points": 3,
+     "text": "No privacy policy link was found on this page.",
+     "evidence": "Page links",
+     "part": "policy"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 3,
+     "capped": 3
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.18626509319980955
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.17527085354595937
+      },
+      {
+       "category": "Social media",
+       "p": 0.12129372955181535
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.11738406058353547
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.09826518641161192
+      },
+      {
+       "category": "News and media",
+       "p": 0.08460315608328932
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.061027113317949425
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.05771545060618075
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.05316202081188675
+      },
+      {
+       "category": "Shopping",
+       "p": 0.045013335887962275
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.18626509319980955
+     },
+     "uncertain": true,
+     "textLength": 214,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.48,
+       "expected": 1.03
+      },
+      "camera": {
+       "gap": 0.66,
+       "expected": 0.67
+      },
+      "microphone": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "notifications": {
+       "gap": 0.28,
+       "expected": 1.43
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "message": "No privacy policy link was found on this page."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 47,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 48
+  }
+ },
+ "perf": {
+  "wallMs": 1379,
+  "collectMs": 34,
+  "modelLoadMs": {
+   "minilm": 539,
+   "category": 196
+  },
+  "jsHeapMB": 61.8
+ }
+}

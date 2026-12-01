@@ -1,0 +1,725 @@
+{
+ "id": "12",
+ "domain": "whereby.com",
+ "url": "https://whereby.com/",
+ "proposedCategory": "Video calls and messaging",
+ "scannedAt": "2026-12-01T21:07:59.957Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://whereby.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://whereby.com/",
+  "origin": "https://whereby.com",
+  "site": "whereby.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "framerusercontent.com",
+    "count": 75,
+    "types": [
+     "img",
+     "css",
+     "script",
+     "other"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "framer.com",
+    "count": 4,
+    "types": [
+     "script",
+     "beacon",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 3,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "googlesyndication.com",
+    "count": 3,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com",
+    "count": 2,
+    "types": [
+     "script",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "usefathom.com",
+    "count": 2,
+    "types": [
+     "script",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "gstatic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "framerstatic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "drda.io",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "dreamdata.cloud",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "google-analytics.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   }
+  ],
+  "title": "Secure, customizable & reliable WebRTC Video Calls| Whereby",
+  "description": "Host quick instant meetings or embed video calls into your platform with Whereby’s video conferencing API and SDK.",
+  "text": "Products Pricing Developers Resources Log in Sign up Secure video calls. Zero hassle European owned and privacy-first by design, Whereby delivers reliable, user-friendly video calling for individuals, teams and enterprise platforms. Get started Trusted by leading companies like Video calls for every use case Product select meetings For individuals and teams Instant video calls Permanent room links Essential features Basic customization Explore Meetings <> embedded For product builders API integration & SDK tooling Programmatic room creation Extensive features (inc. transcriptions) Advanced customization Explore Embedded \"Seeing 90% of our video calls rated 4 or 5 stars for quality shows us how Whereby has proven to be a dependable part of the telehealth experience for our customers and the people they serve\" Katrina Baxter-Moore Senior Product Manager Whereby for Telehealth Connecting practitioners & patients anywhere, anytime. Learn more Whereby for eLearning Engaging virtual classroom experiences for teachers, coaches and their students. Learn more Why Whereby? Private & secure Privacy, confidentiality and security are very important to us. Built in Europe, our products are GDPR and HIPAA compliant, and ISO 27001 certified. Reliable & scalable Our infrastructure is scalable and offers a consistently high quality video call experience, including in low bandwidth scenarios and on mobile devices. Unrivaled support From our developer docs to our dedicated Success team, we’re here to help. At no extra cost. User-friendly Our UI is built with human experience in mind to reduce tech fatigue and increase engagement through intuitive design and straight-forward usability. Powerful features ready to go Transcriptions File sharing Chat Screen sharing Virtual whiteboard Custom branding Explore features Explore our customer stories How DrDoctor is powering hybrid healthcare for the NHS Read the story How Oh My Mood is Boosting Therapist Job Satisfaction Read the story Why our ",
+  "lang": "en",
+  "policyUrl": "https://whereby.com/information/tos/privacy-policy/",
+  "collectedAt": "2026-12-01T21:08:09.184Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, dreamdata.cloud, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, dreamdata.cloud, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Video calls and messaging",
+       "p": 0.9999999250835346
+      },
+      {
+       "category": "Shopping",
+       "p": 5.6438014229641686e-8
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 8.679378362972427e-9
+      },
+      {
+       "category": "Social media",
+       "p": 7.957614350881546e-9
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 1.4256406179866837e-9
+      },
+      {
+       "category": "Banking and finance",
+       "p": 2.6525838377023815e-10
+      },
+      {
+       "category": "Weather",
+       "p": 1.0380121645191623e-10
+      },
+      {
+       "category": "Education and reference",
+       "p": 2.5281671023280947e-11
+      },
+      {
+       "category": "News and media",
+       "p": 1.514047921376586e-11
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 6.335999904361419e-12
+      }
+     ],
+     "top": {
+      "category": "Video calls and messaging",
+      "p": 0.9999999250835346
+     },
+     "uncertain": false,
+     "textLength": 677,
+     "perPermission": {
+      "geolocation": {
+       "gap": 1,
+       "expected": 0
+      },
+      "camera": {
+       "gap": 0,
+       "expected": 2
+      },
+      "microphone": {
+       "gap": 0,
+       "expected": 2
+      },
+      "notifications": {
+       "gap": 0,
+       "expected": 2
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1323
+   },
+   "totalMs": 1323
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, dreamdata.cloud, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Video calls and messaging",
+       "p": 0.7099136340178367
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.05517608722544908
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.044618369876128626
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03488086932199018
+      },
+      {
+       "category": "Shopping",
+       "p": 0.030007901268612497
+      },
+      {
+       "category": "Social media",
+       "p": 0.028365903032928193
+      },
+      {
+       "category": "News and media",
+       "p": 0.02791310328895938
+      },
+      {
+       "category": "Weather",
+       "p": 0.02699029402536369
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.02533418705086616
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.01679965089186553
+      }
+     ],
+     "top": {
+      "category": "Video calls and messaging",
+      "p": 0.7099136340178367
+     },
+     "uncertain": false,
+     "textLength": 677,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.87,
+       "expected": 0.27
+      },
+      "camera": {
+       "gap": 0.23,
+       "expected": 1.55
+      },
+      "microphone": {
+       "gap": 0.25,
+       "expected": 1.49
+      },
+      "notifications": {
+       "gap": 0.11,
+       "expected": 1.78
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 487
+   },
+   "totalMs": 487
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, dreamdata.cloud, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Video calls and messaging",
+       "p": 0.7099136340178367
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.05517608722544908
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.044618369876128626
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03488086932199018
+      },
+      {
+       "category": "Shopping",
+       "p": 0.030007901268612497
+      },
+      {
+       "category": "Social media",
+       "p": 0.028365903032928193
+      },
+      {
+       "category": "News and media",
+       "p": 0.02791310328895938
+      },
+      {
+       "category": "Weather",
+       "p": 0.02699029402536369
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.02533418705086616
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.01679965089186553
+      }
+     ],
+     "top": {
+      "category": "Video calls and messaging",
+      "p": 0.7099136340178367
+     },
+     "uncertain": false,
+     "textLength": 677,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.87,
+       "expected": 0.27
+      },
+      "camera": {
+       "gap": 0.23,
+       "expected": 1.55
+      },
+      "microphone": {
+       "gap": 0.25,
+       "expected": 1.49
+      },
+      "notifications": {
+       "gap": 0.11,
+       "expected": 1.78
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://whereby.com/information/tos/privacy-policy/",
+     "segments": 74,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (34)",
+      "Other (17)",
+      "Data Retention (11)",
+      "Third Party Sharing/Collection (7)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 8836
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 98,
+    "policy": 9409
+   },
+   "totalMs": 9507
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, dreamdata.cloud, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Video calls and messaging",
+       "p": 0.7099136340178367
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.05517608722544908
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.044618369876128626
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.03488086932199018
+      },
+      {
+       "category": "Shopping",
+       "p": 0.030007901268612497
+      },
+      {
+       "category": "Social media",
+       "p": 0.028365903032928193
+      },
+      {
+       "category": "News and media",
+       "p": 0.02791310328895938
+      },
+      {
+       "category": "Weather",
+       "p": 0.02699029402536369
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.02533418705086616
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.01679965089186553
+      }
+     ],
+     "top": {
+      "category": "Video calls and messaging",
+      "p": 0.7099136340178367
+     },
+     "uncertain": false,
+     "textLength": 677,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.87,
+       "expected": 0.27
+      },
+      "camera": {
+       "gap": 0.23,
+       "expected": 1.55
+      },
+      "microphone": {
+       "gap": 0.25,
+       "expected": 1.49
+      },
+      "notifications": {
+       "gap": 0.11,
+       "expected": 1.78
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://whereby.com/information/tos/privacy-policy/",
+     "segments": 74,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (34)",
+      "Other (17)",
+      "Data Retention (11)",
+      "Third Party Sharing/Collection (7)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 8836
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 106,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 107
+  }
+ },
+ "perf": {
+  "wallMs": 11984,
+  "collectMs": 57,
+  "modelLoadMs": {
+   "minilm": 882,
+   "category": 375
+  },
+  "jsHeapMB": 27.5
+ }
+}

@@ -7,6 +7,7 @@ Usage: python eval/ablation.py
 import csv
 import json
 import random
+import re
 import statistics
 import sys
 from collections import Counter
@@ -19,6 +20,18 @@ CONFIGS = ["C0", "C1", "C2", "C3", "C4"]
 LEVELS = ["Low", "Medium", "High"]
 EXPECTED = {"A": {"Low"}, "B": {"High"}, "C": {"Medium", "High"}}
 PERMS = ["geolocation", "camera", "microphone", "notifications"]
+# Pages where the site served a bot check, block or error page instead of its homepage. Decided from
+# the captured title/text only (never from the score), and listed in the output so it can be checked.
+BLOCK_TITLES = ["just a moment", "access denied", "prove your humanity", "error page"]
+
+
+def blocked_reason(scan):
+    title = (scan.get("title") or "").strip().lower()
+    text = (scan.get("text") or "").strip()
+    for t in BLOCK_TITLES:
+        if title.startswith(t) or (t == "prove your humanity" and t in title): return f"title: {scan.get('title')}"
+    if len(text) < 20: return "no visible text captured"
+    return None
 
 
 def load():
@@ -87,7 +100,8 @@ def main():
 
     # 2. Live sites
     live_ok = {k: v for k, v in scans.items() if k.isdigit() and "results" in v}
-    live_err = {k: v.get("error") for k, v in scans.items() if k.isdigit() and "results" not in v}
+    clean = lambda e: re.sub(r"\x1b\[[0-9;]*m", "", e).splitlines()[0] if e else e
+    live_err = {k: clean(v.get("error")) for k, v in scans.items() if k.isdigit() and "results" not in v}
     res["live"] = {"scanned_ok": len(live_ok), "errors": live_err}
     per_site = []
     for sid, r in sorted(live_ok.items(), key=lambda kv: int(kv[0])):
@@ -97,7 +111,8 @@ def main():
                "requested": [p for p in PERMS if r["scan"]["evidence"][p]["requested"]],
                "requested_without_click": [p for p in PERMS if r["scan"]["evidence"][p]["withoutGesture"]],
                "granted": [p for p in PERMS if r["scan"]["permissions"].get(p) == "granted"],
-               "policy_url_found": bool(r["scan"].get("policyUrl"))}
+               "policy_url_found": bool(r["scan"].get("policyUrl")),
+               "blocked": blocked_reason(r["scan"]), "title": (r["scan"].get("title") or "")[:60]}
         for c in CONFIGS:
             x = r["results"][c]; row[c] = {"score": x["score"], "level": x["level"]}
             nec = (x.get("info") or {}).get("necessity")
@@ -109,9 +124,30 @@ def main():
 
     # 2a. Share of ordinary sites rated Medium or High per config
     res["medium_or_high"] = {c: sum(s[c]["level"] != "Low" for s in per_site) for c in CONFIGS}
-    # 2b. Agreement with the single rater (risk level), and flagged precision/recall
+    res["blocked"] = {s["id"]: f'{s["domain"]}: {s["blocked"]}' for s in per_site if s["blocked"]}
+    # 2b. Agreement with the single rater (risk level), and flagged precision/recall,
+    # on all scanned sites and on the sites whose real homepage was captured.
+    res["rater_agreement"], res["rater_n"] = agreement([s for s in per_site if s["rater"] in LEVELS])
+    res["rater_agreement_valid"], res["rater_n_valid"] = agreement([s for s in per_site if s["rater"] in LEVELS and not s["blocked"]])
     rated = [s for s in per_site if s["rater"] in LEVELS]
-    res["rater_n"] = len(rated)
+    res["rater_distribution"] = dict(Counter(s["rater"] for s in rated))
+    res["rater_distribution_valid"] = dict(Counter(s["rater"] for s in rated if not s["blocked"]))
+
+    # 2c. What happened to the policy check (C3) on each site
+    res["policy_outcomes_C3"] = dict(Counter(("checked" if s["C3"].get("policy_checked") else (s["C3"].get("policy_msg") or "?")) for s in per_site))
+
+    # 3. Category vs the proposed category in sites.csv (NOT team gold labels)
+    cat = {}
+    for c, name in [("C1", "zero-shot"), ("C2", "SetFit")]:
+        for subset, rows in [("all", per_site), ("valid", [s for s in per_site if not s["blocked"]])]:
+            have = [s for s in rows if "category" in s[c]]
+            cat[f"{name} ({subset})"] = {"agree": sum(s[c]["category"] == s["proposed_category"] for s in have), "n": len(have),
+                                         "uncertain_low_conf": sum(s[c]["category_p"] < 0.4 for s in have)}
+    res["category_vs_proposed"] = cat
+    return finish(res, scans, per_site)
+
+
+def agreement(rated):
     agree = {}
     for c in CONFIGS:
         tool = [LEVELS.index(s[c]["level"]) for s in rated]; hum = [LEVELS.index(s["rater"]) for s in rated]
@@ -125,17 +161,10 @@ def main():
             "flagged_f1_ci95": bootstrap(pairs, lambda s: prf([t > 0 for t, _ in s], [h > 0 for _, h in s])["f1"]),
             "confusion_tool_rows_rater_cols": [[sum(1 for t, h in pairs if t == i and h == j) for j in range(3)] for i in range(3)],
         }
-    res["rater_agreement"] = agree
-    res["rater_distribution"] = dict(Counter(s["rater"] for s in rated))
+    return agree, len(rated)
 
-    # 3. Category vs the proposed category in sites.csv (NOT team gold labels)
-    cat = {}
-    for c, name in [("C1", "zero-shot"), ("C2", "SetFit")]:
-        have = [s for s in per_site if "category" in s[c]]
-        cat[name] = {"agree": sum(s[c]["category"] == s["proposed_category"] for s in have), "n": len(have),
-                     "uncertain_low_conf": sum(s[c]["category_p"] < 0.4 for s in have)}
-    res["category_vs_proposed"] = cat
 
+def finish(res, scans, per_site):
     # 4. Observations
     res["observed"] = {
         "sites_with_any_request": sum(bool(s["requested"]) for s in per_site),
@@ -145,13 +174,14 @@ def main():
         "trackers_median": statistics.median([s["trackers"] for s in per_site]) if per_site else None,
         "policy_link_found": sum(s["policy_url_found"] for s in per_site),
         "policy_checked_C3": sum(bool(s["C3"].get("policy_checked")) for s in per_site),
+        "max_live_score": {c: max((s[c]["score"] for s in per_site), default=None) for c in CONFIGS},
     }
 
     # 5. Performance
     allr = [r for r in scans.values() if "results" in r]
     perf = {"collect_ms": [r["perf"]["collectMs"] for r in allr],
             **{f"{c}_ms": [r["results"][c].get("totalMs") for r in allr if r["results"][c].get("totalMs") is not None] for c in CONFIGS},
-            "model_load_ms": {k: [r["perf"]["modelLoadMs"].get(k) for r in allr if (r["perf"].get("modelLoadMs") or {}).get(k)] for k in ["minilm", "category", "policy"]},
+            "model_load_ms": {k: [r["perf"]["modelLoadMs"].get(k) for r in allr if (r["perf"].get("modelLoadMs") or {}).get(k)] for k in ["minilm", "category"]},
             "js_heap_mb": [r["perf"]["jsHeapMB"] for r in allr if r["perf"].get("jsHeapMB")]}
     summ = lambda v: {"median": pct(v, 0.5), "p90": pct(v, 0.9), "max": max(v) if v else None, "n": len(v)}
     res["performance"] = {k: (summ(v) if isinstance(v, list) else {kk: summ(vv) for kk, vv in v.items()}) for k, v in perf.items()}
@@ -171,17 +201,28 @@ def render(r):
     for c in CONFIGS:
         a = r["rater_agreement"][c]; f = a["flagged"]
         L.append(f"| {c} | {r['controlled_correct'][c]} | {r['medium_or_high'][c]} | {a['exact']}{'' if a['exact_ci95'][0] is None else f" (95% CI {a['exact_ci95'][0]:.2f}–{a['exact_ci95'][1]:.2f} as share)"} | {f['precision']:.2f} / {f['recall']:.2f} / {f['f1']:.2f} | {a['weighted_kappa']} |")
+    nv = r["rater_n_valid"]
+    L += ["", f"### Same table on the {nv} sites whose real homepage was captured (bot checks and error pages removed)", "",
+          "| Config | Exact level match with rater (of %d) | Flagged P / R / F1 vs rater | Weighted kappa vs rater |" % nv, "|---|---|---|---|"]
+    for c in CONFIGS:
+        a = r["rater_agreement_valid"][c]; f = a["flagged"]
+        L.append(f"| {c} | {a['exact']} | {f['precision']:.2f} / {f['recall']:.2f} / {f['f1']:.2f} | {a['weighted_kappa']} |")
+    L += ["", f"Rater distribution, all: {r['rater_distribution']}; valid only: {r['rater_distribution_valid']}",
+          "", "Weighted kappa is 0 (or undefined) whenever the tool gives every site the same level.",
+          "", "## Pages blocked by the site (bot check, access denied or error page)", ""]
+    L += [f"- {k}: {v}" for k, v in r["blocked"].items()] or ["- none"]
+    L += ["", "## Policy check outcome (C3)", ""] + [f"- {v} × {k}" for k, v in sorted(r["policy_outcomes_C3"].items(), key=lambda kv: -kv[1])]
     L += ["", "## Controlled pages", "", "| Page | " + " | ".join(CONFIGS) + " |", "|---|" + "---|" * len(CONFIGS)]
     for p, row in r["controlled"].items():
         L.append(f"| {p} | " + " | ".join(f"{row[c]['score']} {row[c]['level']} {'✔' if row[c]['correct'] else '✘'}" for c in CONFIGS) + " |")
     L += ["", "## Category (top-1) vs the proposed category in sites.csv (not team gold labels)", ""]
     for k, v in r["category_vs_proposed"].items():
         L.append(f"- {k}: {v['agree']} of {v['n']} agree; {v['uncertain_low_conf']} below 0.4 confidence")
-    L += ["", "## Per site", "", "| # | Site | Rater | " + " | ".join(CONFIGS) + " | SetFit category | 3rd parties / trackers | Asked without click |",
-          "|---|---|---|" + "---|" * len(CONFIGS) + "---|---|---|"]
+    L += ["", "## Per site", "", "| # | Site | Rater | " + " | ".join(CONFIGS) + " | SetFit category | 3rd parties / trackers | Asked without click | Captured page |",
+          "|---|---|---|" + "---|" * len(CONFIGS) + "---|---|---|---|"]
     for s in r["per_site"]:
         L.append(f"| {s['id']} | {s['domain']} | {s['rater']} | " + " | ".join(f"{s[c]['score']} {s[c]['level'][0]}" for c in CONFIGS)
-                 + f" | {s['C2'].get('category', '-')} ({s['C2'].get('category_p', '-')}) | {s['third_parties']} / {s['trackers']} | {', '.join(s['requested_without_click']) or '-'} |")
+                 + f" | {s['C2'].get('category', '-')} ({s['C2'].get('category_p', '-')}) | {s['third_parties']} / {s['trackers']} | {', '.join(s['requested_without_click']) or '-'} | {'BLOCKED: ' + s['blocked'] if s['blocked'] else 'homepage'} |")
     if r["live"]["errors"]:
         L += ["", "## Scan errors", ""] + [f"- {k}: {v}" for k, v in r["live"]["errors"].items()]
     L += ["", "## Observed behaviour", "", "```", json.dumps(r["observed"], indent=1), "```",

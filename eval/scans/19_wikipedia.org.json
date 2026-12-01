@@ -1,0 +1,520 @@
+{
+ "id": "19",
+ "domain": "wikipedia.org",
+ "url": "https://www.wikipedia.org/",
+ "proposedCategory": "Education and reference",
+ "scannedAt": "2026-12-01T21:09:54.847Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.wikipedia.org/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.wikipedia.org/",
+  "origin": "https://www.wikipedia.org",
+  "site": "wikipedia.org",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [],
+  "title": "Wikipedia",
+  "description": "Wikipedia is a free online encyclopedia, created and edited by volunteers around the world and hosted by the Wikimedia Foundation.",
+  "text": "Wikipedia The Free Encyclopedia English 7,267,000+ articles 日本語 1,528,000+ 記事 Deutsch 3.168.000+ Artikel Русский 2 130 000+ статей Français 2 790 000+ articles Español 2.151.000+ artículos 中文 1,567,000+ 条目 / 條目 Italiano 1.997.000+ voci فارسی ۱٬۱۰۴٬۰۰۰+ مقاله Polski 1 715 000+ haseł Search Wikipedia EN Afrikaans Shqip العربية Asturianu Azərbaycanca Български 閩南語 / Bân-lâm-gú বাংলা Беларуская Català Čeština Cymraeg Dansk Deutsch Eesti Ελληνικά English Español Esperanto Euskara فارسی Français Galego 한국어 Hausa Հայերեն हिन्दी Hrvatski Bahasa Indonesia Italiano עברית ქართული Ladin Latina Latviešu Lietuvių Magyar Македонски Malagasy मराठी مصرى Bahasa Melayu Bahaso Minangkabau မြန်မာဘာသာ Nederlands 日本語 Norsk (bokmål) Norsk (nynorsk) Нохчийн Oʻzbekcha / Ўзбекча Polski Português Қазақша / Qazaqşa / قازاقشا Română Simple English Sinugboanong Binisaya Slovenčina Slovenščina Српски / Srpski Srpskohrvatski / Српскохрватски Suomi Svenska Kiswahili தமிழ் Татарча / Tatarça తెలుగు ภาษาไทย Тоҷикӣ تۆرکجه Türkçe Українська اردو Tiếng Việt Winaray 中文 Русский 粵語 Search Read Wikipedia in your language Wikipedia is hosted by the Wikimedia Foundation, a non-profit organization that also hosts a range of other projects. You can support our work with a donation. Download Wikipedia for Android or iOS Save your favorite articles to read offline, sync your reading lists across devices and customize your reading experience with the official Wikipedia app. Google Play Store Apple App Store Commons Free media collection Wikivoyage Free travel guide Wiktionary Free dictionary Wikibooks Free textbooks Wikidata Free knowledge base Wikiversity Free learning resources Wikiquote Free quote compendium MediaWiki Free & open wiki software Wikisource Free content library Wikispecies Free species directory Wikifunctions Free function library Meta-Wiki Community coordination & documentation This page is available under the Creative Commons Attribution-ShareAlike License Terms of Use Privacy Policy",
+  "lang": "en",
+  "policyUrl": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en",
+  "collectedAt": "2026-12-01T21:10:01.833Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "News and media",
+       "p": 0.9116122506740126
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.06545080291568445
+      },
+      {
+       "category": "Weather",
+       "p": 0.008896288361216876
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.005491345267253001
+      },
+      {
+       "category": "Social media",
+       "p": 0.003741385561610837
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0015458727553558976
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.001259286293255805
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.0012292099043902764
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.000732134368247631
+      },
+      {
+       "category": "Shopping",
+       "p": 0.000041423898972605076
+      }
+     ],
+     "top": {
+      "category": "News and media",
+      "p": 0.9116122506740126
+     },
+     "uncertain": false,
+     "textLength": 643,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.53,
+       "expected": 0.94
+      },
+      "camera": {
+       "gap": 0.96,
+       "expected": 0.08
+      },
+      "microphone": {
+       "gap": 0.96,
+       "expected": 0.07
+      },
+      "notifications": {
+       "gap": 0.07,
+       "expected": 1.86
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 843
+   },
+   "totalMs": 843
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Education and reference",
+       "p": 0.3891861412420278
+      },
+      {
+       "category": "News and media",
+       "p": 0.11425542647183656
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.1004054742414714
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.07717227931204694
+      },
+      {
+       "category": "Social media",
+       "p": 0.07518365245266065
+      },
+      {
+       "category": "Weather",
+       "p": 0.055301966082432874
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.05208922350750667
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.04954561126940947
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.045322884977592987
+      },
+      {
+       "category": "Shopping",
+       "p": 0.041537340443014596
+      }
+     ],
+     "top": {
+      "category": "Education and reference",
+      "p": 0.3891861412420278
+     },
+     "uncertain": true,
+     "textLength": 643,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.49
+      },
+      "camera": {
+       "gap": 0.66,
+       "expected": 0.68
+      },
+      "microphone": {
+       "gap": 0.68,
+       "expected": 0.64
+      },
+      "notifications": {
+       "gap": 0.55,
+       "expected": 0.91
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 334
+   },
+   "totalMs": 334
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Education and reference",
+       "p": 0.3891861412420278
+      },
+      {
+       "category": "News and media",
+       "p": 0.11425542647183656
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.1004054742414714
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.07717227931204694
+      },
+      {
+       "category": "Social media",
+       "p": 0.07518365245266065
+      },
+      {
+       "category": "Weather",
+       "p": 0.055301966082432874
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.05208922350750667
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.04954561126940947
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.045322884977592987
+      },
+      {
+       "category": "Shopping",
+       "p": 0.041537340443014596
+      }
+     ],
+     "top": {
+      "category": "Education and reference",
+      "p": 0.3891861412420278
+     },
+     "uncertain": true,
+     "textLength": 643,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.49
+      },
+      "camera": {
+       "gap": 0.66,
+       "expected": 0.68
+      },
+      "microphone": {
+       "gap": 0.68,
+       "expected": 0.64
+      },
+      "notifications": {
+       "gap": 0.55,
+       "expected": 0.91
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en",
+     "message": "Privacy policy found but not checked: it is hosted on another site."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 146,
+    "policy": 7
+   },
+   "totalMs": 153
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Education and reference",
+       "p": 0.3891861412420278
+      },
+      {
+       "category": "News and media",
+       "p": 0.11425542647183656
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.1004054742414714
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.07717227931204694
+      },
+      {
+       "category": "Social media",
+       "p": 0.07518365245266065
+      },
+      {
+       "category": "Weather",
+       "p": 0.055301966082432874
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.05208922350750667
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.04954561126940947
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.045322884977592987
+      },
+      {
+       "category": "Shopping",
+       "p": 0.041537340443014596
+      }
+     ],
+     "top": {
+      "category": "Education and reference",
+      "p": 0.3891861412420278
+     },
+     "uncertain": true,
+     "textLength": 643,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.49
+      },
+      "camera": {
+       "gap": 0.66,
+       "expected": 0.68
+      },
+      "microphone": {
+       "gap": 0.68,
+       "expected": 0.64
+      },
+      "notifications": {
+       "gap": 0.55,
+       "expected": 0.91
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en",
+     "message": "Privacy policy found but not checked: it is hosted on another site."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 143,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 144
+  }
+ },
+ "perf": {
+  "wallMs": 2092,
+  "collectMs": 32,
+  "modelLoadMs": {
+   "minilm": 536,
+   "category": 183
+  },
+  "jsHeapMB": 65.3
+ }
+}

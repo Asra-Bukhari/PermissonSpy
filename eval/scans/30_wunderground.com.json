@@ -1,0 +1,925 @@
+{
+ "id": "30",
+ "domain": "wunderground.com",
+ "url": "https://www.wunderground.com/",
+ "proposedCategory": "Weather",
+ "scannedAt": "2026-12-01T21:11:43.562Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.wunderground.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.wunderground.com/",
+  "origin": "https://www.wunderground.com",
+  "site": "wunderground.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "w-x.co",
+    "count": 6,
+    "types": [
+     "css",
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleclick.net",
+    "count": 6,
+    "types": [
+     "script",
+     "link",
+     "iframe",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "rubiconproject.com",
+    "count": 6,
+    "types": [
+     "script",
+     "fetch",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleverify.com",
+    "count": 5,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "ay.delivery",
+    "count": 5,
+    "types": [
+     "script",
+     "xmlhttprequest",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "atmtd.com",
+    "count": 5,
+    "types": [
+     "script",
+     "fetch",
+     "beacon"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "weather.com",
+    "count": 4,
+    "types": [
+     "fetch",
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "tagdeliver.com",
+    "count": 4,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "criteo.com",
+    "count": 4,
+    "types": [
+     "fetch",
+     "iframe"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "openx.net",
+    "count": 4,
+    "types": [
+     "fetch",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "adtrafficquality.google",
+    "count": 4,
+    "types": [
+     "xmlhttprequest",
+     "script",
+     "iframe",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "crwdcntrl.net",
+    "count": 3,
+    "types": [
+     "script",
+     "fetch",
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "pubmatic.com",
+    "count": 3,
+    "types": [
+     "fetch",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "adsafeprotected.com",
+    "count": 3,
+    "types": [
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "mparticle.com",
+    "count": 2,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "liadm.com",
+    "count": 2,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "id5-sync.com",
+    "count": 2,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "bids.ws",
+    "count": 2,
+    "types": [
+     "fetch",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "taboola.com",
+    "count": 2,
+    "types": [
+     "fetch",
+     "iframe"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "the-ozone-project.com",
+    "count": 2,
+    "types": [
+     "fetch",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "webcontentassessor.com",
+    "count": 1,
+    "types": [
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "newrelic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "creativecdn.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "criteo.net",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "rapidedge.io",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "dv.tech",
+    "count": 1,
+    "types": [
+     "beacon"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "nr-data.net",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "casalemedia.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "3lift.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "adsrvr.org",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "rtbhouse.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "eu-1-id5-sync.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "media.net",
+    "count": 1,
+    "types": [
+     "iframe"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "googlesyndication.com",
+    "count": 1,
+    "types": [
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com",
+    "count": 1,
+    "types": [
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "adnxs.com",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "rlcdn.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "360yield.com",
+    "count": 1,
+    "types": [
+     "iframe"
+    ],
+    "tracker": false
+   }
+  ],
+  "title": "Local Weather Forecast, News and Conditions | Weather Underground",
+  "description": "Weather Underground provides local & long-range weather forecasts, weather reports, maps & tropical weather conditions for locations worldwide",
+  "text": "Home Sensor Network Maps & Radar Severe Weather News & Blogs Mobile Apps More Log In Go Ad Free Log In Go Ad Free Sensor Network Maps & Radar Severe Weather News & Blogs Mobile Apps Historical Weather Discord Legacy Site Settings FAVORITES Lahore, PK 15 Feels like 15° 25° 11° 30% 0 mm 15° 14° 13° 18° 22° 22° 19° 17° 12AM 6AM NOON 6PM 12AM Dec 1 -0500 Dec 2 Full Forecast Month’s worth of rain: Rare “high” flood threat in Southern California It's a level 4 of 4 risk, the highest forecasters issue. Landslides, tornadoes and damaging gusts are also possible as the storm targets the Southwest. Cross-country storm: from Southern California to the East this week A storm starting on Monday in Southern California ramps up Tuesday and moves across the U.S. this week. Flood and travel threats are possible. Flash flood emergency warnings: 3 things to know about this rare alert Just a small percentage of flood alerts issued by the NWS are the highest level called a flash flood emergency warning. Meteorological winter has begun, but it doesn't feel like it It's now December. Here's why meteorologists already call it winter instead of waiting for the solstice, which happens on Dec. 21. Record wait for first snow of the season in Midwest, including Chicago After one of the warmest autumns on record, some northern locations still haven't seen snow yet. And that will last into December, shattering some records. Our Apps About Us Contact Careers PWS Network WunderMap Feedback & Support Trust Center Terms of Use Privacy Policy Data Rights Privacy Settings Cookie Notice Data Vendors Accessibility Statement Level Access The Weather Company The Weather Channel Weather Underground Storm Radar © The Weather Company, LLC 2026 Feedback",
+  "lang": "",
+  "policyUrl": "https://weather.com/privacy/privacy-policy",
+  "collectedAt": "2026-12-01T21:11:52.097Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "10 of them are on the EasyPrivacy tracker list (atmtd.com, criteo.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 38 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "10 of them are on the EasyPrivacy tracker list (atmtd.com, criteo.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 38 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.9999998982302422
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 6.061838081072248e-8
+      },
+      {
+       "category": "News and media",
+       "p": 2.7525462058597708e-8
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 1.223450995049343e-8
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 5.751934565546099e-10
+      },
+      {
+       "category": "Social media",
+       "p": 3.894133676826665e-10
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 3.093827657048508e-10
+      },
+      {
+       "category": "Banking and finance",
+       "p": 4.767148766049036e-11
+      },
+      {
+       "category": "Education and reference",
+       "p": 3.7061457200203803e-11
+      },
+      {
+       "category": "Shopping",
+       "p": 3.268256044915857e-11
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.9999998982302422
+     },
+     "uncertain": false,
+     "textLength": 711,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0,
+       "expected": 2
+      },
+      "camera": {
+       "gap": 1,
+       "expected": 0
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0,
+       "expected": 2
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1057
+   },
+   "totalMs": 1057
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "10 of them are on the EasyPrivacy tracker list (atmtd.com, criteo.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 38 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.7348571030661941
+      },
+      {
+       "category": "News and media",
+       "p": 0.059422977475984066
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.039898199069596046
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.02766938489419223
+      },
+      {
+       "category": "Social media",
+       "p": 0.024766007995774223
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.02369804692343656
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.023599677461384725
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.023298186566918563
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.023261146904961016
+      },
+      {
+       "category": "Shopping",
+       "p": 0.019529269641558458
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.7348571030661941
+     },
+     "uncertain": false,
+     "textLength": 711,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.16,
+       "expected": 1.68
+      },
+      "camera": {
+       "gap": 0.93,
+       "expected": 0.14
+      },
+      "microphone": {
+       "gap": 0.94,
+       "expected": 0.12
+      },
+      "notifications": {
+       "gap": 0.09,
+       "expected": 1.82
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 398
+   },
+   "totalMs": 398
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "10 of them are on the EasyPrivacy tracker list (atmtd.com, criteo.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 38 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.7348571030661941
+      },
+      {
+       "category": "News and media",
+       "p": 0.059422977475984066
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.039898199069596046
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.02766938489419223
+      },
+      {
+       "category": "Social media",
+       "p": 0.024766007995774223
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.02369804692343656
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.023599677461384725
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.023298186566918563
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.023261146904961016
+      },
+      {
+       "category": "Shopping",
+       "p": 0.019529269641558458
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.7348571030661941
+     },
+     "uncertain": false,
+     "textLength": 711,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.16,
+       "expected": 1.68
+      },
+      "camera": {
+       "gap": 0.93,
+       "expected": 0.14
+      },
+      "microphone": {
+       "gap": 0.94,
+       "expected": 0.12
+      },
+      "notifications": {
+       "gap": 0.09,
+       "expected": 1.82
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://weather.com/privacy/privacy-policy",
+     "message": "Privacy policy found but not checked: it is hosted on another site."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 116,
+    "policy": 7
+   },
+   "totalMs": 123
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "10 of them are on the EasyPrivacy tracker list (atmtd.com, criteo.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 38 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Weather",
+       "p": 0.7348571030661941
+      },
+      {
+       "category": "News and media",
+       "p": 0.059422977475984066
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.039898199069596046
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.02766938489419223
+      },
+      {
+       "category": "Social media",
+       "p": 0.024766007995774223
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.02369804692343656
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.023599677461384725
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.023298186566918563
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.023261146904961016
+      },
+      {
+       "category": "Shopping",
+       "p": 0.019529269641558458
+      }
+     ],
+     "top": {
+      "category": "Weather",
+      "p": 0.7348571030661941
+     },
+     "uncertain": false,
+     "textLength": 711,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.16,
+       "expected": 1.68
+      },
+      "camera": {
+       "gap": 0.93,
+       "expected": 0.14
+      },
+      "microphone": {
+       "gap": 0.94,
+       "expected": 0.12
+      },
+      "notifications": {
+       "gap": 0.09,
+       "expected": 1.82
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://weather.com/privacy/privacy-policy",
+     "message": "Privacy policy found but not checked: it is hosted on another site."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 137,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 138
+  }
+ },
+ "perf": {
+  "wallMs": 2238,
+  "collectMs": 48,
+  "modelLoadMs": {
+   "minilm": 722,
+   "category": 277
+  },
+  "jsHeapMB": 62.4
+ }
+}

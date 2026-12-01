@@ -1,0 +1,734 @@
+{
+ "id": "23",
+ "domain": "wise.com",
+ "url": "https://wise.com/",
+ "proposedCategory": "Banking and finance",
+ "scannedAt": "2026-12-01T21:10:29.725Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://wise.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://wise.com/",
+  "origin": "https://wise.com",
+  "site": "wise.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "adsrvr.org",
+    "count": 8,
+    "types": [
+     "script",
+     "img",
+     "iframe",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com",
+    "count": 4,
+    "types": [
+     "fetch",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleclick.net",
+    "count": 4,
+    "types": [
+     "fetch",
+     "img",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "dq8dwmysp7hk1.cloudfront.net",
+    "count": 4,
+    "types": [
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "mixpanel.com",
+    "count": 3,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 3,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "bing.com",
+    "count": 3,
+    "types": [
+     "script",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "mxpnl.com",
+    "count": 2,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "adalyser.com",
+    "count": 2,
+    "types": [
+     "script",
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "tvsquared.com",
+    "count": 2,
+    "types": [
+     "script",
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "reddit.com",
+    "count": 2,
+    "types": [
+     "xmlhttprequest",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "redditstatic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "yimg.jp",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "bidr.io",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "yahoo.co.jp",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google.com.pk",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": false
+   }
+  ],
+  "title": "Wise: The international account | Money without borders | Wise Pakistan",
+  "description": "Banks charge a lot for overseas transfers. We don't. Transfer money abroad easily and quickly with our low cost money transfers.",
+  "text": "Skip to content Personal Platform Wise Personal The fast, cheap way to send money abroad. Explore Features Send money Send large amounts Pricing Personal pricing Wise Platform Where banks, financial institutions and enterprises can plug into our network. Explore Products Send Receive Issue cards Multi-currency accounts Industries Banks & financial institutions Education platforms Marketplaces Spend management Travel platforms Workforce platforms Resources Explore coverage guide Register for Wise Connect Developers Explore API documentation EN Help Log in Sign up Send money globally for less Move your money where it matters. Save on international transfers in over 50 currencies, without any hidden fees. Open an account Send securely to 140+ countries See our fees and speeds to: Pakistan Change 1 USD = 276.425 PKR Guaranteed for 8h Guaranteed for 8h 1 USD = 276.425 PKR You send exactly USD .00 Sending over 25,000 USD or equivalent? We'll discount our fee Recipient gets PKR Arrives Today - in seconds Total fees Included in USD amount 8.36 USD You could save up to 37.05 USD Send money Trusted by millions moving billions We move £12 billion worldwide every month Rated excellent on Trustpilot Wise has an average rating of 4.3 stars from over 307K reviews 24/7 customer support Get help from thousands of specialists any time over email, phone and chat Never pay a hidden fee again Banks and other providers add markups to the exchange rate to make you pay more. Not us — see for yourself. Send money now Learn how to send money You send From USD To PKR Recipient gets Western Union 1.99 USD in total fees 276,004.06 PKR Remitly 3.31 USD in total fees 275,510 PKR Wise 8.36 USD in total fees 274,114.09 PKR Chase (US) 45.41 USD in total fees 263,872.01 PKR Show more providers This applies when you pay in via ACH payments. How do we collect this data? Disappoint thieves Every month, millions of our personal and business customers trust us to move over £12 billion of their money. How ",
+  "lang": "en-US",
+  "policyUrl": "https://wise.com/gb/legal/privacy-notices",
+  "collectedAt": "2026-12-01T21:10:39.640Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "6 of them are on the EasyPrivacy tracker list (mixpanel.com, googletagmanager.com, mxpnl.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "6 of them are on the EasyPrivacy tracker list (mixpanel.com, googletagmanager.com, mxpnl.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.9998932317065345
+      },
+      {
+       "category": "Shopping",
+       "p": 0.00006891045462817013
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.000037840223040183406
+      },
+      {
+       "category": "Education and reference",
+       "p": 1.109055422485874e-8
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 2.321713561479727e-9
+      },
+      {
+       "category": "News and media",
+       "p": 1.9077023889770047e-9
+      },
+      {
+       "category": "Social media",
+       "p": 1.6301002465792776e-9
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 4.839533004736177e-10
+      },
+      {
+       "category": "Weather",
+       "p": 1.030672224821636e-10
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 7.870616868958564e-11
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.9998932317065345
+     },
+     "uncertain": false,
+     "textLength": 703,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.5,
+       "expected": 1
+      },
+      "camera": {
+       "gap": 0.5,
+       "expected": 1
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.5,
+       "expected": 1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 832
+   },
+   "totalMs": 832
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "6 of them are on the EasyPrivacy tracker list (mixpanel.com, googletagmanager.com, mxpnl.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.6973265975835725
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.06587085621056314
+      },
+      {
+       "category": "News and media",
+       "p": 0.03748810079532909
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0374554140855185
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03431593121864452
+      },
+      {
+       "category": "Social media",
+       "p": 0.02799179104809792
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.02681732485385784
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.025881204146960896
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.024618847987453174
+      },
+      {
+       "category": "Weather",
+       "p": 0.022233932070002363
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.6973265975835725
+     },
+     "uncertain": false,
+     "textLength": 703,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.51,
+       "expected": 0.98
+      },
+      "camera": {
+       "gap": 0.58,
+       "expected": 0.85
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.15
+      },
+      "notifications": {
+       "gap": 0.45,
+       "expected": 1.1
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 278
+   },
+   "totalMs": 278
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "6 of them are on the EasyPrivacy tracker list (mixpanel.com, googletagmanager.com, mxpnl.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.6973265975835725
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.06587085621056314
+      },
+      {
+       "category": "News and media",
+       "p": 0.03748810079532909
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0374554140855185
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03431593121864452
+      },
+      {
+       "category": "Social media",
+       "p": 0.02799179104809792
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.02681732485385784
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.025881204146960896
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.024618847987453174
+      },
+      {
+       "category": "Weather",
+       "p": 0.022233932070002363
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.6973265975835725
+     },
+     "uncertain": false,
+     "textLength": 703,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.51,
+       "expected": 0.98
+      },
+      "camera": {
+       "gap": 0.58,
+       "expected": 0.85
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.15
+      },
+      "notifications": {
+       "gap": 0.45,
+       "expected": 1.1
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://wise.com/gb/legal/privacy-notices",
+     "message": "Privacy policy found but not checked: no readable text was found."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 65,
+    "policy": 323
+   },
+   "totalMs": 388
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "6 of them are on the EasyPrivacy tracker list (mixpanel.com, googletagmanager.com, mxpnl.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 16 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Banking and finance",
+       "p": 0.6973265975835725
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.06587085621056314
+      },
+      {
+       "category": "News and media",
+       "p": 0.03748810079532909
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0374554140855185
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03431593121864452
+      },
+      {
+       "category": "Social media",
+       "p": 0.02799179104809792
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.02681732485385784
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.025881204146960896
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.024618847987453174
+      },
+      {
+       "category": "Weather",
+       "p": 0.022233932070002363
+      }
+     ],
+     "top": {
+      "category": "Banking and finance",
+      "p": 0.6973265975835725
+     },
+     "uncertain": false,
+     "textLength": 703,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.51,
+       "expected": 0.98
+      },
+      "camera": {
+       "gap": 0.58,
+       "expected": 0.85
+      },
+      "microphone": {
+       "gap": 0.92,
+       "expected": 0.15
+      },
+      "notifications": {
+       "gap": 0.45,
+       "expected": 1.1
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "url": "https://wise.com/gb/legal/privacy-notices",
+     "message": "Privacy policy found but not checked: no readable text was found."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 81,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 81
+  }
+ },
+ "perf": {
+  "wallMs": 1971,
+  "collectMs": 33,
+  "modelLoadMs": {
+   "minilm": 612,
+   "category": 207
+  },
+  "jsHeapMB": 65
+ }
+}

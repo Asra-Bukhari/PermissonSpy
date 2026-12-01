@@ -1,0 +1,941 @@
+{
+ "id": "17",
+ "domain": "soundcloud.com",
+ "url": "https://soundcloud.com/",
+ "proposedCategory": "Streaming and entertainment",
+ "scannedAt": "2026-12-01T21:09:20.824Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://soundcloud.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://soundcloud.com/",
+  "origin": "https://soundcloud.com",
+  "site": "soundcloud.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "sndcdn.com",
+    "count": 44,
+    "types": [
+     "link",
+     "script",
+     "css",
+     "other",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "cookielaw.org",
+    "count": 14,
+    "types": [
+     "script",
+     "xmlhttprequest",
+     "fetch",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "dn0qt3r0xannq.cloudfront.net",
+    "count": 11,
+    "types": [
+     "link",
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "aditude.io",
+    "count": 8,
+    "types": [
+     "script",
+     "link",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "tiktok.com",
+    "count": 7,
+    "types": [
+     "script",
+     "beacon"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 6,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "id5-sync.com",
+    "count": 6,
+    "types": [
+     "fetch",
+     "script",
+     "xmlhttprequest",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleclick.net",
+    "count": 3,
+    "types": [
+     "script",
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "gstatic.com",
+    "count": 3,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google-analytics.com",
+    "count": 3,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "amazon-adsystem.com",
+    "count": 3,
+    "types": [
+     "script",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googlesyndication.com",
+    "count": 3,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "crwdcntrl.net",
+    "count": 2,
+    "types": [
+     "fetch",
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "appsflyersdk.com",
+    "count": 2,
+    "types": [
+     "script",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "onelink.me",
+    "count": 2,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "facebook.net",
+    "count": 2,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "reddit.com",
+    "count": 2,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "eu-1-id5-sync.com",
+    "count": 2,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "onetrust.com",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "htlbid.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "scorecardresearch.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "quantserve.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "script.ac",
+    "count": 1,
+    "types": [
+     "link"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "google.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "prodregistryv2.org",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "clean.gg",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "quantcount.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "33across.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "yahoo.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "criteo.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "fastclick.net",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "redditstatic.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "s10h.io",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "id5-tech.io",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "ams-pageview-public.s3.amazonaws.com",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "jsdelivr.net",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "tiktokw.us",
+    "count": 1,
+    "types": [
+     "beacon"
+    ],
+    "tracker": false
+   }
+  ],
+  "title": "Stream and listen to music online for free with SoundCloud",
+  "description": "Discover and play over 320 million music tracks. Join the world’s largest online community of artists, bands, DJs, and audio creators.",
+  "text": "SoundCloud Home Feed Library Search Sign in Create account Upload Settings and more Now available: Get heard by up to 100 listeners on your next upload with Artist or Artist Pro. Learn More DISCOVER. GET DISCOVERED. Discover your next obsession, or become someone else’s. SoundCloud is the only community where fans and artists come together to discover and connect through music. Get started DC the Don SoundCloud Artist Pro IT ALL STARTS WITH AN UPLOAD. SoundCloud is where you define what's next in music. Just hit upload. Upload Explore Artist Pro 1900Rugrat Ascending Artist EVERY SCENE LIVES HERE. Discover the world's largest music library, with over 4X the catalog of every major platform: every chart topper you know, plus demos, secret tracks, remixes, and DJ sets you can't find anywhere else. Upload Explore Go+ Lucy Bedroque Ascending Artist DISCOVER. GET DISCOVERED. Discover your next obsession, or become someone else’s. SoundCloud is the only community where fans and artists come together to discover and connect through music. Get started DC the Don SoundCloud Artist Pro SoundCloud Sign in Create account For artists Search or Upload your own Hear what's trending RESENHA 011 - COMPLETO Talibã RJ xaviersobased - pull up wit a k prod tk xaviersobased Bank e Ammeh Hiphopologist, Sepehr Khalse Breath - The Blaze ( Alfred Heinrichs Tekk Mix ) Breath,Alfred Heinrichs, eliaas.en оставь synthlove I'm So Geeked che Subliminals ft Don Toliver Pz’ Trail Mix Subtronics A Record (patrick ahmad) User 906753258 پری رو | Pari Ru Rahim Yeganeh Пьяный мастер feat. Uggly MAYOT Бляди гоу feat. JAPSSII, sqwiij MAYOT Whoopsie! Subtronics, HOL! похуй (feat. 3g0th2002) SCALLY MILANO Не виновен (feat. A-This 52) ICEGERGERT Dih fame (Patrick) User 906753258 Larry Latenight - Addicted Larry latenight scally milano 3goth2002– похуй 3goth2002, scally milano Снова Заново 4n Way RESENHA 011 - COMPLETO Talibã RJ xaviersobased - pull up wit a k prod tk xaviersobased Bank e Ammeh Hiphopologist, ",
+  "lang": "en",
+  "policyUrl": "https://soundcloud.com/pages/privacy",
+  "collectedAt": "2026-12-01T21:09:28.167Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "12 of them are on the EasyPrivacy tracker list (googletagmanager.com, google-analytics.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 37 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "12 of them are on the EasyPrivacy tracker list (googletagmanager.com, google-analytics.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 37 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.9293626649544551
+      },
+      {
+       "category": "Social media",
+       "p": 0.07019478384364464
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.000360247748781017
+      },
+      {
+       "category": "Shopping",
+       "p": 0.00003720051075410438
+      },
+      {
+       "category": "News and media",
+       "p": 0.00001812051883866988
+      },
+      {
+       "category": "Weather",
+       "p": 0.000010971953237345383
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.000004774543686308452
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.000004707292989283212
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.000003850705931160299
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0000026779276822074024
+      }
+     ],
+     "top": {
+      "category": "Streaming and entertainment",
+      "p": 0.9293626649544551
+     },
+     "uncertain": false,
+     "textLength": 696,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.96,
+       "expected": 0.07
+      },
+      "camera": {
+       "gap": 0.93,
+       "expected": 0.14
+      },
+      "microphone": {
+       "gap": 0.93,
+       "expected": 0.14
+      },
+      "notifications": {
+       "gap": 0.46,
+       "expected": 1.07
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 832
+   },
+   "totalMs": 832
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "12 of them are on the EasyPrivacy tracker list (googletagmanager.com, google-analytics.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 37 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.4795219129695511
+      },
+      {
+       "category": "Social media",
+       "p": 0.2961353477330585
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03497825335982159
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.033978575262111184
+      },
+      {
+       "category": "News and media",
+       "p": 0.028682970568646823
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.028628770494326168
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.027808463417770712
+      },
+      {
+       "category": "Weather",
+       "p": 0.027731514252617988
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.025578892685597272
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.016955299256498538
+      }
+     ],
+     "top": {
+      "category": "Streaming and entertainment",
+      "p": 0.4795219129695511
+     },
+     "uncertain": false,
+     "textLength": 696,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "camera": {
+       "gap": 0.64,
+       "expected": 0.71
+      },
+      "microphone": {
+       "gap": 0.66,
+       "expected": 0.69
+      },
+      "notifications": {
+       "gap": 0.32,
+       "expected": 1.36
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 325
+   },
+   "totalMs": 325
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "12 of them are on the EasyPrivacy tracker list (googletagmanager.com, google-analytics.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 37 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.4795219129695511
+      },
+      {
+       "category": "Social media",
+       "p": 0.2961353477330585
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03497825335982159
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.033978575262111184
+      },
+      {
+       "category": "News and media",
+       "p": 0.028682970568646823
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.028628770494326168
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.027808463417770712
+      },
+      {
+       "category": "Weather",
+       "p": 0.027731514252617988
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.025578892685597272
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.016955299256498538
+      }
+     ],
+     "top": {
+      "category": "Streaming and entertainment",
+      "p": 0.4795219129695511
+     },
+     "uncertain": false,
+     "textLength": 696,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "camera": {
+       "gap": 0.64,
+       "expected": 0.71
+      },
+      "microphone": {
+       "gap": 0.66,
+       "expected": 0.69
+      },
+      "notifications": {
+       "gap": 0.32,
+       "expected": 1.36
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://soundcloud.com/pages/privacy",
+     "segments": 3,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "Other (3)",
+      "Do Not Track (1)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": false,
+      "camera": false,
+      "microphone": false,
+      "notifications": false
+     },
+     "labelMs": 45
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 83,
+    "policy": 1507
+   },
+   "totalMs": 1590
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "12 of them are on the EasyPrivacy tracker list (googletagmanager.com, google-analytics.com, crwdcntrl.net, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 37 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.4795219129695511
+      },
+      {
+       "category": "Social media",
+       "p": 0.2961353477330585
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03497825335982159
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.033978575262111184
+      },
+      {
+       "category": "News and media",
+       "p": 0.028682970568646823
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.028628770494326168
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.027808463417770712
+      },
+      {
+       "category": "Weather",
+       "p": 0.027731514252617988
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.025578892685597272
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.016955299256498538
+      }
+     ],
+     "top": {
+      "category": "Streaming and entertainment",
+      "p": 0.4795219129695511
+     },
+     "uncertain": false,
+     "textLength": 696,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.75,
+       "expected": 0.5
+      },
+      "camera": {
+       "gap": 0.64,
+       "expected": 0.71
+      },
+      "microphone": {
+       "gap": 0.66,
+       "expected": 0.69
+      },
+      "notifications": {
+       "gap": 0.32,
+       "expected": 1.36
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://soundcloud.com/pages/privacy",
+     "segments": 3,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "Other (3)",
+      "Do Not Track (1)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": false,
+      "camera": false,
+      "microphone": false,
+      "notifications": false
+     },
+     "labelMs": 45
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 76,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 78
+  }
+ },
+ "perf": {
+  "wallMs": 2977,
+  "collectMs": 35,
+  "modelLoadMs": {
+   "minilm": 560,
+   "category": 238
+  },
+  "jsHeapMB": 62.3
+ }
+}

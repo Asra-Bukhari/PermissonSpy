@@ -1,0 +1,14 @@
+{
+ "id": "9",
+ "domain": "tumblr.com",
+ "url": "https://www.tumblr.com/",
+ "proposedCategory": "Social media",
+ "scannedAt": "2026-12-01T21:12:02.856Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tumblr.com/\nCall log:\n\u001b[2m  - navigating to \"https://www.tumblr.com/\", waiting until \"load\"\u001b[22m\n"
+}

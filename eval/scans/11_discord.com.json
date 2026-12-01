@@ -1,0 +1,720 @@
+{
+ "id": "11",
+ "domain": "discord.com",
+ "url": "https://discord.com/",
+ "proposedCategory": "Video calls and messaging",
+ "scannedAt": "2026-12-01T21:07:46.407Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://discord.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://discord.com/",
+  "origin": "https://discord.com",
+  "site": "discord.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "website-files.com",
+    "count": 73,
+    "types": [
+     "link",
+     "img",
+     "script",
+     "css",
+     "video",
+     "fetch",
+     "other"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "discordapp.com",
+    "count": 10,
+    "types": [
+     "audio",
+     "video"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "hubspotonwebflow.com",
+    "count": 2,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googletagmanager.com",
+    "count": 2,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "youtube.com",
+    "count": 2,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "ajax.googleapis.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "localizecdn.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "d3e54v103j8qbb.cloudfront.net",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "onetrust.com",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "google.com",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "google-analytics.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   }
+  ],
+  "title": "Discord - Group Chat That’s All Fun & Games",
+  "description": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "text": "Skip to main content Download 1 of 9 Nitro 2 of 9 Discover 3 of 9 Safety 4 of 9 Quests 5 of 9 Support 6 of 9 Blog 7 of 9 Developers 8 of 9 Careers 9 of 9 Log In GROUP CHAT THAT’S ALL FUN & GAMES Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out. Download for Windows Open Discord in your browser MAKE YOUR GROUP CHATS MORE FUN Use custom emoji, stickers, soundboard effects and more to add your personality to your voice, video, or text chat. Set your avatar and a custom status, and write your own profile to show up in chat your way. STREAM LIKE YOU’RE IN THE SAME ROOM High quality and low latency streaming makes it feel like you're hanging out on the couch with friends while playing a game, watching shows, looking at photos, or idk doing homework or something. HOP IN WHEN YOU'RE FREE, NO NEED TO CALL Easily hop in and out of voice or text chats without having to call or invite anyone, so your party chat lasts before, during, and after your game session. TALK PLAY CHAT HANG OUT TALK PLAY CHAT HANG OUT TALK PLAY CHAT HANG OUT TALK PLAY CHAT HANG OUT SEE WHO'S AROUND TO CHILL See who's around, playing games, or just hanging out. For supported games, you can see what modes or characters your friends are playing and directly join up. ALWAYS HAVE SOMETHING TO DO TOGETHER Watch videos, play built-in games, listen to music, or just scroll together and spam memes. Seamlessly text, call, video chat, and play games, all in one group chat. WHEREVER YOU GAME, HANG OUT HERE On your PC, phone, or console, you can still hang out on Discord. Easily switch between devices and use tools to manage multiple group chats with friends. YOU CAN'T SCROLL ANYMORE. BETTER GO CHAT. Download for Windows Language English Social Product Download Nitro Status App Directory Gift Cards Company About Jobs Brand Newsroom Resources Support Safety Blog Creators Community Developers Quests Official 3rd Pa",
+  "lang": "en",
+  "policyUrl": "https://discord.com/safety-privacy",
+  "collectedAt": "2026-12-01T21:07:57.136Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, onetrust.com, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, onetrust.com, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Video calls and messaging",
+       "p": 0.9431603441579508
+      },
+      {
+       "category": "Social media",
+       "p": 0.050972249006998434
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.005862726651471102
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0000015144480701457345
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0000011076952815558498
+      },
+      {
+       "category": "News and media",
+       "p": 0.0000010482037492847324
+      },
+      {
+       "category": "Weather",
+       "p": 6.662591681710765e-7
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 2.6119773127735756e-7
+      },
+      {
+       "category": "Banking and finance",
+       "p": 4.880214368389779e-8
+      },
+      {
+       "category": "Education and reference",
+       "p": 3.357743556154528e-8
+      }
+     ],
+     "top": {
+      "category": "Video calls and messaging",
+      "p": 0.9431603441579508
+     },
+     "uncertain": false,
+     "textLength": 701,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.97,
+       "expected": 0.05
+      },
+      "camera": {
+       "gap": 0.01,
+       "expected": 1.99
+      },
+      "microphone": {
+       "gap": 0.01,
+       "expected": 1.99
+      },
+      "notifications": {
+       "gap": 0,
+       "expected": 1.99
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1111
+   },
+   "totalMs": 1111
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, onetrust.com, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Social media",
+       "p": 0.33855243872793367
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.2942118865513198
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.15527961655104683
+      },
+      {
+       "category": "Weather",
+       "p": 0.03546939282368509
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.03496144563670173
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.029505993413044763
+      },
+      {
+       "category": "Shopping",
+       "p": 0.029470790085328397
+      },
+      {
+       "category": "News and media",
+       "p": 0.029377936332821833
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.027406285334942788
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.025764214543174978
+      }
+     ],
+     "top": {
+      "category": "Social media",
+      "p": 0.33855243872793367
+     },
+     "uncertain": true,
+     "textLength": 701,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.72,
+       "expected": 0.55
+      },
+      "camera": {
+       "gap": 0.34,
+       "expected": 1.32
+      },
+      "microphone": {
+       "gap": 0.35,
+       "expected": 1.29
+      },
+      "notifications": {
+       "gap": 0.16,
+       "expected": 1.67
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 381
+   },
+   "totalMs": 381
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, onetrust.com, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Social media",
+       "p": 0.33855243872793367
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.2942118865513198
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.15527961655104683
+      },
+      {
+       "category": "Weather",
+       "p": 0.03546939282368509
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.03496144563670173
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.029505993413044763
+      },
+      {
+       "category": "Shopping",
+       "p": 0.029470790085328397
+      },
+      {
+       "category": "News and media",
+       "p": 0.029377936332821833
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.027406285334942788
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.025764214543174978
+      }
+     ],
+     "top": {
+      "category": "Social media",
+      "p": 0.33855243872793367
+     },
+     "uncertain": true,
+     "textLength": 701,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.72,
+       "expected": 0.55
+      },
+      "camera": {
+       "gap": 0.34,
+       "expected": 1.32
+      },
+      "microphone": {
+       "gap": 0.35,
+       "expected": 1.29
+      },
+      "notifications": {
+       "gap": 0.16,
+       "expected": 1.67
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://discord.com/safety-privacy",
+     "segments": 4,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "Other (3)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": false,
+      "camera": false,
+      "microphone": false,
+      "notifications": false
+     },
+     "labelMs": 108
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 109,
+    "policy": 406
+   },
+   "totalMs": 515
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 19,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 11 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    },
+    {
+     "id": "R4b",
+     "points": 9,
+     "text": "3 of them are on the EasyPrivacy tracker list (googletagmanager.com, onetrust.com, google-analytics.com).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 19,
+     "capped": 19
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Social media",
+       "p": 0.33855243872793367
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.2942118865513198
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.15527961655104683
+      },
+      {
+       "category": "Weather",
+       "p": 0.03546939282368509
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.03496144563670173
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.029505993413044763
+      },
+      {
+       "category": "Shopping",
+       "p": 0.029470790085328397
+      },
+      {
+       "category": "News and media",
+       "p": 0.029377936332821833
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.027406285334942788
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.025764214543174978
+      }
+     ],
+     "top": {
+      "category": "Social media",
+      "p": 0.33855243872793367
+     },
+     "uncertain": true,
+     "textLength": 701,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.72,
+       "expected": 0.55
+      },
+      "camera": {
+       "gap": 0.34,
+       "expected": 1.32
+      },
+      "microphone": {
+       "gap": 0.35,
+       "expected": 1.29
+      },
+      "notifications": {
+       "gap": 0.16,
+       "expected": 1.67
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://discord.com/safety-privacy",
+     "segments": 4,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "Other (3)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": false,
+      "camera": false,
+      "microphone": false,
+      "notifications": false
+     },
+     "labelMs": 108
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 154,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 156
+  }
+ },
+ "perf": {
+  "wallMs": 2869,
+  "collectMs": 73,
+  "modelLoadMs": {
+   "minilm": 798,
+   "category": 266
+  },
+  "jsHeapMB": 62.4
+ }
+}

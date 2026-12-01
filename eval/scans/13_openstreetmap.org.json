@@ -1,0 +1,534 @@
+{
+ "id": "13",
+ "domain": "openstreetmap.org",
+ "url": "https://www.openstreetmap.org/",
+ "proposedCategory": "Maps, travel, ride and delivery",
+ "scannedAt": "2026-12-01T21:08:21.165Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.openstreetmap.org/#map=6/30.67/69.36",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.openstreetmap.org/",
+  "origin": "https://www.openstreetmap.org",
+  "site": "openstreetmap.org",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [],
+  "title": "OpenStreetMap",
+  "description": "OpenStreetMap is a map of the world, created by people like you and free to use under an open license.",
+  "text": "OpenStreetMap Edit History Export GPS Traces User Diaries Communities Copyright Help Donate About Log In Sign Up Where is this? Welcome to OpenStreetMap! OpenStreetMap is a map of the world, created by people like you and free to use under an open license. Hosting is supported by Fastly, OSMF corporate members, and other partners. By using this website or other infrastructure provided by the OpenStreetMap Foundation, you agree to the Terms of Use. Learn More Start Mapping 200 km 100 mi © OpenStreetMap contributors ♥️ Make a Donation. Website and API terms",
+  "lang": "en",
+  "policyUrl": null,
+  "collectedAt": "2026-12-01T21:08:29.468Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.9230998445281463
+      },
+      {
+       "category": "Weather",
+       "p": 0.07649186462124315
+      },
+      {
+       "category": "Social media",
+       "p": 0.00019756004307178794
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.0001271236650494596
+      },
+      {
+       "category": "News and media",
+       "p": 0.00007546894673789564
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0000038108568985177145
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.0000021486290174947127
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.0000020119184154758023
+      },
+      {
+       "category": "Education and reference",
+       "p": 9.238193032670295e-8
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 7.440948942157641e-8
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.9230998445281463
+     },
+     "uncertain": false,
+     "textLength": 619,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0,
+       "expected": 2
+      },
+      "camera": {
+       "gap": 1,
+       "expected": 0
+      },
+      "microphone": {
+       "gap": 1,
+       "expected": 0
+      },
+      "notifications": {
+       "gap": 0.46,
+       "expected": 1.08
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1166
+   },
+   "totalMs": 1166
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 0,
+   "level": "Low",
+   "reasons": [],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.3748302280294973
+      },
+      {
+       "category": "Social media",
+       "p": 0.13166572820263833
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.09574900740716617
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.08976417744083785
+      },
+      {
+       "category": "Weather",
+       "p": 0.07414719411534583
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.07191964388132271
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.04575888730301291
+      },
+      {
+       "category": "News and media",
+       "p": 0.041401794369239235
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03953676315814658
+      },
+      {
+       "category": "Shopping",
+       "p": 0.035226576092793026
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.3748302280294973
+     },
+     "uncertain": true,
+     "textLength": 619,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.41,
+       "expected": 1.18
+      },
+      "camera": {
+       "gap": 0.74,
+       "expected": 0.51
+      },
+      "microphone": {
+       "gap": 0.78,
+       "expected": 0.44
+      },
+      "notifications": {
+       "gap": 0.4,
+       "expected": 1.19
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 324
+   },
+   "totalMs": 324
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 3,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "M3",
+     "points": 3,
+     "text": "No privacy policy link was found on this page.",
+     "evidence": "Page links",
+     "part": "policy"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 3,
+     "capped": 3
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.3748302280294973
+      },
+      {
+       "category": "Social media",
+       "p": 0.13166572820263833
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.09574900740716617
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.08976417744083785
+      },
+      {
+       "category": "Weather",
+       "p": 0.07414719411534583
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.07191964388132271
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.04575888730301291
+      },
+      {
+       "category": "News and media",
+       "p": 0.041401794369239235
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03953676315814658
+      },
+      {
+       "category": "Shopping",
+       "p": 0.035226576092793026
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.3748302280294973
+     },
+     "uncertain": true,
+     "textLength": 619,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.41,
+       "expected": 1.18
+      },
+      "camera": {
+       "gap": 0.74,
+       "expected": 0.51
+      },
+      "microphone": {
+       "gap": 0.78,
+       "expected": 0.44
+      },
+      "notifications": {
+       "gap": 0.4,
+       "expected": 1.19
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "message": "No privacy policy link was found on this page."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 87,
+    "policy": 4
+   },
+   "totalMs": 91
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 3,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "M3",
+     "points": 3,
+     "text": "No privacy policy link was found on this page.",
+     "evidence": "Page links",
+     "part": "policy"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 0,
+     "capped": 0
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 3,
+     "capped": 3
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.3748302280294973
+      },
+      {
+       "category": "Social media",
+       "p": 0.13166572820263833
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.09574900740716617
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.08976417744083785
+      },
+      {
+       "category": "Weather",
+       "p": 0.07414719411534583
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.07191964388132271
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.04575888730301291
+      },
+      {
+       "category": "News and media",
+       "p": 0.041401794369239235
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.03953676315814658
+      },
+      {
+       "category": "Shopping",
+       "p": 0.035226576092793026
+      }
+     ],
+     "top": {
+      "category": "Maps, travel, ride and delivery",
+      "p": 0.3748302280294973
+     },
+     "uncertain": true,
+     "textLength": 619,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.41,
+       "expected": 1.18
+      },
+      "camera": {
+       "gap": 0.74,
+       "expected": 0.51
+      },
+      "microphone": {
+       "gap": 0.78,
+       "expected": 0.44
+      },
+      "notifications": {
+       "gap": 0.4,
+       "expected": 1.19
+      }
+     }
+    },
+    "policy": {
+     "checked": false,
+     "message": "No privacy policy link was found on this page."
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 150,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 152
+  }
+ },
+ "perf": {
+  "wallMs": 2385,
+  "collectMs": 43,
+  "modelLoadMs": {
+   "minilm": 766,
+   "category": 229
+  },
+  "jsHeapMB": 65.2
+ }
+}

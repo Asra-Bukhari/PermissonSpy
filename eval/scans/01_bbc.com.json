@@ -1,0 +1,840 @@
+{
+ "id": "1",
+ "domain": "bbc.com",
+ "url": "https://www.bbc.com/",
+ "proposedCategory": "News and media",
+ "scannedAt": "2026-12-01T21:05:47.724Z",
+ "browser": "Chromium 159.0.8154.6",
+ "headless": true,
+ "protocol": {
+  "cookieBanners": "never clicked",
+  "settleMs": 6000
+ },
+ "finalUrl": "https://www.bbc.com/",
+ "httpStatus": 200,
+ "scan": {
+  "url": "https://www.bbc.com/",
+  "origin": "https://www.bbc.com",
+  "site": "bbc.com",
+  "https": true,
+  "permissions": {
+   "geolocation": "prompt",
+   "camera": "prompt",
+   "microphone": "prompt",
+   "notifications": "prompt"
+  },
+  "events": [],
+  "thirdParties": [
+   {
+    "domain": "bbci.co.uk",
+    "count": 90,
+    "types": [
+     "script",
+     "img",
+     "css",
+     "link",
+     "xmlhttprequest",
+     "other"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "privacy-mgmt.com",
+    "count": 7,
+    "types": [
+     "script",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "cxense.com",
+    "count": 5,
+    "types": [
+     "script",
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "optimizely.com",
+    "count": 5,
+    "types": [
+     "script",
+     "xmlhttprequest",
+     "iframe"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "the-ozone-project.com",
+    "count": 4,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "permutive.app",
+    "count": 4,
+    "types": [
+     "script",
+     "fetch",
+     "xmlhttprequest"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "id5-sync.com",
+    "count": 4,
+    "types": [
+     "script",
+     "fetch",
+     "xmlhttprequest",
+     "img"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "amazon-adsystem.com",
+    "count": 3,
+    "types": [
+     "script",
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleclick.net",
+    "count": 3,
+    "types": [
+     "script",
+     "link"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "doubleverify.com",
+    "count": 3,
+    "types": [
+     "script",
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "bbc.co.uk",
+    "count": 2,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "piano.io",
+    "count": 2,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "scorecardresearch.com",
+    "count": 2,
+    "types": [
+     "script",
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "eu-1-id5-sync.com",
+    "count": 2,
+    "types": [
+     "fetch"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "tinypass.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "googlesyndication.com",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "chartbeat.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "webcontentassessor.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "chartbeat.net",
+    "count": 1,
+    "types": [
+     "img"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "prmutv.co",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "adnxs.com",
+    "count": 1,
+    "types": [
+     "xmlhttprequest"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "id5-tech.io",
+    "count": 1,
+    "types": [
+     "fetch"
+    ],
+    "tracker": false
+   },
+   {
+    "domain": "speedcurve.com",
+    "count": 1,
+    "types": [
+     "script"
+    ],
+    "tracker": true
+   },
+   {
+    "domain": "edigitalsurvey.com",
+    "count": 1,
+    "types": [
+     "iframe"
+    ],
+    "tracker": true
+   }
+  ],
+  "title": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
+  "description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more",
+  "text": "Skip to content Register Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live LIVE Tributes pour in for 'true giant' Sir Michael Caine after acting legend dies aged 93 The Oscar-winning actor had a career spanning nearly 70 years, and starred in films such as The Italian Job, Alfie and The Muppet Christmas Carol. Sir Michael Caine: Extraordinary life of an icon of British cinema In Pictures: Remembering Sir Michael Caine Tributes paid to 'titan of British cinema' Sir Michael Caine Sir Michael Caine: A life on the big screen Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors. 4 hrs ago London Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill. 2 hrs ago US & Canada Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\". 7 hrs ago Middle East LIVE Thousands in the dark as slow-moving storm brings 'life-threatening' flash floods to Los Angeles The El Nino-fuelled storm is forcing parts of Hollywood to hunker down as officials warn rainfall could have \"catastrophic\" impacts. 'Like the Berlin Wall': Families react to Estonia closing its border with Russia The Estonian government has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns. 6 hrs ago Europe UN tells BBC it's ending support for third country migrants deported from US to Cameroon The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there. 2 hrs ago Africa ONLY FROM THE BBC Digger to Supergirl: 10 of the biggest film flops of 2026 From Tom Cruise's bizarre climate-change satire to the latest failure in the ",
+  "lang": "en-GB",
+  "policyUrl": "https://www.bbc.com/pages/privacy-policy",
+  "collectedAt": "2026-12-01T21:05:58.445Z",
+  "loopback": false,
+  "evidence": {
+   "geolocation": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "camera": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "microphone": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   },
+   "notifications": {
+    "requested": false,
+    "withoutGesture": false,
+    "used": false
+   }
+  },
+  "trackerListAvailable": true
+ },
+ "results": {
+  "C0": {
+   "config": "C0",
+   "configLabel": "Rules only",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "8 of them are on the EasyPrivacy tracker list (cxense.com, permutive.app, scorecardresearch.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 24 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {},
+   "notes": [],
+   "timings": {},
+   "totalMs": 0
+  },
+  "C1": {
+   "config": "C1",
+   "configLabel": "Rules + zero-shot necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "8 of them are on the EasyPrivacy tracker list (cxense.com, permutive.app, scorecardresearch.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 24 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "zero-shot",
+     "ranked": [
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.9678845704265691
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.01998769171508166
+      },
+      {
+       "category": "News and media",
+       "p": 0.007810004475727759
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.003775330098504642
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.00030312333968201307
+      },
+      {
+       "category": "Social media",
+       "p": 0.00016166291736512183
+      },
+      {
+       "category": "Weather",
+       "p": 0.000031085836925880905
+      },
+      {
+       "category": "Shopping",
+       "p": 0.0000244212979447703
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.00001205716508398745
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.000010052727115227833
+      }
+     ],
+     "top": {
+      "category": "Streaming and entertainment",
+      "p": 0.9678845704265691
+     },
+     "uncertain": false,
+     "textLength": 745,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.99,
+       "expected": 0.01
+      },
+      "camera": {
+       "gap": 0.98,
+       "expected": 0.04
+      },
+      "microphone": {
+       "gap": 0.98,
+       "expected": 0.04
+      },
+      "notifications": {
+       "gap": 0.49,
+       "expected": 1.03
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 1398
+   },
+   "totalMs": 1398
+  },
+  "C2": {
+   "config": "C2",
+   "configLabel": "Rules + SetFit necessity",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "8 of them are on the EasyPrivacy tracker list (cxense.com, permutive.app, scorecardresearch.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 24 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "News and media",
+       "p": 0.46179936295013496
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.1791062188181752
+      },
+      {
+       "category": "Social media",
+       "p": 0.07316055103702726
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.057453417661021494
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.055988207566389336
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.04605923031229118
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.040262980459078855
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03611172720822394
+      },
+      {
+       "category": "Weather",
+       "p": 0.026763620601487043
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.023294683386170714
+      }
+     ],
+     "top": {
+      "category": "News and media",
+      "p": 0.46179936295013496
+     },
+     "uncertain": false,
+     "textLength": 745,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.64,
+       "expected": 0.72
+      },
+      "camera": {
+       "gap": 0.83,
+       "expected": 0.34
+      },
+      "microphone": {
+       "gap": 0.85,
+       "expected": 0.3
+      },
+      "notifications": {
+       "gap": 0.21,
+       "expected": 1.58
+      }
+     }
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 641
+   },
+   "totalMs": 641
+  },
+  "C3": {
+   "config": "C3",
+   "configLabel": "Rules + SetFit + policy check",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "8 of them are on the EasyPrivacy tracker list (cxense.com, permutive.app, scorecardresearch.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 24 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "News and media",
+       "p": 0.46179936295013496
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.1791062188181752
+      },
+      {
+       "category": "Social media",
+       "p": 0.07316055103702726
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.057453417661021494
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.055988207566389336
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.04605923031229118
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.040262980459078855
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03611172720822394
+      },
+      {
+       "category": "Weather",
+       "p": 0.026763620601487043
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.023294683386170714
+      }
+     ],
+     "top": {
+      "category": "News and media",
+      "p": 0.46179936295013496
+     },
+     "uncertain": false,
+     "textLength": 745,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.64,
+       "expected": 0.72
+      },
+      "camera": {
+       "gap": 0.83,
+       "expected": 0.34
+      },
+      "microphone": {
+       "gap": 0.85,
+       "expected": 0.3
+      },
+      "notifications": {
+       "gap": 0.21,
+       "expected": 1.58
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://www.bbc.com/pages/privacy-policy",
+     "segments": 80,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (61)",
+      "Other (10)",
+      "Third Party Sharing/Collection (6)",
+      "User Choice/Control (6)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 7299
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 140,
+    "policy": 7956
+   },
+   "totalMs": 8096
+  },
+  "C4": {
+   "config": "C4",
+   "configLabel": "C3 + personal baseline",
+   "score": 25,
+   "level": "Low",
+   "reasons": [
+    {
+     "id": "R4b",
+     "points": 15,
+     "text": "8 of them are on the EasyPrivacy tracker list (cxense.com, permutive.app, scorecardresearch.com, ...).",
+     "evidence": "Domain match against EasyPrivacy",
+     "part": "rules"
+    },
+    {
+     "id": "R4a",
+     "points": 10,
+     "text": "Contacts 24 third-party domains. A third-party connection is not by itself proof of tracking.",
+     "evidence": "Resource timing entries",
+     "part": "rules"
+    }
+   ],
+   "parts": {
+    "rules": {
+     "raw": 25,
+     "capped": 25
+    },
+    "necessity": {
+     "raw": 0,
+     "capped": 0
+    },
+    "policy": {
+     "raw": 0,
+     "capped": 0
+    },
+    "anomaly": {
+     "raw": 0,
+     "capped": 0
+    }
+   },
+   "info": {
+    "necessity": {
+     "method": "SetFit",
+     "ranked": [
+      {
+       "category": "News and media",
+       "p": 0.46179936295013496
+      },
+      {
+       "category": "Streaming and entertainment",
+       "p": 0.1791062188181752
+      },
+      {
+       "category": "Social media",
+       "p": 0.07316055103702726
+      },
+      {
+       "category": "Blogs, recipes and general information",
+       "p": 0.057453417661021494
+      },
+      {
+       "category": "Video calls and messaging",
+       "p": 0.055988207566389336
+      },
+      {
+       "category": "Banking and finance",
+       "p": 0.04605923031229118
+      },
+      {
+       "category": "Education and reference",
+       "p": 0.040262980459078855
+      },
+      {
+       "category": "Shopping",
+       "p": 0.03611172720822394
+      },
+      {
+       "category": "Weather",
+       "p": 0.026763620601487043
+      },
+      {
+       "category": "Maps, travel, ride and delivery",
+       "p": 0.023294683386170714
+      }
+     ],
+     "top": {
+      "category": "News and media",
+      "p": 0.46179936295013496
+     },
+     "uncertain": false,
+     "textLength": 745,
+     "perPermission": {
+      "geolocation": {
+       "gap": 0.64,
+       "expected": 0.72
+      },
+      "camera": {
+       "gap": 0.83,
+       "expected": 0.34
+      },
+      "microphone": {
+       "gap": 0.85,
+       "expected": 0.3
+      },
+      "notifications": {
+       "gap": 0.21,
+       "expected": 1.58
+      }
+     }
+    },
+    "policy": {
+     "checked": true,
+     "url": "https://www.bbc.com/pages/privacy-policy",
+     "segments": 80,
+     "findings": [
+      "No mismatch found between the policy and what the page did."
+     ],
+     "topics": [
+      "First Party Collection/Use (61)",
+      "Other (10)",
+      "Third Party Sharing/Collection (6)",
+      "User Choice/Control (6)"
+     ],
+     "noSharingClaims": 0,
+     "mentions": {
+      "geolocation": true,
+      "camera": true,
+      "microphone": true,
+      "notifications": true
+     },
+     "labelMs": 7299
+    },
+    "anomaly": {
+     "enabled": false,
+     "message": "Personal baseline is off (Advanced → Learn my browsing baseline)."
+    }
+   },
+   "notes": [],
+   "timings": {
+    "necessity": 168,
+    "policy": 0,
+    "anomaly": 1
+   },
+   "totalMs": 169
+  }
+ },
+ "perf": {
+  "wallMs": 10945,
+  "collectMs": 149,
+  "modelLoadMs": {
+   "minilm": 876,
+   "category": 437
+  },
+  "jsHeapMB": 14
+ }
+}
