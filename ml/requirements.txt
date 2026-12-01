@@ -1,0 +1,14 @@
+# ML workflow (CPU is enough). Install PyTorch CPU wheels first if you have no GPU:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.5
+transformers>=4.50
+sentence-transformers>=3.0
+setfit>=1.1
+datasets>=3.0
+scikit-learn>=1.5
+pandas>=2.2
+scipy>=1.13
+onnx>=1.17
+onnxruntime>=1.20
+statsmodels>=0.14
+jupyter
