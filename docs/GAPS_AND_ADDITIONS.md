@@ -19,6 +19,23 @@ The proposal and implementation guide fix most of the design. This file lists ev
 | G11 | Policy fetch details | Max 2 MB, HTML/text only, `<li>` that wrap paragraphs skipped, duplicates removed, header/footer/nav/forms removed | Bounds latency and avoids counting the same text twice. |
 | G12 | Settings shortcut | Verified that Chromium lets an extension open `chrome://settings/content/siteDetails?site=…` via `chrome.tabs.create`; the copy-address fallback is kept | Fallback in case a Chrome version blocks it. |
 
+## ML layers
+
+| # | Gap or addition | What we did | Why |
+|---|---|---|---|
+| L1 | Who wrote the category examples | 160 training examples (16 × 10) and 40 dev examples (4 × 10) were **drafted with an AI assistant (Claude) and must be reviewed by the team**, as the guide requires disclosure. They use invented site names and no text from the test sites. Ideally a different member rewrites the dev set. | Time; disclosure is required by the guide. |
+| L2 | Zero-shot category descriptions | One sentence per category, in `extension/data/categories.json` (`zeroShotDescriptions`) | C1 needs them; the guide only gave two examples. |
+| L3 | Zero-shot temperature | Chosen on the dev set by log-loss (it changes confidence, not the predicted category) | The guide says "tune T on the dev set" without a criterion. |
+| L4 | Zero-shot in the browser | The base MiniLM is bundled as a third model (`models/minilm`); category description embeddings are computed in the browser with the same model | Keeps page and description embeddings consistent after int8 quantisation. |
+| L5 | Near-empty pages | Necessity points are halved when the classifier input is under 50 characters, as well as when top probability < 0.4 | The guide says to "mark the result uncertain" for login walls; halving makes that affect the score. |
+| L6 | Necessity for granted-only permissions | Permissions granted earlier but not requested on this page are judged too | A granted camera on a recipe site matters even if the page did not call it this time. |
+| L7 | OPP-115 test-site leakage | OPP-115 policies whose domain is in `eval/sites.csv` are forced into the OPP-115 *test* split and never used for training or threshold tuning | The guide's rule: training data never includes a test site. |
+| L8 | Policy segment batching and cache | Segments are labelled in batches of 8 with a progress message; results are cached by policy URL for 24 h | Bounds latency; the guide asks for a progress bar. |
+| L9 | M2 for camera and microphone | One regex covers both (`camera|microphone|audio|video|photo`), as in the guide | A policy that mentions "audio" or "video" counts as mentioning the microphone/camera. |
+| L10 | Isolation Forest tree building | When the randomly chosen feature is constant in a node, the next non-constant feature is tried before making a leaf | Several baseline features (e.g. HTTPS) are often constant; the guide's version stopped early there. |
+| L11 | C4 in the evaluation | The evaluation uses a fresh browser profile, so no personal baseline exists and C4 is in cold start (identical to C3). The forest is evaluated separately on synthetic data, including a parity check against scikit-learn. | An honest baseline needs weeks of one person's browsing. |
+| L12 | ONNX export | `ml/scripts/export_onnx.py` uses `torch.onnx.export` directly (no optimum dependency) and int8 dynamic quantisation, and writes `extension/models/SHA256SUMS` | Fewer moving parts on Python 3.14; hashes support the supply-chain mitigation (T8). |
+
 ## Test set and evaluation
 
 | # | Gap or addition | What we did |
