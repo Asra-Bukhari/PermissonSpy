@@ -44,7 +44,9 @@ const ortDist = path.join(root, 'node_modules/onnxruntime-web/dist');
 if (await exists(ortDist)) {
   await mkdir(path.join(dist, 'wasm'), { recursive: true });
   for (const f of await readdir(ortDist))
-    if (/^ort-wasm-simd-threaded(\.[a-z]+)?\.(wasm|mjs)$/.test(f))
+    // transformers.js on the WASM backend loads only the asyncify build (verified by logging
+    // the popup's requests); the other variants (~27 MB each) are not shipped.
+    if (/^ort-wasm-simd-threaded\.asyncify\.(wasm|mjs)$/.test(f))
       await cp(path.join(ortDist, f), path.join(dist, 'wasm', f));
 }
 
