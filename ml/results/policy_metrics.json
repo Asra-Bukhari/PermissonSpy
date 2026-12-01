@@ -1,0 +1,287 @@
+{
+  "method": "frozen all-MiniLM-L6-v2 mean-pooled, L2-normalised embeddings + per-label logistic regression (class_weight=balanced, C=4)",
+  "policies": {
+    "train": 91,
+    "val": 12,
+    "test": 12
+  },
+  "segments": {
+    "train": 2909,
+    "val": 369,
+    "test": 491
+  },
+  "thresholds": {
+    "First Party Collection/Use": 0.35,
+    "Third Party Sharing/Collection": 0.65,
+    "User Choice/Control": 0.65,
+    "User Access, Edit and Deletion": 0.9,
+    "Data Retention": 0.75,
+    "Data Security": 0.9,
+    "Policy Change": 0.9,
+    "Do Not Track": 0.05,
+    "International and Specific Audiences": 0.95,
+    "Other": 0.65
+  },
+  "test_macro_f1": 0.648,
+  "test_micro_f1": 0.69,
+  "test_tuned_thresholds": {
+    "macro_f1": 0.648,
+    "micro_f1": 0.69,
+    "per_label": {
+      "First Party Collection/Use": {
+        "precision": 0.681,
+        "recall": 0.899,
+        "f1": 0.775,
+        "support": 159
+      },
+      "Third Party Sharing/Collection": {
+        "precision": 0.686,
+        "recall": 0.73,
+        "f1": 0.707,
+        "support": 111
+      },
+      "User Choice/Control": {
+        "precision": 0.53,
+        "recall": 0.761,
+        "f1": 0.625,
+        "support": 46
+      },
+      "User Access, Edit and Deletion": {
+        "precision": 0.8,
+        "recall": 0.471,
+        "f1": 0.593,
+        "support": 17
+      },
+      "Data Retention": {
+        "precision": 0.9,
+        "recall": 0.474,
+        "f1": 0.621,
+        "support": 19
+      },
+      "Data Security": {
+        "precision": 0.867,
+        "recall": 0.812,
+        "f1": 0.839,
+        "support": 16
+      },
+      "Policy Change": {
+        "precision": 0.929,
+        "recall": 0.722,
+        "f1": 0.812,
+        "support": 18
+      },
+      "Do Not Track": {
+        "precision": 0.081,
+        "recall": 1.0,
+        "f1": 0.15,
+        "support": 3
+      },
+      "International and Specific Audiences": {
+        "precision": 0.889,
+        "recall": 0.615,
+        "f1": 0.727,
+        "support": 52
+      },
+      "Other": {
+        "precision": 0.709,
+        "recall": 0.574,
+        "f1": 0.634,
+        "support": 136
+      }
+    }
+  },
+  "test_threshold_0.5": {
+    "macro_f1": 0.697,
+    "micro_f1": 0.709,
+    "per_label": {
+      "First Party Collection/Use": {
+        "precision": 0.751,
+        "recall": 0.874,
+        "f1": 0.808,
+        "support": 159
+      },
+      "Third Party Sharing/Collection": {
+        "precision": 0.571,
+        "recall": 0.793,
+        "f1": 0.664,
+        "support": 111
+      },
+      "User Choice/Control": {
+        "precision": 0.447,
+        "recall": 0.826,
+        "f1": 0.58,
+        "support": 46
+      },
+      "User Access, Edit and Deletion": {
+        "precision": 0.517,
+        "recall": 0.882,
+        "f1": 0.652,
+        "support": 17
+      },
+      "Data Retention": {
+        "precision": 0.524,
+        "recall": 0.579,
+        "f1": 0.55,
+        "support": 19
+      },
+      "Data Security": {
+        "precision": 0.484,
+        "recall": 0.938,
+        "f1": 0.638,
+        "support": 16
+      },
+      "Policy Change": {
+        "precision": 0.593,
+        "recall": 0.889,
+        "f1": 0.711,
+        "support": 18
+      },
+      "Do Not Track": {
+        "precision": 1.0,
+        "recall": 0.667,
+        "f1": 0.8,
+        "support": 3
+      },
+      "International and Specific Audiences": {
+        "precision": 0.85,
+        "recall": 0.981,
+        "f1": 0.911,
+        "support": 52
+      },
+      "Other": {
+        "precision": 0.618,
+        "recall": 0.691,
+        "f1": 0.653,
+        "support": 136
+      }
+    }
+  },
+  "per_label": {
+    "First Party Collection/Use": {
+      "precision": 0.681,
+      "recall": 0.899,
+      "f1": 0.775,
+      "support": 159
+    },
+    "Third Party Sharing/Collection": {
+      "precision": 0.686,
+      "recall": 0.73,
+      "f1": 0.707,
+      "support": 111
+    },
+    "User Choice/Control": {
+      "precision": 0.53,
+      "recall": 0.761,
+      "f1": 0.625,
+      "support": 46
+    },
+    "User Access, Edit and Deletion": {
+      "precision": 0.8,
+      "recall": 0.471,
+      "f1": 0.593,
+      "support": 17
+    },
+    "Data Retention": {
+      "precision": 0.9,
+      "recall": 0.474,
+      "f1": 0.621,
+      "support": 19
+    },
+    "Data Security": {
+      "precision": 0.867,
+      "recall": 0.812,
+      "f1": 0.839,
+      "support": 16
+    },
+    "Policy Change": {
+      "precision": 0.929,
+      "recall": 0.722,
+      "f1": 0.812,
+      "support": 18
+    },
+    "Do Not Track": {
+      "precision": 0.081,
+      "recall": 1.0,
+      "f1": 0.15,
+      "support": 3
+    },
+    "International and Specific Audiences": {
+      "precision": 0.889,
+      "recall": 0.615,
+      "f1": 0.727,
+      "support": 52
+    },
+    "Other": {
+      "precision": 0.709,
+      "recall": 0.574,
+      "f1": 0.634,
+      "support": 136
+    }
+  },
+  "test_int8_onnx_as_shipped": {
+    "macro_f1": 0.628,
+    "micro_f1": 0.674,
+    "per_label": {
+      "First Party Collection/Use": {
+        "precision": 0.662,
+        "recall": 0.912,
+        "f1": 0.767,
+        "support": 159
+      },
+      "Third Party Sharing/Collection": {
+        "precision": 0.639,
+        "recall": 0.703,
+        "f1": 0.67,
+        "support": 111
+      },
+      "User Choice/Control": {
+        "precision": 0.536,
+        "recall": 0.804,
+        "f1": 0.643,
+        "support": 46
+      },
+      "User Access, Edit and Deletion": {
+        "precision": 0.75,
+        "recall": 0.529,
+        "f1": 0.621,
+        "support": 17
+      },
+      "Data Retention": {
+        "precision": 0.778,
+        "recall": 0.368,
+        "f1": 0.5,
+        "support": 19
+      },
+      "Data Security": {
+        "precision": 0.75,
+        "recall": 0.938,
+        "f1": 0.833,
+        "support": 16
+      },
+      "Policy Change": {
+        "precision": 0.857,
+        "recall": 0.667,
+        "f1": 0.75,
+        "support": 18
+      },
+      "Do Not Track": {
+        "precision": 0.077,
+        "recall": 1.0,
+        "f1": 0.143,
+        "support": 3
+      },
+      "International and Specific Audiences": {
+        "precision": 0.941,
+        "recall": 0.615,
+        "f1": 0.744,
+        "support": 52
+      },
+      "Other": {
+        "precision": 0.655,
+        "recall": 0.574,
+        "f1": 0.612,
+        "support": 136
+      }
+    }
+  }
+}

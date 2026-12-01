@@ -2,14 +2,23 @@
 // Runs the bundled models with transformers.js (Node backend, same ONNX files as the extension)
 // and compares with the fp32 Python reference outputs written by the training scripts.
 // Usage (from repo root): node ml/scripts/parity.mjs
-import { createRequire } from 'node:module';
+import { createRequire, registerHooks } from 'node:module';
 import { readFileSync, writeFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
+
+// transformers.js (Node build) imports the native image library `sharp`, which is only used for image
+// inputs. Windows Smart App Control can block its DLL, so replace it with an empty module here.
+const STUB = pathToFileURL(path.join(path.dirname(fileURLToPath(import.meta.url)), 'sharp-stub.cjs')).href; // virtual, never read from disk
+registerHooks({
+  resolve: (spec, ctx, next) => (spec === 'sharp' ? { url: STUB, shortCircuit: true } : next(spec, ctx)),
+  load: (url, ctx, next) => (url === STUB
+    ? { format: 'commonjs', source: 'module.exports = {};', shortCircuit: true } : next(url, ctx)),
+});
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const require = createRequire(path.join(ROOT, 'extension/package.json'));
-const { env, pipeline, AutoTokenizer, AutoModelForSequenceClassification } = await import(
+const { env, pipeline } = await import(
   'file://' + require.resolve('@huggingface/transformers').replace(/\\/g, '/'));
 
 env.allowRemoteModels = false;
@@ -60,14 +69,13 @@ const labels = await embBase(meta.categories.map((c) => meta.zeroShotDescription
 const zs = (await embBase(cat.texts)).map((e) => softmax(labels.map((l) => dot(e, l) / T)));
 results.zeroshot = compare(zs, cat.zeroshot_probs);
 
-// Policy (multi-label: compare per-label probabilities and thresholded decisions)
+// Policy (multi-label: base MiniLM embeddings + per-label logistic regression; compare per-label
+// probabilities and thresholded decisions)
 const pol = read('ml/results/policy_reference.json');
-const th = read('extension/models/policy-thresholds.json').thresholds;
-const tok = await AutoTokenizer.from_pretrained('policy');
-const model = await AutoModelForSequenceClassification.from_pretrained('policy', { dtype: 'q8' });
-const { logits } = await model(tok(pol.texts, { padding: true, truncation: true, max_length: 256 }));
-const k = logits.dims[1];
-const polJs = pol.texts.map((_, i) => Array.from(logits.data.slice(i * k, (i + 1) * k), (z) => 1 / (1 + Math.exp(-z))));
+const ph = read('extension/models/policy-head.json');
+const th = ph.thresholds;
+const sig = (z) => 1 / (1 + Math.exp(-z));
+const polJs = (await embBase(pol.texts)).map((e) => ph.coef.map((w, k) => sig(dot(w, e) + ph.intercept[k])));
 let same = 0, total = 0;
 polJs.forEach((row, i) => row.forEach((v, j) => { total++; if ((v >= th[j]) === (pol.probs[i][j] >= th[j])) same++; }));
 results.policy = { ...compare(polJs, pol.probs), thresholdedDecisionsAgree: `${same}/${total}` };

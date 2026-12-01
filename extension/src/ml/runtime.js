@@ -1,6 +1,6 @@
 // transformers.js configuration for an MV3 extension page: local models only, bundled WASM,
 // no network, no browser cache (models are already local files).
-import { env, pipeline, AutoTokenizer, AutoModelForSequenceClassification } from '@huggingface/transformers';
+import { env, pipeline } from '@huggingface/transformers';
 
 env.allowRemoteModels = false;                       // never fetch models from the internet
 env.allowLocalModels = true;
@@ -24,7 +24,8 @@ async function timed(key, fn) {
   return r;
 }
 
-// Sentence embedder (mean pooling, L2 normalised). name: 'minilm' (base) or 'category' (SetFit body).
+// Sentence embedder (mean pooling, L2 normalised). name: 'minilm' (base: zero-shot and policy)
+// or 'category' (SetFit body). Both tokenizers truncate at 256 tokens, as in training.
 export function getEmbedder(name) {
   return once(`emb:${name}`, () => timed(name, () => pipeline('feature-extraction', name, { dtype: 'q8', device: 'wasm' })));
 }
@@ -34,13 +35,6 @@ export async function embed(name, texts) {
   const out = await extractor(texts, { pooling: 'mean', normalize: true });
   const [n, d] = out.dims.length === 2 ? out.dims : [1, out.dims.at(-1)];
   return Array.from({ length: n }, (_, i) => out.data.slice(i * d, (i + 1) * d));
-}
-
-export function getPolicyModel() {
-  return once('policy', () => timed('policy', async () => ({
-    tokenizer: await AutoTokenizer.from_pretrained('policy'),
-    model: await AutoModelForSequenceClassification.from_pretrained('policy', { dtype: 'q8', device: 'wasm' }),
-  })));
 }
 
 export async function getJSON(path) {

@@ -1,15 +1,18 @@
-"""Export the three encoders to ONNX, quantise to int8, and lay them out for transformers.js.
+"""Export the two encoders to ONNX, quantise to int8, and lay them out for transformers.js.
 
-  minilm    base all-MiniLM-L6-v2 (zero-shot necessity, config C1)       feature-extraction
-  category  SetFit-tuned MiniLM body (necessity, configs C2-C4)          feature-extraction
-  policy    OPP-115 fine-tuned MiniLM (policy check, configs C3-C4)      text-classification
+  minilm    base all-MiniLM-L6-v2 (zero-shot necessity C1; policy check C3-C4)   feature-extraction
+  category  SetFit-tuned MiniLM body (necessity, configs C2-C4)                  feature-extraction
+
+The policy check needs no third encoder: its logistic-regression head (policy-head.json, from
+train_policy_head.py) runs on base MiniLM embeddings. A fine-tuned classifier can still be
+exported with the "policy" name (text-classification) for experiments; it is not shipped.
 
 Layout written to extension/models/<name>/:
   config.json, tokenizer.json, tokenizer_config.json, special_tokens_map.json, vocab.txt
   onnx/model_quantized.onnx   (int8 dynamic quantisation; transformers.js dtype 'q8')
 and extension/models/SHA256SUMS with a hash for every bundled model file (supply-chain check).
 
-Usage: python ml/scripts/export_onnx.py [minilm category policy]
+Usage: python ml/scripts/export_onnx.py [minilm category]
 """
 import hashlib
 import shutil
@@ -28,6 +31,8 @@ SOURCES = {
     "category": (str(ROOT / "ml" / "models" / "category-setfit"), "feature-extraction"),
     "policy": (str(ROOT / "ml" / "models" / "policy"), "text-classification"),
 }
+DEFAULT = ["minilm", "category"]
+MAX_LENGTH = 256   # sentence-transformers truncates MiniLM input at 256 tokens; match it in the browser
 TOKENIZER_FILES = ["tokenizer.json", "tokenizer_config.json", "special_tokens_map.json", "vocab.txt"]
 
 
@@ -64,6 +69,7 @@ def export(name):
         model, tok = export_fp32(src, task, fp32)
         quantize_dynamic(str(fp32), str(dest / "onnx" / "model_quantized.onnx"), weight_type=QuantType.QInt8)
     model.config.save_pretrained(str(dest))
+    tok.model_max_length = MAX_LENGTH
     tok.save_pretrained(str(dest))
     for f in dest.iterdir():                     # keep only what transformers.js needs
         if f.is_file() and f.name not in TOKENIZER_FILES + ["config.json"]: f.unlink()
@@ -81,6 +87,6 @@ def write_hashes():
 
 
 if __name__ == "__main__":
-    for n in (sys.argv[1:] or list(SOURCES)):
+    for n in (sys.argv[1:] or DEFAULT):
         export(n)
     write_hashes()

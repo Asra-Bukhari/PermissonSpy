@@ -1,0 +1,19 @@
+{
+  "setfit": {
+    "n": 20,
+    "maxAbsDiff": 0.0885,
+    "argmaxAgreement": "20/20"
+  },
+  "zeroshot": {
+    "n": 20,
+    "maxAbsDiff": 0.2803,
+    "argmaxAgreement": "20/20"
+  },
+  "policy": {
+    "n": 20,
+    "maxAbsDiff": 0.3207,
+    "argmaxAgreement": "17/20",
+    "thresholdedDecisionsAgree": "195/200"
+  },
+  "note": "JS: int8 ONNX via transformers.js (onnxruntime-node). Python: fp32 PyTorch. Differences include quantisation error."
+}

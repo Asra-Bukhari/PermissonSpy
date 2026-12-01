@@ -99,13 +99,14 @@ pip install -r ml/requirements.txt
 | Step | Command | Output |
 |---|---|---|
 | Category models (zero-shot, centroids, SetFit) | `python ml/scripts/train_category.py` | `ml/models/category-*`, metrics in `ml/results/` |
-| Policy model (OPP-115) | `python ml/scripts/prepare_opp115.py` then `python ml/scripts/train_policy.py` | `ml/models/policy`, metrics in `ml/results/` |
-| Export to ONNX (int8) | `python ml/scripts/export_onnx.py` | `extension/models/` |
+| Export the encoders to ONNX (int8) | `python ml/scripts/export_onnx.py` | `extension/models/minilm`, `extension/models/category` |
+| Policy model (OPP-115) | `python ml/scripts/prepare_opp115.py` then `python ml/scripts/train_policy_head.py` | `extension/models/policy-head.json`, `ml/results/policy_metrics.json` |
+| Policy fine-tune experiment (not shipped, about 1.5 h on CPU) | `python ml/scripts/train_policy.py --lr 2e-4 --epochs 5` | `ml/results/policy_finetune_metrics.json` |
 | JS vs Python parity | `node ml/scripts/parity.mjs` | `ml/results/parity.json` |
 
 Each script's docstring explains its step, and [docs/PART_2.md](docs/PART_2.md) walks through the method. OPP-115 must be downloaded from <https://usableprivacy.org/data> (research, teaching and scholarship use only) into `ml/data/raw/`; see `ml/scripts/prepare_opp115.py`.
 
-> Note for Windows: on the development machine, Windows Smart App Control blocked the compiled DLLs of pandas 3.x and ml_dtypes 0.7.x. `ml/requirements.txt` pins pandas < 3 and ml_dtypes < 0.6, whose builds were allowed. No security setting was changed.
+> Note for Windows: on the development machine, Windows Smart App Control blocked the compiled DLLs of pandas 3.x and ml_dtypes 0.7.x. `ml/requirements.txt` pins pandas < 3 and ml_dtypes < 0.6, whose builds were allowed. It also blocked the native image library `sharp` that transformers.js loads in Node; `parity.mjs` replaces it with an empty module because no images are processed. No security setting was changed.
 
 ## Evaluation
 
