@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Model files are hashed in extension/models/SHA256SUMS: never rewrite line endings
+extension/models/** -text
