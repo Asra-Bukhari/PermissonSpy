@@ -36,7 +36,11 @@ test('page B (over-permissioned): three requests without a click are recorded', 
   const ids = r.results.C0.reasons.map((x) => x.id);
   for (const id of ['R2-geolocation', 'R2-microphone', 'R2-notifications']) assert.ok(ids.includes(id), id);
   assert.ok(r.results.C0.score >= 30, `C0 score ${r.results.C0.score}`);
-  // The page still works: its own script ran (hooks pass calls through).
+  // Rules stop at their 50-point cap; the necessity layer is what lifts B to High.
+  assert.equal(r.results.C0.level, 'Medium');
+  for (const c of ['C1', 'C2', 'C3']) assert.equal(r.results[c].level, 'High', `${c}: ${r.results[c].score}`);
+  // The policy never mentions location or the microphone (M2).
+  assert.ok(r.results.C3.reasons.some((x) => x.id.startsWith('M2')), 'M2 reason in C3');
 });
 
 test('page C (third-party heavy): trackers are separated from other third parties', async () => {
@@ -47,6 +51,10 @@ test('page C (third-party heavy): trackers are separated from other third partie
   assert.ok(r.scan.thirdParties.length > trackers.length, 'non-tracker CDNs listed too');
   assert.ok(r.scan.thirdParties.some((t) => t.domain === 'jsdelivr.net' && !t.tracker));
   assert.ok(r.results.C0.reasons.some((x) => x.id === 'R4b'));
+  // Only the policy layer can connect "we do not share" with the trackers (M1).
+  assert.equal(r.results.C2.level, 'Low');
+  assert.ok(r.results.C3.reasons.some((x) => x.id === 'M1'), 'M1 reason in C3');
+  assert.notEqual(r.results.C3.level, 'Low', `C3: ${r.results.C3.score}`);
 });
 
 after(() => {
