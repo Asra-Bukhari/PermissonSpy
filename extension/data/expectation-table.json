@@ -1,0 +1,13 @@
+{
+  "_comment": "Expected = 2, Plausible = 1, Unlikely = 0. Starting judgments from the implementation guide, to be reviewed by the team.",
+  "News and media": { "geolocation": 1, "camera": 0, "microphone": 0, "notifications": 2 },
+  "Shopping": { "geolocation": 1, "camera": 0, "microphone": 0, "notifications": 1 },
+  "Social media": { "geolocation": 1, "camera": 2, "microphone": 2, "notifications": 2 },
+  "Video calls and messaging": { "geolocation": 0, "camera": 2, "microphone": 2, "notifications": 2 },
+  "Maps, travel, ride and delivery": { "geolocation": 2, "camera": 0, "microphone": 0, "notifications": 1 },
+  "Streaming and entertainment": { "geolocation": 0, "camera": 0, "microphone": 0, "notifications": 1 },
+  "Education and reference": { "geolocation": 0, "camera": 1, "microphone": 1, "notifications": 0 },
+  "Banking and finance": { "geolocation": 1, "camera": 1, "microphone": 0, "notifications": 1 },
+  "Blogs, recipes and general information": { "geolocation": 0, "camera": 0, "microphone": 0, "notifications": 1 },
+  "Weather": { "geolocation": 2, "camera": 0, "microphone": 0, "notifications": 2 }
+}

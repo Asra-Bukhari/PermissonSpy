@@ -1,0 +1,38 @@
+{
+  "categories": [
+    "News and media",
+    "Shopping",
+    "Social media",
+    "Video calls and messaging",
+    "Maps, travel, ride and delivery",
+    "Streaming and entertainment",
+    "Education and reference",
+    "Banking and finance",
+    "Blogs, recipes and general information",
+    "Weather"
+  ],
+  "short": {
+    "News and media": "a news or media site",
+    "Shopping": "a shopping site",
+    "Social media": "a social media site",
+    "Video calls and messaging": "a video-call or messaging site",
+    "Maps, travel, ride and delivery": "a maps, travel, ride or delivery site",
+    "Streaming and entertainment": "a streaming or entertainment site",
+    "Education and reference": "an education or reference site",
+    "Banking and finance": "a banking or finance site",
+    "Blogs, recipes and general information": "a blog, recipe or general information site",
+    "Weather": "a weather site"
+  },
+  "zeroShotDescriptions": {
+    "News and media": "A news website with breaking headlines, articles and reporting on politics, business, world events and sport.",
+    "Shopping": "An online shop where you browse products, compare prices, add items to your cart and check out with delivery.",
+    "Social media": "A social network where people post updates, photos and videos, follow friends, like, comment and share.",
+    "Video calls and messaging": "A video conferencing and chat app for online meetings, video calls, screen sharing and instant messages.",
+    "Maps, travel, ride and delivery": "A maps, travel, ride-hailing or food delivery service with directions, bookings, hotels, flights, drivers and couriers.",
+    "Streaming and entertainment": "A streaming site for watching movies, TV shows, live streams, music and games for entertainment.",
+    "Education and reference": "An education and reference website with online courses, lessons, encyclopedia articles and learning resources.",
+    "Banking and finance": "A bank or financial services website for accounts, payments, money transfers, cards, loans and investing.",
+    "Blogs, recipes and general information": "A personal blog, recipe site or general information page with articles, tips, how-to guides and stories.",
+    "Weather": "A weather forecast website with temperature, rain, wind, radar maps and severe weather alerts for your location."
+  }
+}
