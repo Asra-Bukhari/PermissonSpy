@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules/
+extension/dist/
+# fetched at build time, not committed (EasyPrivacy is GPLv3 / CC BY-SA 3.0)
+extension/data/trackers.json
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw datasets and intermediate model checkpoints (downloaded / regenerated)
+ml/data/raw/
+ml/models/
+# Playwright profiles and traces
+eval/.profile/
+test-results/

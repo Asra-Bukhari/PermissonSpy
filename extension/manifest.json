@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "PermissionSpy",
+  "version": "0.1.0",
+  "description": "Shows website permissions and third-party connections and explains the risk locally.",
+  "permissions": ["storage", "activeTab"],
+  "action": { "default_popup": "src/popup/popup.html", "default_title": "PermissionSpy" },
+  "background": { "service_worker": "src/background/service-worker.js" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content/hooks-main.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content/collector.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

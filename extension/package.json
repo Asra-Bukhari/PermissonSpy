@@ -1,0 +1,21 @@
+{
+  "name": "permissionspy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-only Chrome extension that shows website permissions and third-party connections and explains the risk.",
+  "type": "module",
+  "scripts": {
+    "trackers": "node scripts/build-trackers.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "serve": "node ../eval/controlled_pages/serve.mjs",
+    "e2e": "node scripts/build.mjs && node --test \"e2e/*.test.js\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "tldts": "^7.6.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
