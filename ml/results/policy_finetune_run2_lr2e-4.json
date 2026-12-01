@@ -1,0 +1,159 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "epochs": 5.0,
+  "lr": 0.0002,
+  "policies": {
+    "train": 91,
+    "val": 12,
+    "test": 12
+  },
+  "segments": {
+    "train": 2909,
+    "val": 369,
+    "test": 491
+  },
+  "thresholds": {
+    "First Party Collection/Use": 0.4,
+    "Third Party Sharing/Collection": 0.2,
+    "User Choice/Control": 0.2,
+    "User Access, Edit and Deletion": 0.2,
+    "Data Retention": 0.1,
+    "Data Security": 0.2,
+    "Policy Change": 0.15,
+    "Do Not Track": 0.5,
+    "International and Specific Audiences": 0.4,
+    "Other": 0.3
+  },
+  "test_tuned_thresholds": {
+    "per_label": {
+      "First Party Collection/Use": {
+        "precision": 0.659,
+        "recall": 0.874,
+        "f1": 0.751,
+        "support": 159
+      },
+      "Third Party Sharing/Collection": {
+        "precision": 0.363,
+        "recall": 0.874,
+        "f1": 0.513,
+        "support": 111
+      },
+      "User Choice/Control": {
+        "precision": 0.463,
+        "recall": 0.826,
+        "f1": 0.594,
+        "support": 46
+      },
+      "User Access, Edit and Deletion": {
+        "precision": 0.357,
+        "recall": 0.588,
+        "f1": 0.444,
+        "support": 17
+      },
+      "Data Retention": {
+        "precision": 0.2,
+        "recall": 0.105,
+        "f1": 0.138,
+        "support": 19
+      },
+      "Data Security": {
+        "precision": 0.237,
+        "recall": 0.875,
+        "f1": 0.373,
+        "support": 16
+      },
+      "Policy Change": {
+        "precision": 1.0,
+        "recall": 0.667,
+        "f1": 0.8,
+        "support": 18
+      },
+      "Do Not Track": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "International and Specific Audiences": {
+        "precision": 0.857,
+        "recall": 0.577,
+        "f1": 0.69,
+        "support": 52
+      },
+      "Other": {
+        "precision": 0.607,
+        "recall": 0.625,
+        "f1": 0.616,
+        "support": 136
+      }
+    },
+    "macro_f1": 0.492,
+    "micro_f1": 0.601
+  },
+  "test_threshold_0.5": {
+    "per_label": {
+      "First Party Collection/Use": {
+        "precision": 0.699,
+        "recall": 0.818,
+        "f1": 0.754,
+        "support": 159
+      },
+      "Third Party Sharing/Collection": {
+        "precision": 0.704,
+        "recall": 0.171,
+        "f1": 0.275,
+        "support": 111
+      },
+      "User Choice/Control": {
+        "precision": 0.541,
+        "recall": 0.435,
+        "f1": 0.482,
+        "support": 46
+      },
+      "User Access, Edit and Deletion": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 17
+      },
+      "Data Retention": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 19
+      },
+      "Data Security": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 16
+      },
+      "Policy Change": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 18
+      },
+      "Do Not Track": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "International and Specific Audiences": {
+        "precision": 1.0,
+        "recall": 0.077,
+        "f1": 0.143,
+        "support": 52
+      },
+      "Other": {
+        "precision": 0.724,
+        "recall": 0.559,
+        "f1": 0.631,
+        "support": 136
+      }
+    },
+    "macro_f1": 0.228,
+    "micro_f1": 0.532
+  }
+}
