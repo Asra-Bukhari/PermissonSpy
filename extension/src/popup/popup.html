@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PermissionSpy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">PermissionSpy</div>
+    <div class="site" id="site">…</div>
+  </header>
+
+  <main id="main">
+    <p class="status" id="status" role="status">Scanning this page…</p>
+
+    <section id="summary" class="card summary" hidden>
+      <div class="score-row">
+        <div class="badge" id="level">–</div>
+        <div>
+          <div class="score"><span id="score">–</span><span class="of">/100</span></div>
+          <div class="muted small" id="config-label"></div>
+        </div>
+      </div>
+      <h2>Why</h2>
+      <ol class="reasons" id="reasons"></ol>
+      <button class="link" id="more-reasons" hidden></button>
+      <p class="muted small" id="notes" hidden></p>
+    </section>
+
+    <section id="perm-card" class="card" hidden>
+      <h2>Permissions</h2>
+      <table class="perms">
+        <thead><tr><th>Feature</th><th>Browser setting</th><th>On this page</th></tr></thead>
+        <tbody id="perms"></tbody>
+      </table>
+      <p class="muted small">"Asked" means this page called the feature. "Used" means the call succeeded.
+        The setting comes from Chrome itself.</p>
+      <div class="actions">
+        <button id="open-settings">Change these in Chrome's site settings</button>
+      </div>
+      <div id="settings-fallback" class="fallback" hidden>
+        <p class="small">Chrome did not let the extension open the settings page. Paste this address into a new tab:</p>
+        <div class="copy-row"><code id="settings-url"></code><button id="copy-settings">Copy</button></div>
+      </div>
+    </section>
+
+    <section id="category-card" class="card" hidden>
+      <h2>What kind of site is this?</h2>
+      <div id="category"></div>
+    </section>
+
+    <section id="policy-card" class="card" hidden>
+      <h2>Privacy policy check</h2>
+      <div id="policy"></div>
+    </section>
+
+    <section id="tp-card" class="card" hidden>
+      <h2>Third-party connections <span class="count" id="tp-count"></span></h2>
+      <p class="muted small">Other sites this page loaded content from. A connection is not by itself proof of
+        tracking; domains on the EasyPrivacy list are marked.</p>
+      <ul class="tp" id="tp"></ul>
+      <button class="link" id="more-tp" hidden></button>
+    </section>
+
+    <details class="card advanced" id="advanced">
+      <summary>Advanced</summary>
+      <label class="row">Engine
+        <select id="config"></select>
+      </label>
+      <label class="row"><input type="checkbox" id="baseline-toggle"> Learn my browsing baseline (stored only in this browser)</label>
+      <p class="muted small" id="baseline-status"></p>
+      <div class="actions">
+        <button id="rescan">Rescan</button>
+        <button id="clear-history">Clear history</button>
+      </div>
+    </details>
+  </main>
+
+  <footer class="muted small">Runs entirely in your browser. Nothing is sent to a server.</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
