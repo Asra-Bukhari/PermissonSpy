@@ -1,0 +1,31 @@
+id,domain,url,proposed_category,tranco_rank,tranco_list_id,tranco_date,scan,note
+1,bbc.com,https://www.bbc.com/,News and media,219,N2V3W,2026-12-01,yes,Content varies by region
+2,theguardian.com,https://www.theguardian.com/,News and media,192,N2V3W,2026-12-01,excluded,Excluded from automated scans at the team's request (see docs/SECURITY_ANALYSIS.md case study)
+3,apnews.com,https://apnews.com/,News and media,761,N2V3W,2026-12-01,yes,
+4,amazon.com,https://www.amazon.com/,Shopping,27,N2V3W,2026-12-01,yes,May show a bot check
+5,ebay.com,https://www.ebay.com/,Shopping,196,N2V3W,2026-12-01,yes,
+6,ikea.com,https://www.ikea.com/,Shopping,633,N2V3W,2026-12-01,yes,Redirects to a country page
+7,reddit.com,https://www.reddit.com/,Social media,112,N2V3W,2026-12-01,yes,
+8,pinterest.com,https://www.pinterest.com/,Social media,53,N2V3W,2026-12-01,yes,Mostly a login wall when logged out
+9,tumblr.com,https://www.tumblr.com/,Social media,153,N2V3W,2026-12-01,yes,
+10,zoom.us,https://zoom.us/,Video calls and messaging,58,N2V3W,2026-12-01,yes,Marketing homepage
+11,discord.com,https://discord.com/,Video calls and messaging,179,N2V3W,2026-12-01,yes,Marketing homepage
+12,whereby.com,https://whereby.com/,Video calls and messaging,34026,N2V3W,2026-12-01,yes,Browser-native video calls
+13,openstreetmap.org,https://www.openstreetmap.org/,"Maps, travel, ride and delivery",451,N2V3W,2026-12-01,yes,Real map page
+14,booking.com,https://www.booking.com/,"Maps, travel, ride and delivery",300,N2V3W,2026-12-01,yes,
+15,uber.com,https://www.uber.com/,"Maps, travel, ride and delivery",702,N2V3W,2026-12-01,yes,Region-dependent
+16,twitch.tv,https://www.twitch.tv/,Streaming and entertainment,234,N2V3W,2026-12-01,yes,
+17,soundcloud.com,https://soundcloud.com/,Streaming and entertainment,193,N2V3W,2026-12-01,yes,
+18,netflix.com,https://www.netflix.com/,Streaming and entertainment,39,N2V3W,2026-12-01,yes,Signup page when logged out
+19,wikipedia.org,https://www.wikipedia.org/,Education and reference,38,N2V3W,2026-12-01,yes,Portal page with little text
+20,britannica.com,https://www.britannica.com/,Education and reference,683,N2V3W,2026-12-01,yes,
+21,khanacademy.org,https://www.khanacademy.org/,Education and reference,2373,N2V3W,2026-12-01,yes,
+22,paypal.com,https://www.paypal.com/,Banking and finance,174,N2V3W,2026-12-01,yes,
+23,wise.com,https://wise.com/,Banking and finance,1022,N2V3W,2026-12-01,yes,
+24,bankofamerica.com,https://www.bankofamerica.com/,Banking and finance,871,N2V3W,2026-12-01,yes,US bank; region-dependent
+25,allrecipes.com,https://www.allrecipes.com/,"Blogs, recipes and general information",3467,N2V3W,2026-12-01,yes,Heavy ads and trackers
+26,medium.com,https://medium.com/,"Blogs, recipes and general information",202,N2V3W,2026-12-01,yes,
+27,bbcgoodfood.com,https://www.bbcgoodfood.com/,"Blogs, recipes and general information",5225,N2V3W,2026-12-01,yes,
+28,weather.com,https://weather.com/,Weather,229,N2V3W,2026-12-01,yes,
+29,accuweather.com,https://www.accuweather.com/,Weather,630,N2V3W,2026-12-01,yes,
+30,wunderground.com,https://www.wunderground.com/,Weather,2034,N2V3W,2026-12-01,yes,Same owner as weather.com
