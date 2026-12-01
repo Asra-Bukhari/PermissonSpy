@@ -27,7 +27,7 @@ extension/            Chrome extension (JavaScript, built with esbuild)
   data/               expectation table, categories (trackers.json is fetched at build time)
   models/             bundled int8 ONNX models + tokenizers
   test/, e2e/         unit tests (node --test) and Playwright end-to-end tests
-ml/                   Python: notebooks, training data, export scripts
+ml/                   Python: training data, training/export scripts, results
 eval/                 test set, labels, controlled pages, scan results, ablation script
 docs/                 documentation
 ```
@@ -103,7 +103,9 @@ pip install -r ml/requirements.txt
 | Export to ONNX (int8) | `python ml/scripts/export_onnx.py` | `extension/models/` |
 | JS vs Python parity | `node ml/scripts/parity.mjs` | `ml/results/parity.json` |
 
-The notebooks in `ml/notebooks/` walk through the same steps with explanations. OPP-115 must be downloaded by hand from <https://usableprivacy.org/data> (research and teaching use only); see `ml/scripts/prepare_opp115.py`.
+Each script's docstring explains its step, and [docs/PART_2.md](docs/PART_2.md) walks through the method. OPP-115 must be downloaded from <https://usableprivacy.org/data> (research, teaching and scholarship use only) into `ml/data/raw/`; see `ml/scripts/prepare_opp115.py`.
+
+> Note for Windows: on the development machine, Windows Smart App Control blocked the compiled DLLs of pandas 3.x and ml_dtypes 0.7.x. `ml/requirements.txt` pins pandas < 3 and ml_dtypes < 0.6, whose builds were allowed. No security setting was changed.
 
 ## Evaluation
 
