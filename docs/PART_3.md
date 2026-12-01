@@ -11,7 +11,7 @@ To answer it:
 - **The same evidence goes into every configuration.** Each page is scanned once, and all five configurations (C0 rules only … C4 with the personal baseline) score that identical scan.
 - **The test pages fall into two groups:**
   - **3 controlled pages**, where the right answer is known by construction;
-  - **29 public sites** from the Tranco list (one of the 30 was excluded after a real attack; see §5).
+  - **29 public sites** from the Tranco list. One of the 30 was excluded after a real attack (see §5). 28 could be scanned, and 19 of those returned their real homepage rather than a bot check.
 - **The live sites are compared with one team member's risk ratings,** which were made before anyone saw the tool's output.
 - **Failures are reported alongside successes.**
 
@@ -68,7 +68,8 @@ The proposal planned three independent raters and **Fleiss' kappa**, which measu
 
 - **Training data never overlaps the test set.** No category example comes from a test site. The OPP-115 policies of amazon.com, reddit.com and bankofamerica.com, which are also test sites, were kept out of policy training.
 - **Tuning happens on dev data.** Thresholds and temperatures were tuned on dev or validation data, not on the test set.
-- **Small numbers are reported as counts.** With 29 sites we write "8 of 29", add confidence intervals, and make no significance claims.
+- **Small numbers are reported as counts.** We write "14 of 19", add confidence intervals, and make no significance claims.
+- **Blocked pages are reported, not hidden.** Pages that served a bot check are flagged from their title and text, never from their score, and every table is given with and without them.
 - **Failures are documented,** including failed experiments: two policy fine-tunes (macro-F1 0.28 and 0.49) lost to a simpler frozen-embedding model (0.65), and we kept all their metrics.
 
 ## 4. Reading the results
@@ -77,11 +78,26 @@ Open `eval/results/ablation.md` and walk through it in this order:
 
 1. **Controlled pages row by configuration.** Show how each layer fixes one page.
 2. **Medium-or-High count on live sites.** More flags is not automatically better: a flag is useful only if it is justified.
-3. **Agreement with the rater.** Kappa near 0 means chance-level agreement; above 0.4 is moderate. With one rater and 29 sites, the confidence interval is wide.
-4. **Per-site table.** Pick three failures and explain their cause, for example:
-   - a login wall with almost no text;
-   - a policy hosted on another domain, so it couldn't be checked;
-   - a tracker missed because EasyPrivacy lists it only with a path rule.
+3. **Agreement with the rater.** Kappa near 0 means chance-level agreement; above 0.4 is moderate. In our run the tool rated every live site Low, so kappa is exactly 0. That says "the tool never flagged a site", not "the tool is random". With one rater and 19 usable sites, the confidence interval is wide.
+4. **Per-site table.** Walk through the three failure cases in SECURITY_ANALYSIS.md §4.6:
+   - allrecipes.com: a Cloudflare check replaced the page;
+   - zoom.us and wikipedia.org: the wrong policy link was picked;
+   - wunderground.com: 38 third parties and 10 trackers, but capped at 25, Low.
+
+### 4.1 The headline results
+
+| Result | Value |
+|---|---|
+| Controlled pages correct | C0 1 of 3 → C1 2 of 3 → C3 3 of 3 |
+| Live sites rated Medium or High | 0 of 28, every configuration |
+| Live homepages that requested any permission | 0 of 28 |
+| Bot check or error page instead of the homepage | 9 of 28 |
+| Policy actually checked | 8 of 28 (21 had a link) |
+| Exact match with the rater (valid pages) | 14 of 19, all of them "Low" |
+| Category agrees with the proposed category (valid pages) | SetFit 17 of 19, zero-shot 16 of 19 |
+| Policy model test macro-F1 | 0.65 (0.63 as shipped in int8) |
+
+**How to say it in one sentence:** on the pages built to test them, each layer does its job. On real homepages, which request no permissions on load, the tool reports trackers but never leaves Low, because tracker points are capped below Medium.
 
 ## 5. The security analysis in brief
 
@@ -99,7 +115,16 @@ Open `eval/results/ablation.md` and walk through it in this order:
 ## 6. Likely examiner questions
 
 **Is 29 sites enough?**
-Enough to show prototype behaviour and failure modes, not to estimate detection rates on the web. We say so in the report.
+Enough to show prototype behaviour and failure modes, not to estimate detection rates on the web. We say so in the report. In practice only 19 gave a usable homepage.
+
+**Every live site scored Low. Doesn't that mean the tool is useless?**
+It means homepages don't ask for permissions on load, and the guide's weights cap tracker points at 25, below Medium. The controlled pages show that the tool does flag what it was designed to flag. We report the cap as a finding instead of raising weights after seeing the test results, because that would be tuning on the test set.
+
+**Why didn't you get past the bot checks?**
+That would be evading a site's security control, and it would change what is being measured. We detect the blocked pages and report results with and without them.
+
+**Why didn't you use the fine-tuned policy model from the proposal?**
+Two CPU fine-tunes scored macro-F1 0.28 and 0.49 on held-out policies. Frozen MiniLM embeddings with logistic regression scored 0.65 and needed no extra 23 MB model. All runs are kept in `ml/results/`.
 
 **Your labels come from one person. Why trust them?**
 We don't treat them as ground truth. We report agreement *with that rater*, list multi-rater labelling with Fleiss' kappa as future work, and rely on the controlled pages for cases where the truth is known.

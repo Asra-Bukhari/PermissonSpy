@@ -64,7 +64,7 @@ Open questions:
 | P4 | | | | | | | | | | | |
 | P5 | | | | | | | | | | | |
 
-**Summary to report in SECURITY_ANALYSIS.md §4.7:**
+**Summary to report in SECURITY_ANALYSIS.md §4.8:**
 - correct answers per question (out of 5);
 - median total time;
 - median score per statement;

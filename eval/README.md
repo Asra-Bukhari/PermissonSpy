@@ -29,4 +29,10 @@ Each scan file records:
 
 The tester's **region is not recorded automatically**. Add it here by hand, because sites differ by region.
 
-- Region of the machine that ran the scans: *to be filled in by the team*
+- Region of the machine that ran the scans: **Lahore, Pakistan.** This is visible in the scans themselves: weather.com redirected to the Lahore forecast, and Uber and Netflix showed Pakistani pages and prices.
+
+## Run of 2 Dec 2026 (the results in docs/SECURITY_ANALYSIS.md)
+
+- **28 of 29 non-excluded sites scanned.** tumblr.com did not resolve: the local DNS resolver answered "Query refused".
+- **9 of the 28 returned a bot check, an access-denied page or an error page** instead of the homepage. `ablation.py` flags them from the captured title and text and reports results with and without them. No attempt was made to get past the checks.
+- **The three controlled pages are included** as ids A, B and C.
