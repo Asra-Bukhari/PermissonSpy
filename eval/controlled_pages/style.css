@@ -1,0 +1,4 @@
+body { font: 17px/1.6 Georgia, serif; max-width: 680px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+header, footer { font-family: system-ui, sans-serif; font-size: 14px; color: #555; }
+footer { margin-top: 3rem; border-top: 1px solid #ddd; padding-top: 1rem; }
+h1 { line-height: 1.2; }
