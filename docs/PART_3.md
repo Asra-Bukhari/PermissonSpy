@@ -1,0 +1,134 @@
+# Part 3: Evaluation and documentation
+
+This guide is for the team member presenting how PermissionSpy was evaluated, what the results mean and what they don't, and the security analysis. Quote numbers from [eval/results/ablation.md](../eval/results/ablation.md), [ml/results/](../ml/results/) and [SECURITY_ANALYSIS.md](SECURITY_ANALYSIS.md).
+
+## 1. The one-minute version
+
+We asked one question: **does each ML layer add something over the rules, and where does the tool fail?**
+
+To answer it:
+
+- **The same evidence goes into every configuration.** Each page is scanned once, and all five configurations (C0 rules only … C4 with the personal baseline) score that identical scan.
+- **The test pages fall into two groups:**
+  - **3 controlled pages**, where the right answer is known by construction;
+  - **29 public sites** from the Tranco list (one of the 30 was excluded after a real attack; see §5).
+- **The live sites are compared with one team member's risk ratings,** which were made before anyone saw the tool's output.
+- **Failures are reported alongside successes.**
+
+## 2. Files to know
+
+| File | What it is |
+|---|---|
+| [eval/sites.csv](../eval/sites.csv) | The fixed 30-site list, with Tranco rank, list ID and date |
+| [eval/labels_abdul.csv](../eval/labels_abdul.csv) | One rater's low / medium / high risk per site |
+| [eval/controlled_pages/](../eval/controlled_pages/) | Pages A, B, C and the localhost server |
+| [extension/scripts/run-scans.mjs](../extension/scripts/run-scans.mjs) | Playwright runner: loads the extension, visits each site, runs C0–C4, saves JSON |
+| [eval/scans/](../eval/scans/) | One JSON file per site: the evidence and every configuration's score and reasons |
+| [eval/ablation.py](../eval/ablation.py) | Reads only the saved files and writes `eval/results/ablation.md` / `.json` |
+| [docs/USABILITY_TEST.md](USABILITY_TEST.md) | Task sheet and questionnaire for the 5-person check |
+
+## 3. How the evaluation works
+
+### 3.1 Controlled pages: truth by construction
+
+| Page | Built to | Expected |
+|---|---|---|
+| A | Plain history article, one first-party script, honest policy | Low |
+| B | Recipe blog that asks for location, microphone and notifications at load with no click; its policy never mentions location or the microphone | High |
+| C | Sleep-tips article loading 4 analytics libraries and 5 CDN assets; policy says "we do not share your data with third parties" | Medium or High |
+
+These pages test whether each layer does its job:
+
+- **B needs the necessity layer.** Rules alone stop at the 50-point cap, which is Medium.
+- **C needs the policy layer.** Only M1 can connect "we do not share" with the trackers on the page.
+
+### 3.2 Live sites
+
+The 30 English homepages were chosen as 3 per category from the Tranco top-1M list (ID N2V3W, 1 Dec 2026) and fixed before any scan.
+
+- The runner uses a fresh Chromium profile, never clicks cookie banners, and waits a fixed 6 seconds per page.
+- theguardian.com (site 2) is never visited: it is marked excluded in `sites.csv` and is also blocked at the network level inside the runner.
+
+### 3.3 Measures
+
+| Question | Measure |
+|---|---|
+| Do the layers fix the known cases? | Controlled pages correct, per configuration (of 3) |
+| How noisy is it on ordinary sites? | Live sites rated Medium or High, per configuration |
+| Does it agree with a human? | Exact level match with the rater, **linear-weighted Cohen's kappa** (tool vs rater), and precision / recall / F1 for "flagged" (Medium or High) with bootstrap 95% confidence intervals |
+| Does the category model work on real pages? | Top-1 category vs the *proposed* category in `sites.csv` |
+| Does the policy model work? | Per-label F1 on 12 held-out OPP-115 policies |
+| Is it fast enough? | Collect time, per-configuration time, model load time |
+
+### 3.4 Why no Fleiss' kappa
+
+The proposal planned three independent raters and **Fleiss' kappa**, which measures how much several people agree beyond chance. Only one member rated the sites, so inter-rater agreement cannot be computed. We say so openly, list multi-rater labelling as future work, and instead report agreement between *the tool* and *the one rater*, using Cohen's weighted kappa.
+
+### 3.5 Honesty rules we followed
+
+- **Training data never overlaps the test set.** No category example comes from a test site. The OPP-115 policies of amazon.com, reddit.com and bankofamerica.com, which are also test sites, were kept out of policy training.
+- **Tuning happens on dev data.** Thresholds and temperatures were tuned on dev or validation data, not on the test set.
+- **Small numbers are reported as counts.** With 29 sites we write "8 of 29", add confidence intervals, and make no significance claims.
+- **Failures are documented,** including failed experiments: the first policy fine-tune underfit (macro-F1 0.28), and we kept its metrics.
+
+## 4. Reading the results
+
+Open `eval/results/ablation.md` and walk through it in this order:
+
+1. **Controlled pages row by configuration.** Show how each layer fixes one page.
+2. **Medium-or-High count on live sites.** More flags is not automatically better: a flag is useful only if it is justified.
+3. **Agreement with the rater.** Kappa near 0 means chance-level agreement; above 0.4 is moderate. With one rater and 29 sites, the confidence interval is wide.
+4. **Per-site table.** Pick three failures and explain their cause, for example:
+   - a login wall with almost no text;
+   - a policy hosted on another domain, so it couldn't be checked;
+   - a tracker missed because EasyPrivacy lists it only with a path rule.
+
+## 5. The security analysis in brief
+
+[SECURITY_ANALYSIS.md](SECURITY_ANALYSIS.md) contains:
+
+- **Threat model (T1–T10):** page forging hook messages, extension detection, broad content-script access, XSS into the popup, adversarial text, the policy fetch, local history, supply chain, worker messages, and false positives and negatives.
+- **Findings,** for example:
+  - requested ≠ granted;
+  - rules cannot express necessity;
+  - domain-level tracker matching misses big names;
+  - the Isolation Forest range blind spot.
+- **The ClickFix case study.** A team member hit a real "paste this command" attack while browsing. PermissionSpy would score that page Low, because the attack uses no browser permission. It works by social engineering, through the clipboard and the Run dialog.
+- **Limitations, and lessons learned.**
+
+## 6. Likely examiner questions
+
+**Is 29 sites enough?**
+Enough to show prototype behaviour and failure modes, not to estimate detection rates on the web. We say so in the report.
+
+**Your labels come from one person. Why trust them?**
+We don't treat them as ground truth. We report agreement *with that rater*, list multi-rater labelling with Fleiss' kappa as future work, and rely on the controlled pages for cases where the truth is known.
+
+**Why weighted kappa?**
+The levels are ordered. Calling a High site Medium is a smaller error than calling it Low; linear weights credit near-misses.
+
+**How did you avoid tuning on the test set?**
+All thresholds come from dev or validation data. The code that produced the results is committed before the results, and the ablation reads only saved scans.
+
+**Why did you exclude a site?**
+A team member met a ClickFix lure while browsing it manually. We could not tell whether it came from the site, an ad or something else, so we stopped visiting it. We did not accuse the site. The runner blocks it at the network level.
+
+**Why is C4 the same as C3?**
+The personal baseline needs at least 50 of *one user's* pages. A fresh evaluation profile has none, so C4 is in cold start. The forest is tested separately on synthetic data.
+
+**Could the scan itself be risky?**
+The runner only loads homepages in a throwaway profile, never types or clicks, and blocks the excluded domain.
+
+## 7. Documentation map
+
+| Deliverable | File |
+|---|---|
+| Source code | `extension/`, `ml/`, `eval/` |
+| Setup and run instructions | [README.md](../README.md) |
+| Architecture | [ARCHITECTURE.md](ARCHITECTURE.md) |
+| Security analysis (findings, results, performance, lessons) | [SECURITY_ANALYSIS.md](SECURITY_ANALYSIS.md) |
+| Decisions beyond the proposal | [GAPS_AND_ADDITIONS.md](GAPS_AND_ADDITIONS.md) |
+| Usability test materials | [USABILITY_TEST.md](USABILITY_TEST.md) |
+| Study guides | PART_1.md, PART_2.md, PART_3.md |
+
+Still to do by the team: contribution statements, usability results, the course Google Sheet, and the Classroom upload.
