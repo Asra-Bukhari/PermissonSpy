@@ -193,10 +193,16 @@ async function scanAndRender(tab, { showCached = false } = {}) {
 
 // Evaluation mode (used by eval/run_scans.mjs): run every configuration on the SAME scan.
 async function runEval(tab) {
+  const t0 = performance.now();
   const scan = await collectFromTab(tab.id);
+  const collectMs = Math.round(performance.now() - t0);
   const results = {};
-  for (const name of Object.keys(CONFIGS)) results[name] = await analyse(scan, name, layers, {});
-  window.__PS_EVAL__ = { scan, results, chrome: navigator.userAgent };
+  for (const name of Object.keys(CONFIGS)) {
+    const t1 = performance.now();
+    results[name] = await analyse(scan, name, layers, {});
+    results[name].totalMs = Math.round(performance.now() - t1);
+  }
+  window.__PS_EVAL__ = { scan, results, collectMs, chrome: navigator.userAgent };
   document.body.dataset.evalDone = '1';
   setStatus(`Evaluation done for ${scan.origin}`);
 }
