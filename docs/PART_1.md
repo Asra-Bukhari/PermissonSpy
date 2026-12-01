@@ -123,7 +123,7 @@ Content scripts cannot run there by design. The popup says so.
 The hooks are a few function wrappers. The collector reads resource timing only when asked. ML runs only in the popup.
 
 **How do you know it works?**
-`npm test` runs the unit tests. `npm run e2e` loads the real extension in Chromium and checks pages A–C: A has no events and scores Low; B has three requests without a click; C has at least 3 trackers separated from CDNs.
+`npm test` runs the unit tests. `npm run e2e` loads the real extension in Chromium and checks pages A–C. A has no events and scores Low everywhere. B has three requests without a click, is Medium on rules only and High once the necessity layer is on, and gets M2 from the policy check. C has at least 3 trackers separated from CDNs, stays Low until C3, and then M1 lifts it to Medium.
 
 ## 6. Demo checklist
 
