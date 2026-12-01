@@ -69,7 +69,7 @@ The proposal planned three independent raters and **Fleiss' kappa**, which measu
 - **Training data never overlaps the test set.** No category example comes from a test site. The OPP-115 policies of amazon.com, reddit.com and bankofamerica.com, which are also test sites, were kept out of policy training.
 - **Tuning happens on dev data.** Thresholds and temperatures were tuned on dev or validation data, not on the test set.
 - **Small numbers are reported as counts.** With 29 sites we write "8 of 29", add confidence intervals, and make no significance claims.
-- **Failures are documented,** including failed experiments: the first policy fine-tune underfit (macro-F1 0.28), and we kept its metrics.
+- **Failures are documented,** including failed experiments: two policy fine-tunes (macro-F1 0.28 and 0.49) lost to a simpler frozen-embedding model (0.65), and we kept all their metrics.
 
 ## 4. Reading the results
 

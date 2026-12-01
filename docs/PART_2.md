@@ -9,10 +9,10 @@ The rules from Part 1 can say "this page asked for the microphone without a clic
 | Layer | Question | Model | Max points |
 |---|---|---|---|
 | 1. Necessity | Does this permission fit this kind of site? | MiniLM sentence embeddings + zero-shot or SetFit classifier over 10 categories, then an expectation table | 25 |
-| 2. Policy check | Does the privacy policy match what the page did? | MiniLM fine-tuned on OPP-115 (10 data-practice labels), plus claim rules | 15 |
+| 2. Policy check | Does the privacy policy match what the page did? | Frozen MiniLM embeddings + one logistic regression per OPP-115 data-practice label (10), plus claim rules | 15 |
 | 3. Personal baseline (stretch, opt-in) | Is this site unusual *for this user*? | Isolation Forest written in JavaScript | 10 |
 
-Everything runs **in the browser**. The models are exported to int8 ONNX (about 23 MB each) and run with transformers.js on ONNX Runtime's WebAssembly backend. There is no server, and `allowRemoteModels = false`.
+Everything runs **in the browser**. The two encoders (base MiniLM and the SetFit-tuned MiniLM) are exported to int8 ONNX (about 23 MB each) and run with transformers.js on ONNX Runtime's WebAssembly backend. There is no server, and `allowRemoteModels = false`.
 
 ## 2. Files to know
 
@@ -22,7 +22,8 @@ Everything runs **in the browser**. The models are exported to int8 ONNX (about 
 | [extension/data/expectation-table.json](../extension/data/expectation-table.json) | Expected (2) / Plausible (1) / Unlikely (0) for each category × permission |
 | [ml/scripts/train_category.py](../ml/scripts/train_category.py) | Zero-shot, centroids and SetFit; dev metrics |
 | [ml/scripts/prepare_opp115.py](../ml/scripts/prepare_opp115.py) | OPP-115 → segment table, majority-vote labels, split by policy |
-| [ml/scripts/train_policy.py](../ml/scripts/train_policy.py) | Fine-tunes the policy model; per-label thresholds; test metrics |
+| [ml/scripts/train_policy_head.py](../ml/scripts/train_policy_head.py) | Trains the shipped policy model (logistic regressions on frozen MiniLM embeddings); per-label thresholds; test metrics in fp32 and as shipped (int8) |
+| [ml/scripts/train_policy.py](../ml/scripts/train_policy.py) | The fine-tune experiment that was **not** shipped (kept so the comparison can be rerun) |
 | [ml/scripts/export_onnx.py](../ml/scripts/export_onnx.py) | ONNX export, int8 quantisation, SHA-256 hashes |
 | [ml/scripts/parity.mjs](../ml/scripts/parity.mjs) | Checks the JavaScript (int8) outputs against Python (fp32) |
 | [extension/src/engine/necessity.js](../extension/src/engine/necessity.js) | The gap formula and reason text |
@@ -71,9 +72,22 @@ Our choices (see GAPS_AND_ADDITIONS.md L13–L14):
 - **Split by policy, not by segment:** 91 / 12 / 12 policies. Segments from one policy share wording, so a random segment split would leak and inflate scores.
 - **No training on test sites.** amazon.com, reddit.com and bankofamerica.com appear in both OPP-115 and our test set, so they are forced into the OPP-115 test split.
 
-### 4.2 The model
+### 4.2 The model, and why it is not the one the proposal planned
 
-The same MiniLM, plus a 10-output head, trained as **multi-label** classification (a segment can be about several practices). Each output gets a sigmoid, and the loss is binary cross-entropy. Training ran for 4 epochs on CPU. Then **one decision threshold per label** was chosen on the validation policies to maximise F1, because rare labels need lower thresholds.
+The task is **multi-label**: a segment can be about several practices. The proposal planned to fine-tune MiniLM end to end with a 10-output head (sigmoid per output, binary cross-entropy). We tried that twice on CPU and kept every result:
+
+| Approach | Test macro-F1 | Test micro-F1 | Notes |
+|---|---|---|---|
+| Fine-tune, lr 5e-5, 4 epochs | 0.28 | 0.48 | Underfit: loss flattened; it learned little beyond label frequency |
+| Fine-tune, lr 2e-4, 5 epochs | 0.49 | 0.60 | Still improving when it stopped; about 1.5 h per run on CPU |
+| **Frozen MiniLM + logistic regression per label (shipped)** | **0.65** | **0.69** | Seconds to train |
+| Same, with the int8 encoder the browser runs | 0.63 | 0.67 | The number that describes the extension |
+
+**What ships:** each segment is embedded with the **base MiniLM the extension already bundles** for zero-shot. Ten logistic regressions (one per label, `class_weight=balanced`) each give a probability. Then **one decision threshold per label** is chosen on the validation policies to maximise F1, because rare labels need lower thresholds. The weights are a 79 KB JSON file (`policy-head.json`), so no third 23 MB model ships.
+
+Why the frozen model wins here: with about 2,900 training segments, a CPU budget and few epochs, a fine-tune has to move 22 million weights, while logistic regression fits 385 numbers per label on embeddings that already separate topics well. A GPU and a learning-rate search could change the result; we list it as future work.
+
+The weak label is *Do Not Track* (F1 0.15). It has 3 test segments, so the number is mostly noise.
 
 ### 4.3 From labels to claims to mismatches
 
@@ -121,7 +135,7 @@ In the evaluation the browser profile is fresh, so C4 is in cold start and equal
 - **CSP.** The extension-page CSP needs `'wasm-unsafe-eval'` to compile WebAssembly; it still forbids `eval` and inline script.
 - **Threads.** `numThreads = 1`, because multi-threaded WASM needs cross-origin isolation, which extension pages don't have.
 - **Integrity.** Model files are hashed in `extension/models/SHA256SUMS` and stored byte-for-byte in git (`-text`), so the hashes stay valid.
-- **Size.** int8 dynamic quantisation cuts each model from about 90 MB to 23 MB. `parity.mjs` checks that the predicted category and the policy decisions still match Python.
+- **Size.** int8 dynamic quantisation cuts each encoder from about 90 MB to 23 MB. `parity.mjs` compares the browser runtime's outputs with fp32 Python on 20 inputs per model. The category argmax agrees 20/20 for SetFit and zero-shot. For the policy check, 195 of 200 thresholded decisions agree, but individual probabilities differ by up to 0.32. We checked that this is quantisation error, not a bug: Python running the same int8 file shows the same gaps, and every reference segment is under the 256-token limit. That is why the int8 test score (0.63) is reported next to the fp32 one (0.65).
 
 ## 7. Results to quote
 

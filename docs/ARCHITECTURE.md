@@ -110,7 +110,7 @@ Each reason states the category and its confidence.
 
 ### Policy check (ML layer 2)
 
-1. **Labelling.** A MiniLM encoder fine-tuned on OPP-115 labels each policy segment with up to ten data-practice categories. Each category has its own threshold, tuned on validation data.
+1. **Labelling.** Each policy segment is embedded with the bundled base MiniLM (the same encoder as zero-shot), and ten logistic regressions trained on OPP-115 give one probability per data-practice category. A segment can get several categories. Each category has its own threshold, tuned on validation data. The proposal planned a fine-tuned MiniLM; two CPU fine-tunes scored lower than this frozen-embedding model on held-out policies (macro-F1 0.28 and 0.49 vs 0.65), so the frozen model ships (GAPS_AND_ADDITIONS.md L16).
 2. **Claims.** Plain rules turn labels into claims:
    - **No-sharing claim:** a segment labelled *Third Party Sharing/Collection* that matches "do/does/will not sell/share/disclose…" or "never sell/share…".
    - **Mentions a permission topic:** regexes for location, camera/microphone and notifications.
@@ -150,10 +150,10 @@ The popup's evaluation mode (`popup.html?tab=<id>&eval=1`) runs all five configu
 ```mermaid
 flowchart LR
   A[ml/data/categories_*.csv<br/>team-written examples] --> B[train_category.py<br/>zero-shot · centroids · SetFit]
-  O[OPP-115 v1.0<br/>downloaded by hand] --> P[prepare_opp115.py<br/>consolidated labels,<br/>split by policy] --> Q[train_policy.py<br/>MiniLM multi-label fine-tune,<br/>per-class thresholds]
+  O[OPP-115 v1.0<br/>downloaded by hand] --> P[prepare_opp115.py<br/>majority-vote labels,<br/>split by policy] --> Q[train_policy_head.py<br/>frozen MiniLM + per-label<br/>logistic regression, thresholds]
   B --> X[export_onnx.py<br/>ONNX + int8 quantisation]
-  Q --> X
   X --> Y[extension/models/]
+  Q --> Y
   Y --> Z[parity.mjs<br/>JS vs Python check]
 ```
 
