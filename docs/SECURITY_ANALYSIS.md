@@ -67,11 +67,49 @@ Rules only: **1 of 3** controlled pages correct. Both misses come from signals t
 
 ### 4.2 Category model
 
-*Pending (ML phase 2): dev-set accuracy and macro-F1 for zero-shot, centroids and SetFit; JS-vs-Python parity after int8 quantisation.*
+Dev set: 40 examples (4 per category) from `ml/results/category_metrics.json`.
+
+| Method | Used in | Correct (of 40) | Macro-F1 |
+|---|---|---|---|
+| Zero-shot (description similarity, T = 0.02) | C1 | 38 | 0.95 |
+| Centroids (mean of training embeddings) | comparison only | 39 | 0.97 |
+| SetFit (contrastive fine-tune + logistic regression) | C2–C4 | 38 | 0.94 |
+
+**These numbers are inflated.** The training and dev examples were drafted by the same author (with an AI assistant, GAPS_AND_ADDITIONS.md L1), so they share style. They show that the pipeline works, not that it generalises. Real pages are tested in §4.4.
+
+**Browser vs Python** (`ml/results/parity.json`, 20 inputs): after int8 quantisation the top category agrees on 20 of 20 for both SetFit and zero-shot. The largest probability difference is 0.09 for SetFit and 0.28 for zero-shot. Zero-shot's low temperature sharpens small cosine differences.
 
 ### 4.3 Policy model (OPP-115)
 
-*Pending (ML phase 3): per-category precision, recall and F1 on held-out OPP-115 policies, split by policy.*
+There are 12 held-out policies (491 segments), split by policy, and no test-set site was trained on. Thresholds were tuned on 12 other validation policies.
+
+| Model | Macro-F1 | Micro-F1 |
+|---|---|---|
+| Fine-tuned MiniLM, lr 5e-5, 4 epochs | 0.28 | 0.48 |
+| Fine-tuned MiniLM, lr 2e-4, 5 epochs | 0.49 | 0.60 |
+| **Frozen MiniLM + logistic regression per label (shipped), fp32** | **0.65** | **0.69** |
+| Same, with the int8 encoder the browser runs | 0.63 | 0.67 |
+
+**Per label, shipped model (fp32):**
+
+| Label | Precision | Recall | F1 | Test segments |
+|---|---|---|---|---|
+| First Party Collection/Use | 0.68 | 0.90 | 0.78 | 159 |
+| Third Party Sharing/Collection | 0.69 | 0.73 | 0.71 | 111 |
+| User Choice/Control | 0.53 | 0.76 | 0.62 | 46 |
+| User Access, Edit and Deletion | 0.80 | 0.47 | 0.59 | 17 |
+| Data Retention | 0.90 | 0.47 | 0.62 | 19 |
+| Data Security | 0.87 | 0.81 | 0.84 | 16 |
+| Policy Change | 0.93 | 0.72 | 0.81 | 18 |
+| Do Not Track | 0.08 | 1.00 | 0.15 | 3 |
+| International and Specific Audiences | 0.89 | 0.61 | 0.73 | 52 |
+| Other | 0.71 | 0.57 | 0.63 | 136 |
+
+**Third Party Sharing/Collection is the label the M1 rule depends on.** It has F1 0.71, so roughly one sharing segment in four is missed or mislabelled. M1 therefore under-fires more often than it over-fires, and its wording stays "possible mismatch".
+
+**Finding: the planned fine-tune lost to a simpler model.** On CPU, with about 2,900 training segments, end-to-end fine-tuning underfit twice. A frozen encoder with linear heads was more accurate, trained in seconds, and let the extension reuse an encoder it already ships. We changed the design and kept the failed runs (GAPS_AND_ADDITIONS.md L16).
+
+**Finding: int8 quantisation moves policy probabilities.** The parity check found per-label probability differences up to 0.32 against fp32 Python. 195 of 200 thresholded decisions still agree. Python running the same int8 file reproduced the gaps, so the cause is quantisation, not a JavaScript bug. The logistic-regression weights amplify small embedding errors. The as-shipped test score is 0.02 lower in macro-F1. Training the heads on int8 embeddings would remove the mismatch (future work).
 
 ### 4.4 Live sites (29 of the 30 Tranco sites)
 
